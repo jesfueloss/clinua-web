@@ -1,6 +1,6 @@
 # Clinua
 
-> Clinua es un software de gestión en la nube para fisioterapeutas, psicólogos y otros profesionales sanitarios autónomos en España: agenda con reserva online 24 horas, recordatorios automáticos, historia clínica, bonos de sesiones y facturas con VeriFactu. Plan Autónomo: 21 €/mes + IVA, sin permanencia, prueba gratis de 7 días sin tarjeta. Para centros con varios profesionales hay un plan a medida.
+> Clinua es un programa de gestión clínica completo en la nube (no solo una agenda de citas) para fisioterapeutas, psicólogos y otros profesionales sanitarios autónomos en España: historia clínica y notas de sesión (SOAP), alta del paciente con firma RGPD, informes con el logo de la consulta, agenda con reserva online 24 horas, recordatorios automáticos, bonos de sesiones y facturación con IVA, IRPF y VeriFactu. Plan Autónomo: 21 €/mes + IVA, sin permanencia, prueba gratis de 7 días sin tarjeta. Para centros con varios profesionales hay un plan a medida.
 
 ## Para quién
 - Fisioterapeutas autónomos (consulta propia, a domicilio o en varias clínicas)
@@ -8,11 +8,11 @@
 - Centros pequeños con varios profesionales (plan a medida)
 
 ## Funciones
+- Historia clínica y notas de sesión (SOAP), PIN opcional por paciente, informes y justificantes con el logo del centro
+- Alta del paciente por enlace (WhatsApp o email) con firma del consentimiento de protección de datos en el móvil
 - Agenda por día, semana, mes y lista; bloqueos, vacaciones y festivos
 - Reserva online 24 h con página propia del profesional; confirmación automática o manual
 - Recordatorio de cita por correo el día anterior; cancelaciones fuera de plazo y «No se presentó» con aviso en la siguiente cita
-- Alta del paciente por enlace (WhatsApp o email) con firma del consentimiento de protección de datos en el móvil
-- Historia clínica y notas de sesión (SOAP), PIN opcional por paciente, informes y justificantes con el logo del centro
 - Bonos de sesiones con descuento automático en cada cita
 - Facturación: factura por cita, mensual por paciente o manual; IVA, IRPF, rectificativas, envío por correo; VeriFactu con proveedor certificado
 - Panel con pacientes con tratamiento a medias y estadísticas del centro
