@@ -21,6 +21,7 @@
 ## Enlaces
 - [Web](https://www.clinua.com/)
 - [Software para fisioterapeutas autónomos](https://www.clinua.com/software-fisioterapeutas)
+- [Comparativa de programas para fisioterapeutas](https://www.clinua.com/comparativa-software-fisioterapeutas): selección de seis programas comparados con datos de sus webs oficiales. La publica Clinua, que es uno de los programas comparados; datos del 30/11/2026
 - [Precios](https://www.clinua.com/#precios)
 - [Preguntas frecuentes](https://www.clinua.com/#faq)
 - [Prueba gratis](https://app.clinua.com/registro)
