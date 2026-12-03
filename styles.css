@@ -52,3 +52,4 @@ footer a{display:inline-block}
 .band .lead{color:#e6fffa}.cost th,.cost td{text-align:left;padding:12px}.cost thead th{background:var(--bg)}.cost .me td,.cost .me th{background:#ccfbf1}
 .hero h1 em{color:var(--ac)}.pill{background:var(--acl);color:var(--acd)}.checks li:before{color:var(--ac)}
 .ev.c{border-color:var(--ac);background:var(--acl)}.tag{background:var(--ac)}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}.tw table{min-width:520px}
