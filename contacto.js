@@ -15,13 +15,14 @@
     var body = { privacy: f.privacy.checked, elapsed_ms: Date.now() - started };
     ["name", "centre", "email", "phone", "professionals", "sites", "message", "website"].forEach(function (k) { body[k] = d.get(k) || ""; });
     if (d.get("agenda")) body.message = "Agenda actual: " + d.get("agenda") + (body.message ? "\n\n" + body.message : "");
-    btn.disabled = true; show("Enviando…", true);
+    btn.disabled = true; btn.classList.add("is-loading"); show("Enviando…", true);
     fetch(URL, { method: "POST", headers: { "Content-Type": "application/json", apikey: KEY, Authorization: "Bearer " + KEY }, body: JSON.stringify(body) })
       .then(function (r) { return r.json().then(function (j) { return { ok: r.ok && j.ok, j: j }; }); })
       .then(function (res) {
+        btn.classList.remove("is-loading");
         if (res.ok) { f.reset(); show("¡Gracias! Hemos recibido tu solicitud y te escribiremos en 1–2 días laborables.", true); }
         else { show(res.j.error || "No hemos podido enviarla. Escríbenos a info@clinua.com.", false); btn.disabled = false; }
       })
-      .catch(function () { show("No hemos podido enviarla. Escríbenos a info@clinua.com.", false); btn.disabled = false; });
+      .catch(function () { btn.classList.remove("is-loading"); show("No hemos podido enviarla. Escríbenos a info@clinua.com.", false); btn.disabled = false; });
   });
 })();
