@@ -127,3 +127,12 @@ details[open]>summary::before{transform:translateY(-70%) rotate(45deg)}
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes msg-in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
 .fmsg.ok,.fmsg.err{animation:msg-in 220ms var(--ease-out)}
+/* Centros: tabla sin scroll y formulario centrado (9/12) */
+.cg{display:block}.cg>div:first-child{margin-bottom:40px}
+.cg .tw{overflow:hidden}.cg .tw table{min-width:0;width:100%;table-layout:fixed}
+.cg .tw th:first-child,.cg .tw td:first-child{width:34%}
+.cg .checks{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px}
+.fc{max-width:680px;margin:0 auto}
+.shl{display:none}
+@media(max-width:860px){.cg .tw table{min-width:0}}
+@media(max-width:600px){.lgl{display:none}.shl{display:inline}.cg .tw table{font-size:.8rem}.cg .tw th,.cg .tw td{padding:8px 4px}.cg .tw th:first-child,.cg .tw td:first-child{width:38%;padding-left:8px}.cg .checks{grid-template-columns:1fr}}
