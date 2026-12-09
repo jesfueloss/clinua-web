@@ -14,6 +14,7 @@
     var d = new FormData(f);
     var body = { privacy: f.privacy.checked, elapsed_ms: Date.now() - started };
     ["name", "centre", "email", "phone", "professionals", "sites", "message", "website"].forEach(function (k) { body[k] = d.get(k) || ""; });
+    if (d.get("agenda")) body.message = "Agenda actual: " + d.get("agenda") + (body.message ? "\n\n" + body.message : "");
     btn.disabled = true; show("Enviando…", true);
     fetch(URL, { method: "POST", headers: { "Content-Type": "application/json", apikey: KEY, Authorization: "Bearer " + KEY }, body: JSON.stringify(body) })
       .then(function (r) { return r.json().then(function (j) { return { ok: r.ok && j.ok, j: j }; }); })
