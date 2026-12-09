@@ -54,5 +54,5 @@ footer a{display:inline-block}
 
 .tw{position:relative;overflow-x:auto;-webkit-overflow-scrolling:touch}.tw table{min-width:520px}
 .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-.c a,.more a,.sub a,.chk a,footer a{padding:6px 0}
+.c a:not(.btn),.more a,.sub a,.chk a,footer a{padding:6px 0}.tw+.g{margin-top:40px}.pr .c .sub{margin-top:10px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
