@@ -67,9 +67,9 @@ footer a{display:inline-block}
 .btn.lg{padding:12px 22px;font-size:1.05rem}.pc .btn.lg{display:block;text-align:center}
 .steps h3{font-size:1.45rem;margin:0 0 16px}.steps ol{margin:0;padding-left:22px;display:grid;gap:14px}.steps li{color:var(--mu)}.steps strong{color:var(--tx)}
 .cg{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}.cg h3{margin:28px 0 0}.fc{padding:28px}.fc h3{margin:0 0 4px}.fc .form{max-width:none;margin-top:16px}
-.ok{display:inline-block;width:18px;height:18px;border-radius:50%;background:var(--p);vertical-align:middle;position:relative}
+.tick{display:inline-block;width:18px;height:18px;border-radius:50%;background:var(--p);vertical-align:middle;position:relative}
 .cg .tw table{min-width:0;font-size:.9rem}
-.ok:after{content:'';position:absolute;left:6px;top:3px;width:5px;height:9px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.tick:after{content:'';position:absolute;left:6px;top:3px;width:5px;height:9px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
 @media(max-width:860px){.cg .tw table{min-width:520px}.hero{min-height:0;padding:40px 0 48px}.badges{flex-wrap:wrap}.fx,.pg,.cg{grid-template-columns:1fr;gap:24px}.fx{margin-bottom:48px}.fx:nth-of-type(even)>div{order:0}.g3{grid-template-columns:1fr;gap:20px}}
 .cg>*,.fx>*,.pg>*,.hg>*{min-width:0}
 @media(max-width:860px){.hero .shot img{box-shadow:none}.hero{padding:32px 0 24px}.hero .hg{gap:24px}}
