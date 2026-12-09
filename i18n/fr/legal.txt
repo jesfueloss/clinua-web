@@ -1,0 +1,25 @@
+Mentions légales de Clinua.
+Mentions légales · Clinua
+Mentions légales
+Éditeur du site : <span class="ph">[RAZÓN SOCIAL]</span>, NIF <span class="ph">[NIF]</span>, adresse <span class="ph">[DIRECCIÓN]</span>, e-mail <a href="mailto:info@clinua.com">info@clinua.com</a>. <span class="ph">[DATOS REGISTRALES, si procede]</span>.
+Ce site présente <span class="bn">Cli<span>nua</span></span>, un logiciel de gestion pour les centres de santé. L'utilisation du site implique l'acceptation des présentes mentions. Les contenus, la marque et le design appartiennent à l'éditeur ; leur reproduction sans autorisation est interdite.
+L'éditeur n'est pas responsable de l'utilisation abusive des contenus ni des sites liés. Le droit espagnol s'applique (loi 34/2002 sur les services de la société de l'information).
+© 2026 <span class="bn">Cli<span>nua</span></span> · Logiciel de gestion pour les centres de santé.
+Politique de cookies de Clinua.
+Politique de cookies · Clinua
+Politique de cookies
+Ce site <b>n'utilise pas de cookies</b> ni de technologies similaires de publicité ou de suivi ; il n'a donc pas besoin de bannière de consentement.
+Pour savoir combien de visites reçoit chaque page, nous utilisons Cloudflare Web Analytics. Il n'utilise pas de cookies, n'enregistre rien dans votre navigateur et ne vous suit pas d'un site à l'autre : il ne fournit que des chiffres agrégés (pages vues, pays, type d'appareil et provenance).
+Si des cookies non essentiels sont ajoutés à l'avenir, votre consentement préalable sera demandé et cette page sera mise à jour.
+L'application (bouton « Connexion ») se trouve sur un autre domaine et n'utilise que le stockage technique nécessaire pour se connecter.
+Politique de confidentialité de Clinua.
+Politique de confidentialité · Clinua
+Politique de confidentialité
+<b>Responsable du traitement :</b> <span class="ph">[RAZÓN SOCIAL]</span>, NIF <span class="ph">[NIF]</span>, e-mail <a href="mailto:info@clinua.com">info@clinua.com</a>.
+<b>Données traitées :</b> celles que vous nous envoyez par e-mail pour demander des informations ou une démonstration (nom, centre, coordonnées et message). Si vous utilisez le formulaire de contact ou celui des centres, nous traitons les données que vous y saisissez.
+<b>Statistiques de visite :</b> nous utilisons Cloudflare Web Analytics, qui n'utilise pas de cookies et n'identifie pas les visiteurs. Cloudflare traite l'adresse IP uniquement pour servir le site et compter les visites de manière agrégée.
+<b>Finalité et base légale :</b> répondre à votre demande (consentement et mesures précontractuelles, art. 6.1.a et 6.1.b du RGPD).
+<b>Conservation :</b> le temps nécessaire pour traiter la demande et, le cas échéant, la relation commerciale.
+<b>Destinataires :</b> aucune donnée n'est cédée à des tiers, sauf obligation légale. L'hébergement du site et les statistiques de visite sont fournis par Cloudflare, Inc.
+<b>Droits :</b> accès, rectification, effacement, opposition, limitation et portabilité en écrivant à <a href="mailto:info@clinua.com">info@clinua.com</a>. Vous pouvez introduire une réclamation auprès de l'Agence espagnole de protection des données (aepd.es).
+Les données des patients gérées dans l'application <span class="bn">Cli<span>nua</span></span> sont régies par le contrat de sous-traitance conclu avec chaque centre.

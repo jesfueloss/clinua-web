@@ -1,0 +1,164 @@
+Clinua
+Logiciel de gestion de cabinet complet (pas seulement un agenda) pour kinésithérapeutes, psychologues et professionnels de santé indépendants : dossier patient et notes de séance, admission du patient avec signature RGPD, agenda avec prise de rendez-vous en ligne, forfaits de séances et facturation avec VeriFactu.
+Offre Indépendant, par mois + TVA. Essai gratuit de 7 jours.
+Je suis kinésithérapeute indépendant : Clinua me convient-il ?
+Oui. Il est pensé pour ceux qui exercent à leur compte : agenda avec prise de rendez-vous en ligne 24 h/24, rappels automatiques, dossier patient avec les notes de chaque séance, forfaits de séances et factures avec VeriFactu, pour 21 €/mois + TVA et sans engagement. Vous l'essayez 7 jours gratuitement, sans carte.
+Clinua est-il seulement un agenda de rendez-vous ?
+Non. Clinua est un logiciel de gestion de cabinet complet pour les professionnels de santé indépendants. En plus de l'agenda avec prise de rendez-vous en ligne et des rappels, il comprend le dossier patient avec les notes de chaque séance (SOAP) et un code PIN par patient, l'admission du patient avec signature du consentement à la protection des données sur son téléphone, des rapports et attestations avec votre logo, des forfaits de séances, la facturation avec TVA, IRPF, factures rectificatives et VeriFactu, et des statistiques. Le tout pour 21 €/mois + TVA.
+Combien ça coûte ?
+L'offre Indépendant coûte 21 €/mois + TVA, tout compris : patients illimités, prise de rendez-vous en ligne, dossier patient, facturation et VeriFactu. Pour les centres avec plusieurs praticiens, nous préparons une offre sur mesure.
+Mes patients peuvent-ils prendre rendez-vous en ligne ?
+Oui. Vous avez votre propre page de réservation à partager sur WhatsApp, Instagram ou votre site. Le patient choisit le service, le praticien et un créneau libre, et reçoit un e-mail de confirmation. Vous décidez si le rendez-vous se confirme seul ou si vous le validez.
+Dois-je installer quelque chose ?
+Non. Clinua fonctionne dans le navigateur, sur ordinateur, tablette ou téléphone.
+Où sont stockées les données ?
+Sur des serveurs situés dans l'Union européenne, avec des sauvegardes chiffrées quotidiennes.
+Est-il conforme à VeriFactu ?
+Oui. Les factures sont enregistrées et transmises à l'administration fiscale espagnole (AEAT) par un prestataire certifié, avec le QR code sur la facture imprimée.
+Puis-je l'essayer avant de saisir de vraies données ?
+Oui. Vous pouvez charger des données d'exemple et les supprimer quand vous avez terminé.
+Peut-on supprimer des patients ?
+Ils sont archivés, car le dossier médical doit être conservé. Les demandes d'effacement sont enregistrées dans « Données et droits ».
+Puis-je vendre des forfaits de séances ?
+Oui. Vous créez vos forfaits (par exemple, 5 séances), vous les vendez avec leur facture et chaque rendez-vous effectué décompte une séance. Vous et votre patient voyez toujours combien il en reste.
+Et si j'utilise déjà Doctoralia pour mes rendez-vous ?
+Vous pouvez continuer à l'utiliser pour que de nouveaux patients vous trouvent. Clinua gère le dossier patient, les rappels et les factures. Aujourd'hui, ils ne se connectent pas automatiquement : vous reportez dans votre agenda Clinua les rendez-vous arrivés par Doctoralia, et vous importez vos patients en une fois avec un fichier Excel ou CSV.
+Puis-je reprendre mes patients d'un autre logiciel ?
+Oui : exportez-les en Excel ou CSV et importez-les dans Patients → Importer. Clinua vérifie les numéros d'identité et les doublons.
+Puis-je bloquer des heures ou poser des congés ?
+Oui. Vous bloquez une plage (par exemple, de 10 h à 12 h), plusieurs jours de congés ou un jour férié pour tout le centre. Cela apparaît dans votre calendrier et n'est pas proposé aux patients lors de la prise de rendez-vous en ligne.
+Que se passe-t-il à la fin de l'essai ?
+Vos données restent enregistrées. Pour continuer, vous activez l'offre Indépendant (21 €/mois + TVA).
+Et si je commence seul et que j'embauche quelqu'un ensuite ?
+Écrivez-nous et nous vous préparons l'offre sur mesure pour centres. Nous transférons votre compte avec toutes vos données pour que vous puissiez ajouter votre équipe.
+Gestion de cabinet pour kinés, psychologues et professionnels de santé indépendants : dossier patient, rendez-vous en ligne, forfaits et factures VeriFactu. 21 €/mois.
+Clinua · Votre cabinet, sans paperasse
+Agenda, dossier patient, facturation avec VeriFactu et RGPD dans un seul logiciel.
+Clinua · Votre cabinet, organisé sans paperasse
+Agenda Clinua en vue semaine, du lundi au vendredi, avec les rendez-vous de chaque jour par heure et par patient
+Page de réservation Clinua : le patient choisit un jour dans les deux semaines à venir et un horaire libre
+Note d'évolution au format SOAP d'un patient fictif, avec subjectif, objectif, évaluation et plan
+Liste des factures Clinua avec le total encaissé, le reste à encaisser et le statut de chaque facture
+Spécialités, si vous travaillez avec des mutuelles, quel logiciel vous utilisez…
+Patient fict…
+Rappel par e-mail programmé
+Demande envoyée · mer. 2, 11:00
+J'ai lu la <a href="/privacidad">politique de confidentialité</a> et j'accepte que <span class="bn">Cli<span>nua</span></span> utilise ces données pour répondre à ma demande. *
+Logiciel de gestion de cabinet pour professionnels de santé indépendants | Clinua
+Fonctionnalités
+Pour qui
+Tarifs
+Centres
+FAQ
+Connexion
+Votre cabinet, <em>organisé</em> sans paperasse
+Logiciel de gestion de cabinet pour kinésithérapeutes, psychologues et professionnels de santé indépendants : agenda avec prise de rendez-vous en ligne, dossier patient et factures avec VeriFactu.
+<a class="btn" href="https://app.clinua.com/registro">Essai gratuit de 7 jours</a><a class="btn o" href="#funciones">Voir les fonctionnalités</a>
+21 €/mois + TVA après l'essai. Sans carte pour commencer.
+VeriFactu via un prestataire certifié
+RGPD
+Validation en deux étapes
+Données dans l'UE
+Moins de rendez-vous manqués, moins de paperasse
+Vos patients réservent seuls
+Partagez votre lien sur WhatsApp, Instagram ou Google et ils prennent rendez-vous sur vos créneaux libres, à toute heure. Fini les appels en pleine séance.
+Le dossier patient en un instant
+En ouvrant le rendez-vous, vous voyez le résumé de ses dernières séances et rédigez la note du jour. Seul le personnel soignant y a accès, et vous pouvez la protéger par un code PIN.
+Des factures VeriFactu en un clic
+Une par rendez-vous ou une par mois et par patient, avec TVA, IRPF et le QR code de l'administration fiscale. Le patient la reçoit par e-mail et votre comptable dispose de son récapitulatif trimestriel.
+Moins de patients absents
+Rappel automatique la veille. Si quelqu'un ne vient pas, un avertissement s'affiche à son prochain rendez-vous.
+Faites revenir ceux qui abandonnent
+Votre tableau de bord vous indique qui ne vient plus depuis des semaines avec un traitement inachevé.
+Admission du patient sans papier
+Il remplit ses informations sur son téléphone et signe le consentement à la protection des données avec le doigt.
+Et aussi : forfaits de séances, statistiques, attestations et rapports avec votre logo, congés et jours fériés, import depuis Excel et validation en deux étapes.
+Pour qui ?
+Pour tout professionnel de santé qui exerce à son compte.
+Kinésithérapeutes
+Séances avec notes d'évolution, forfaits et une facture mensuelle par patient en un clic. <a href="software-fisioterapeutas">Voir Clinua pour les kinésithérapeutes</a>
+Psychologues
+Notes de séance confidentielles protégées par PIN et consentement signé par le patient depuis son téléphone. <a href="software-psicologos">Voir Clinua pour les psychologues</a>
+Diététiciens-nutritionnistes
+Des suivis qui ne se perdent pas, des forfaits de suivi et la prise de rendez-vous en ligne depuis Instagram. <a href="software-nutricionistas">Voir Clinua pour les diététiciens-nutritionnistes</a>
+Orthophonistes
+Facture mensuelle aux familles, rapports et attestations de présence avec votre logo. <a href="software-logopedas">Voir Clinua pour les orthophonistes</a>
+Podologues
+Vos prestations avec leur durée, prise de rendez-vous en ligne 24 h/24 et alerte pour les contrôles à prévoir. <a href="software-podologos">Voir Clinua pour les podologues</a>
+Ergothérapeutes
+Agenda sur le téléphone pour les visites à domicile, notes d'évolution et rapports. <a href="software-terapeutas-ocupacionales">Voir Clinua pour les ergothérapeutes</a>
+Médecine esthétique
+Prise de rendez-vous en ligne, forfaits de soins et factures avec la TVA bien détaillée. <a href="software-medicina-estetica">Voir Clinua pour la médecine esthétique</a>
+Comparatifs de logiciels pour <a href="comparativa-software-fisioterapeutas">kinésithérapeutes</a> · <a href="comparativa-software-psicologos">psychologues</a> · <a href="comparativa-software-nutricionistas">nutritionnistes</a> · <a href="comparativa-software-logopedas">orthophonistes</a> · <a href="comparativa-software-podologos">podologues</a> · <a href="comparativa-software-terapeutas-ocupacionales">ergothérapeutes</a> · <a href="comparativa-software-medicina-estetica">médecine esthétique</a>.
+Tarif
+Prix hors TVA. VeriFactu inclus.
+Indépendant
+21 €<small>/mois + TVA</small>
+Votre agenda et la prise de rendez-vous en ligne
+Patients illimités
+Dossier patient protégé
+Formulaire d'admission avec signature
+Facturation avec TVA et IRPF
+VeriFactu inclus
+Rappels automatiques
+Forfaits de séances et statistiques
+<a class="btn lg" href="https://app.clinua.com/registro">Essai gratuit de 7 jours</a>
+Sans carte et sans engagement.
+Vous commencez aujourd'hui
+<strong>Créez votre compte.</strong> Vous vous inscrivez vous-même en 5 minutes.
+<strong>Ajoutez vos prestations et vos horaires.</strong> Si vous voulez, chargez des données d'exemple pour essayer.
+<strong>Partagez votre lien de réservation.</strong> Vos patients peuvent déjà prendre rendez-vous.
+Vous avez un centre avec plusieurs praticiens ?
+<span class="bn">Cli<span>nua</span></span> convient aussi aux centres : chaque personne ne voit que ce dont elle a besoin.
+<span class="sr">Autorisation</span>
+<span class="lgl">Administration</span><span class="shl" aria-hidden="true">Admin.</span>
+<span class="lgl">Soignant</span><span class="shl" aria-hidden="true">Soign.</span>
+<span class="lgl">Infirmier</span><span class="shl" aria-hidden="true">Infirm.</span>
+<span class="lgl">Accueil</span><span class="shl" aria-hidden="true">Accueil</span>
+Patients et rendez-vous
+<span class="tick" aria-hidden="true"></span><span class="sr">Oui</span>
+Dossier patient et notes
+<span aria-hidden="true">—</span><span class="sr">Non</span>
+Facturation
+Paramètres, utilisateurs et RGPD
+Offre pour centres, sur mesure
+Plusieurs praticiens avec leur agenda
+Accueil et administration
+Honoraires par praticien et factures aux mutuelles
+Un ou plusieurs centres
+Aide à la configuration initiale
+Nous vous le montrons avec des données d'exemple. Ou écrivez à <a href="mailto:info@clinua.com?subject=Plan%20para%20centro">info@clinua.com</a>
+Demandez votre proposition
+Parlez-nous de votre centre. Nous vous répondons sous 1 à 2 jours ouvrés.
+Nom et prénom *
+Nom du centre ou du cabinet *
+E-mail *
+Téléphone
+Nombre de praticiens
+Choisir
+Plus de 30
+Nombre de centres
+4 ou plus
+Quel agenda utilisez-vous aujourd'hui ?
+Doctoralia
+Doctolib
+Un autre logiciel
+Papier ou Excel
+De quoi avez-vous besoin ?
+Ne pas remplir
+politique de confidentialité
+Envoyer la demande
+Questions fréquentes
+Non. <span class="bn">Cli<span>nua</span></span> est un logiciel de gestion de cabinet complet pour les professionnels de santé indépendants. En plus de l'agenda avec prise de rendez-vous en ligne et des rappels, il comprend le dossier patient avec les notes de chaque séance (SOAP) et un code PIN par patient, l'admission du patient avec signature du consentement à la protection des données sur son téléphone, des rapports et attestations avec votre logo, des forfaits de séances, la facturation avec TVA, IRPF, factures rectificatives et VeriFactu, et des statistiques. Le tout pour 21 €/mois + TVA.
+Non. <span class="bn">Cli<span>nua</span></span> fonctionne dans le navigateur, sur ordinateur, tablette ou téléphone.
+<a href="/aviso-legal">Mentions légales</a><a href="/privacidad">Confidentialité</a><a href="/cookies">Cookies</a><a href="mailto:info@clinua.com">info@clinua.com</a><a href="https://www.linkedin.com/company/clinua/" rel="noopener me" target="_blank">LinkedIn</a><a href="https://app.clinua.com/login">Connexion</a>
+© 2026 <span class="bn">Cli<span>nua</span></span> · Logiciel de gestion pour professionnels de santé.
+Cette page n'existe pas.
+Page introuvable · Clinua
+Nous ne trouvons pas cette page
+L'adresse est peut-être mal saisie, ou la page n'existe plus.
+<a class="btn" href="/">Aller à l'accueil</a>
+Clinua pour chaque profession
+<a href="/software-fisioterapeutas">Kinésithérapeutes</a> · <a href="/software-psicologos">Psychologues</a> · <a href="/software-nutricionistas">Diététiciens-nutritionnistes</a> · <a href="/software-logopedas">Orthophonistes</a> · <a href="/software-podologos">Podologues</a> · <a href="/software-terapeutas-ocupacionales">Ergothérapeutes</a> · <a href="/software-medicina-estetica">Médecine esthétique</a>
+Vous cherchiez l'application ? <a href="https://app.clinua.com/login">Connectez-vous à votre compte</a>.
+<a href="/aviso-legal">Mentions légales</a><a href="/privacidad">Confidentialité</a><a href="/cookies">Cookies</a><a href="mailto:info@clinua.com">info@clinua.com</a>

@@ -1,0 +1,164 @@
+Clinua
+Complete practice management software (not just a scheduler) for self-employed physiotherapists, psychologists and healthcare professionals: clinical records and session notes, patient intake with GDPR signature, calendar with online booking, session packages and invoicing with VeriFactu.
+Self-employed plan, per month + VAT. 7-day free trial.
+I'm a self-employed physiotherapist. Is Clinua right for me?
+Yes. It's built for people who run their own practice: calendar with 24-hour online booking, automatic reminders, clinical records with notes for every session, session packages and invoices with VeriFactu, for €21/month + VAT with no lock-in. Try it free for 7 days, no card needed.
+Is Clinua just an appointment calendar?
+No. Clinua is complete practice management software for self-employed healthcare professionals. Besides the calendar with online booking and reminders, it includes clinical records with notes for every session (SOAP) and a PIN per patient, patient intake with the data protection consent signed on their phone, reports and certificates with your logo, session packages, invoicing with VAT, IRPF, corrective invoices and VeriFactu, and statistics. All for €21/month + VAT.
+How much does it cost?
+The Self-employed plan costs €21/month + VAT, with everything included: unlimited patients, online booking, clinical records, invoicing and VeriFactu. For practices with several professionals we prepare a tailored plan.
+Can my patients book online?
+Yes. You get your own booking page that you can share on WhatsApp, Instagram or your website. The patient picks a service, a professional and a free slot, and gets a confirmation email. You decide whether bookings are confirmed automatically or you review them.
+Do I need to install anything?
+No. Clinua runs in the browser, on a computer, tablet or phone.
+Where is the data stored?
+On servers in the European Union, with daily encrypted backups.
+Does it comply with VeriFactu?
+Yes. Invoices are registered and sent to the Spanish Tax Agency (AEAT) through a certified provider, with the QR code on the printed invoice.
+Can I try it before entering real data?
+Yes. You can load sample data and delete it when you're done.
+Can patients be deleted?
+They are archived, because clinical records must be kept. Erasure requests are logged in «Data and rights».
+Can I sell session packages?
+Yes. You create your packages (for example, 5 sessions), sell them with their invoice, and each completed appointment uses up one session. You and your patient can always see how many are left.
+What if I already use Doctoralia to get bookings?
+You can keep using it so new patients find you. Clinua handles clinical records, reminders and invoices. Today they don't connect automatically: you add the appointments that come through Doctoralia to your Clinua calendar, and you bring your patients over in one go with an Excel or CSV file.
+Can I bring my patients from another program?
+Yes: export them to Excel or CSV and import them in Patients → Import. Clinua checks ID numbers and duplicates.
+Can I block out hours or add holidays?
+Yes. You can block a time slot (for example, 10 to 12), several days of holiday or a public holiday for the whole practice. It shows on your calendar and isn't offered to patients in online booking.
+What happens when the trial ends?
+Your data stays saved. To carry on, you activate the Self-employed plan (€21/month + VAT).
+What if I start on my own and hire someone later?
+Write to us and we'll prepare a tailored plan for practices. We move your account with all your data so you can add your team.
+Practice management for self-employed physios, psychologists and healthcare professionals: clinical records, online booking, session packages and VeriFactu invoices. €21/month.
+Clinua · Your practice, without the paperwork
+Calendar, clinical records, invoicing with VeriFactu and GDPR in one program.
+Clinua · Your practice, organised without the paperwork
+Clinua calendar in week view, Monday to Friday, with each day's appointments by time and patient
+Clinua booking page: the patient picks a day in the next two weeks and a free time
+SOAP progress note for a sample patient, with subjective, objective, assessment and plan
+Clinua invoice list with the total collected, the amount outstanding and the status of each invoice
+Specialities, whether you work with insurers, which program you're coming from…
+Sample patie…
+Email reminder scheduled
+Booking sent · Wed 2, 11:00
+I have read the <a href="/privacidad">privacy policy</a> and agree that <span class="bn">Cli<span>nua</span></span> may use this data to reply to my request. *
+Practice management software for self-employed healthcare professionals | Clinua
+Features
+Who it's for
+Pricing
+Practices
+FAQ
+Log in
+Your practice, <em>organised</em> without the paperwork
+Practice management software for self-employed physiotherapists, psychologists and healthcare professionals: calendar with online booking, clinical records and invoices with VeriFactu.
+<a class="btn" href="https://app.clinua.com/registro">Try 7 days free</a><a class="btn o" href="#funciones">See features</a>
+€21/month + VAT after the trial. No card needed to start.
+VeriFactu via a certified provider
+GDPR
+Two-step verification
+Data in the EU
+Fewer no-shows, less paperwork
+Your patients book on their own
+Share your link on WhatsApp, Instagram or Google and they book into your free slots, at any time. No more calls in the middle of a session.
+Clinical records right away
+When you open the appointment you see a summary of their last sessions and write today's note. Only clinical staff can see it, and you can protect it with a PIN.
+Invoices with VeriFactu in one click
+One per appointment or one a month per patient, with VAT, IRPF and the Tax Agency QR code. The patient gets it by email and your accountant gets a quarterly summary.
+Fewer patients who don't turn up
+Automatic reminder the day before. If someone misses an appointment, you get a warning at their next one.
+Win back those who drop out
+Your dashboard tells you who hasn't been in for weeks with their treatment half done.
+Patient intake without paper
+They fill in their details on their phone and sign the data protection form with their finger.
+And also: session packages, statistics, certificates and reports with your logo, holidays and public holidays, import from Excel and two-step verification.
+Who is it for?
+For any healthcare professional who runs their own practice.
+Physiotherapists
+Sessions with progress notes, packages and a monthly invoice per patient in one click. <a href="software-fisioterapeutas">See Clinua for physiotherapists</a>
+Psychologists
+Confidential session notes with a PIN and consent signed by the patient on their phone. <a href="software-psicologos">See Clinua for psychologists</a>
+Nutritionists
+Check-ups that don't get lost, follow-up packages and online booking from Instagram. <a href="software-nutricionistas">See Clinua for nutritionists</a>
+Speech therapists
+Monthly invoice to families, reports and attendance certificates with your logo. <a href="software-logopedas">See Clinua for speech therapists</a>
+Podiatrists
+Your services with their duration, 24-hour online booking and alerts for pending check-ups. <a href="software-podologos">See Clinua for podiatrists</a>
+Occupational therapists
+Calendar on your phone for home visits, progress notes and reports. <a href="software-terapeutas-ocupacionales">See Clinua for occupational therapists</a>
+Aesthetic medicine
+Online booking, treatment packages and invoices with VAT properly itemised. <a href="software-medicina-estetica">See Clinua for aesthetic medicine</a>
+Software comparisons for <a href="comparativa-software-fisioterapeutas">physiotherapists</a> · <a href="comparativa-software-psicologos">psychologists</a> · <a href="comparativa-software-nutricionistas">nutritionists</a> · <a href="comparativa-software-logopedas">speech therapists</a> · <a href="comparativa-software-podologos">podiatrists</a> · <a href="comparativa-software-terapeutas-ocupacionales">occupational therapists</a> · <a href="comparativa-software-medicina-estetica">aesthetic medicine</a>.
+Price
+Prices exclude VAT. VeriFactu included.
+Self-employed
+€21<small>/month + VAT</small>
+Your calendar and online booking
+Unlimited patients
+Protected clinical records
+Intake form with signature
+Invoicing with VAT and IRPF
+VeriFactu included
+Automatic reminders
+Session packages and statistics
+<a class="btn lg" href="https://app.clinua.com/registro">Try 7 days free</a>
+No card, no lock-in.
+Start today
+<strong>Create your account.</strong> Sign up yourself in 5 minutes.
+<strong>Add your services and your hours.</strong> If you like, load sample data to try it out.
+<strong>Share your booking link.</strong> Your patients can now book.
+Do you run a practice with more professionals?
+<span class="bn">Cli<span>nua</span></span> also works for practices: each person sees only what they need.
+<span class="sr">Permission</span>
+<span class="lgl">Administration</span><span class="shl" aria-hidden="true">Admin</span>
+<span class="lgl">Clinician</span><span class="shl" aria-hidden="true">Clin.</span>
+<span class="lgl">Nursing</span><span class="shl" aria-hidden="true">Nurs.</span>
+<span class="lgl">Reception</span><span class="shl" aria-hidden="true">Recep.</span>
+Patients and appointments
+<span class="tick" aria-hidden="true"></span><span class="sr">Yes</span>
+Clinical records and notes
+<span aria-hidden="true">—</span><span class="sr">No</span>
+Invoicing
+Settings, users and GDPR
+Plan for practices, tailored
+Several professionals, each with their calendar
+Reception and administration
+Fees per professional and invoices to insurers
+One or several locations
+Help with the initial setup
+We'll show you with sample data. Or email <a href="mailto:info@clinua.com?subject=Plan%20para%20centro">info@clinua.com</a>
+Ask for a proposal
+Tell us about your practice. We reply within 1–2 working days.
+Full name *
+Practice or clinic name *
+Email *
+Phone
+No. of professionals
+Choose
+More than 30
+No. of locations
+4 or more
+Which calendar do you use now?
+Doctoralia
+Doctolib
+Another program
+Paper or Excel
+What do you need?
+Leave blank
+privacy policy
+Send request
+Frequently asked questions
+No. <span class="bn">Cli<span>nua</span></span> is complete practice management software for self-employed healthcare professionals. Besides the calendar with online booking and reminders, it includes clinical records with notes for every session (SOAP) and a PIN per patient, patient intake with the data protection consent signed on their phone, reports and certificates with your logo, session packages, invoicing with VAT, IRPF, corrective invoices and VeriFactu, and statistics. All for €21/month + VAT.
+No. <span class="bn">Cli<span>nua</span></span> runs in the browser, on a computer, tablet or phone.
+<a href="/aviso-legal">Legal notice</a><a href="/privacidad">Privacy</a><a href="/cookies">Cookies</a><a href="mailto:info@clinua.com">info@clinua.com</a><a href="https://www.linkedin.com/company/clinua/" rel="noopener me" target="_blank">LinkedIn</a><a href="https://app.clinua.com/login">Log in</a>
+© 2026 <span class="bn">Cli<span>nua</span></span> · Practice management software for healthcare professionals.
+This page doesn't exist.
+Page not found · Clinua
+We can't find this page
+The address may be mistyped, or the page may no longer exist.
+<a class="btn" href="/">Go to the home page</a>
+Clinua for each profession
+<a href="/software-fisioterapeutas">Physiotherapists</a> · <a href="/software-psicologos">Psychologists</a> · <a href="/software-nutricionistas">Nutritionists</a> · <a href="/software-logopedas">Speech therapists</a> · <a href="/software-podologos">Podiatrists</a> · <a href="/software-terapeutas-ocupacionales">Occupational therapists</a> · <a href="/software-medicina-estetica">Aesthetic medicine</a>
+Looking for the app? <a href="https://app.clinua.com/login">Log in to your account</a>.
+<a href="/aviso-legal">Legal notice</a><a href="/privacidad">Privacy</a><a href="/cookies">Cookies</a><a href="mailto:info@clinua.com">info@clinua.com</a>

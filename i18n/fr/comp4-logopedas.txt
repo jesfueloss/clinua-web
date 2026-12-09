@@ -1,0 +1,57 @@
+Logiciels pour orthophonistes indépendants : comparatif 2026
+Six logiciels pour orthophonistes indépendants, comparés selon le prix, le dossier, les forfaits, les rappels et VeriFactu, avec sources officielles.
+Pourquoi choisir Clinua si je suis orthophoniste indépendant ?
+Parce que vous avez une facture mensuelle par patient, des bilans, des attestations, des notes, des forfaits et VeriFactu pour 21 €/mois + TVA. Les familles peuvent remplir les informations et signer le consentement à la protection des données depuis leur téléphone.
+Puis-je faire une seule facture par mois et par enfant ?
+Oui. Clinua regroupe les séances du patient dans une facture mensuelle. Vous pouvez aussi facturer chaque séance ou vendre un forfait.
+Puis-je répéter un rendez-vous chaque semaine ?
+Clinua ne crée pas de rendez-vous hebdomadaires automatiquement : il faut les programmer un par un. Si vous avez beaucoup de créneaux fixes, tenez-en compte en comparant.
+D'après leurs sites officiels, au 30 novembre 2026, Clinua, PsicoGest (au choix de l'offre), byclinics, ClinicApp (en Premium) et Proclinica l'incluent. Medra indique sur son site qu'il est en développement. Demandez à chaque fournisseur si l'envoi à l'AEAT est actif et réclamez sa déclaration de conformité.
+Aujourd'hui, il n'inclut pas les rappels automatiques par WhatsApp, la synchronisation avec Google Agenda, les rendez-vous hebdomadaires qui se répètent seuls, les séances en visioconférence, les tests ou exercices d'orthophonie, un module pour les écoles ni TicketBAI. Les rappels sont envoyés par e-mail la veille.
+Il a été réalisé par l'équipe de Clinua, qui est l'un des logiciels comparés. Nous avons consulté les sites officiels le 30 novembre 2026, sans tester les autres logiciels. C'est une sélection de Clinua, pas une liste de tout le marché. Nous avons écarté des logiciels moins chers que Clinua qui, selon leurs sites, offrent aussi les fonctions comparées ou dont nous n'avons pas pu confirmer les différences. Ce tableau ne permet donc pas de savoir quel est le logiciel le moins cher. PsicoGest y figure parce que ses deux offres moins chères que Clinua limitent les patients actifs ; nous montrons ses trois prix. Il n'y a pas de notes et personne n'a payé pour y figurer. Dans le tableau comparatif, Clinua apparaît en premier parce que c'est notre logiciel. Les autres vont de l'abonnement mensuel payant le plus bas au plus élevé, sans compter les offres gratuites, promotions ni options. Le prix de Proclinica est classé tel qu'il apparaît, car il ne précise pas si l'abonnement mensuel inclut la TVA.
+Comparatif des logiciels pour orthophonistes
+Comparatif des logiciels pour orthophonistes (2026)
+Logiciels pour orthophonistes : comparatif 2026 | Clinua
+Comparez six options pour organiser les séances, les notes, les bilans pour les familles et les factures de votre cabinet d'orthophonie.
+Clinua : du travail avec les familles à la facture du mois
+Tout dans une offre à 21 €/mois + TVA, avec patients illimités, VeriFactu inclus et sans engagement.
+Moins de paperasse avec les familles
+Une facture par mois et par patient
+Regroupez toutes ses séances dans une facture. Vous pouvez aussi facturer à la séance ou vendre des forfaits.
+Préparez des bilans depuis la fiche pour la famille ou d'autres professionnels.
+Attestations de présence
+Établissez l'attestation d'un rendez-vous, ou d'un autre jour et horaire, avec votre signature et le logo de votre cabinet.
+La famille signe depuis chez elle
+Partagez un lien pour qu'elle remplisse les informations et signe le consentement à la protection des données depuis son téléphone.
+Préparez la séance suivante
+Notez comment elle s'est passée et retrouvez un résumé des dernières séances en ouvrant le rendez-vous.
+Enregistrez les absences
+Signalez les absences et les annulations tardives. Vous verrez l'avertissement au rendez-vous suivant.
+Ce tableau ne compare que les offres présentées et <b>n'est pas un classement du marché</b> : il existe d'autres logiciels moins chers. Nous n'incluons pas Medra, car son site indique que VeriFactu est en développement. Les sources figurent dans le tableau suivant.
+Options pour votre cabinet d'orthophonie
+<a href="https://www.psicogest.es/precios" rel="nofollow noopener" target="_blank">Tarifs</a><br><a href="https://www.psicogest.es/logopedia" rel="nofollow noopener" target="_blank">Spécialité</a>
+<a href="https://byclinics.com/es/precios-app-gestion/" rel="nofollow noopener" target="_blank">Tarifs</a><br><a href="https://byclinics.com/es/especialidades/software-logopedia/" rel="nofollow noopener" target="_blank">Spécialité</a>
+<a href="https://clinicapp.es/" rel="nofollow noopener" target="_blank">Tarifs</a><br><a href="https://clinicapp.es/software-para-logopedas" rel="nofollow noopener" target="_blank">Spécialité</a>
+Oui, avec décompte automatique
+<a href="https://proclinica.es/especialidades/logopedas" rel="nofollow noopener" target="_blank">Spécialité et prix</a><br><a href="https://proclinica.es/especialidades/multi-especialidad" rel="nofollow noopener" target="_blank">Forfaits</a>
+Medra
+39 €/mois (Starter) ou 59 € (Pro individuel), taxes en sus
+E-mail
+Notes de séance, objectifs et échelles
+En développement, selon son site
+<a href="https://medragb.com/" rel="nofollow noopener" target="_blank">Tarifs et fonctions</a>
+Vous travaillez à votre compte et faites une facture mensuelle à de nombreuses familles.
+Vous avez besoin de bilans et d'attestations de présence avec votre logo.
+Vous voulez que les familles signent le consentement à la protection des données depuis leur téléphone.
+Vous pouvez programmer les rendez-vous un par un.
+<b>Ce qu'il n'inclut pas aujourd'hui :</b> les rappels automatiques par WhatsApp, la synchronisation avec Google Agenda, les rendez-vous hebdomadaires qui se répètent seuls, les séances en visioconférence, les tests ou exercices d'orthophonie, un module pour les écoles ni TicketBAI. Si vous en avez besoin, comparez d'autres options.
+Ce qu'il faut vérifier si vous travaillez avec des enfants et des familles
+<b>Comment signe-t-on pour un mineur ?</b> Testez avec des données fictives et vérifiez qui signe et ce qui est enregistré.
+<b>Pouvez-vous facturer au mois ?</b> Testez avec plusieurs séances et vérifiez les informations de la personne qui paie.
+<b>Pouvez-vous répéter des rendez-vous ?</b> Si chaque enfant vient toujours à la même heure, vérifiez si vous pouvez programmer plusieurs semaines d'un coup.
+<b>Comment les séances sont-elles rattrapées ?</b> Demandez ce qu'il advient du forfait en cas d'absence ou d'annulation.
+<b>Devez-vous échanger avec les écoles ?</b> Vérifiez si un bilan suffit ou s'il vous faut un module dédié.
+<b>VeriFactu fonctionne-t-il déjà ?</b> Confirmez que l'envoi est actif et réclamez la déclaration de conformité.
+Nous comparons des logiciels qui ont une offre pour les orthophonistes en Espagne et publient leurs prix sur leur site. C'est une sélection de Clinua, pas une liste de tout le marché. Nous avons écarté des logiciels moins chers que Clinua qui, selon leurs sites, offrent aussi les fonctions comparées ou dont nous n'avons pas pu confirmer les différences. Ce tableau ne permet donc pas de savoir quel est le logiciel le moins cher. PsicoGest y figure parce que ses deux offres moins chères que Clinua limitent les patients actifs ; nous montrons ses trois prix. Le 30 novembre 2026, nous avons consulté les pages liées dans le tableau. Nous n'avons pas testé les autres logiciels, ni utilisé d'avis clients, ni été payés pour inclure qui que ce soit.
+Faites l'essai avec une famille fictive
+<a class="btn" href="https://app.clinua.com/registro">Essai gratuit de 7 jours</a> <a class="btn o" href="software-logopedas">Clinua pour les orthophonistes</a>
