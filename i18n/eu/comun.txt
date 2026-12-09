@@ -1,0 +1,164 @@
+Clinua
+Kudeaketa klinikorako programa osoa (ez agenda bat bakarrik) fisioterapeuta, psikologo eta osasun-profesional autonomoentzat: historia klinikoa eta saio-oharrak, pazientearen alta DBEO sinadurarekin, agenda lineako erreserbarekin, saio-bonuak eta fakturazioa VeriFacturekin.
+Autonomo plana, hilean + BEZ. 7 eguneko doako proba.
+Fisioterapeuta autonomoa naiz. Balio dit Clinuak?
+Bai. Bere kontura kontsulta egiten duenarentzat pentsatuta dago: agenda lineako erreserbarekin 24 orduz, oroigarri automatikoak, historia klinikoa saio bakoitzeko oharrekin, saio-bonuak eta fakturak VeriFacturekin, 21 €/hilean + BEZ, iraupen-konpromisorik gabe. 7 egunez doan probatzen duzu, txartelik gabe.
+Clinua hitzorduen agenda bat besterik ez da?
+Ez. Clinua osasun-profesional autonomoentzako kudeaketa klinikorako programa osoa da. Lineako erreserba duen agendaz eta oroigarriez gain, honako hauek ditu: historia klinikoa saio bakoitzeko oharrekin (SOAP) eta PIN bat paziente bakoitzeko, pazientearen alta datuen babeserako baimena mugikorrean sinatuta, txostenak eta egiaztagiriak zure logoarekin, saio-bonuak, fakturazioa BEZ, PFEZ, faktura zuzentzaileak eta VeriFacturekin, eta estatistikak. Dena 21 €/hilean + BEZ.
+Zenbat balio du?
+Autonomo planak 21 €/hilean + BEZ balio du, dena barne: paziente mugagabeak, lineako erreserba, historia klinikoa, fakturazioa eta VeriFactu. Profesional bat baino gehiago dituzten zentroentzat neurrira egindako plana prestatzen dugu.
+Nire pazienteek interneten bidez erreserba dezakete hitzordua?
+Bai. Zure erreserba-orri propioa duzu, WhatsApp, Instagram edo zure webgunearen bidez parteka dezakezuna. Pazienteak zerbitzua, profesionala eta tarte librea aukeratzen ditu, eta berrespen-mezua jasotzen du posta elektronikoz. Zuk erabakitzen duzu bere kabuz berresten den ala zuk berrikusten duzun.
+Zerbait instalatu behar dut?
+Ez. Clinuak nabigatzailean funtzionatzen du, ordenagailuan, tabletan edo mugikorrean.
+Non gordetzen dira datuak?
+Europar Batasuneko zerbitzarietan, egunero zifratutako segurtasun-kopiekin.
+VeriFactu betetzen du?
+Bai. Fakturak erregistratu eta AEATera bidaltzen dira hornitzaile ziurtatu baten bidez, QR kodea inprimatutako fakturan dutela.
+Probatu dezaket datu errealak sartu aurretik?
+Bai. Adibide-datuak karga ditzakezu eta amaitzean ezabatu.
+Pazienteak ezaba daitezke?
+Artxibatu egiten dira, historia klinikoa gorde egin behar delako. Ezabatzeko eskaerak «Datuak eta eskubideak» atalean erregistratzen dira.
+Saio-bonuak sal ditzaket?
+Bai. Zure bonuak sortzen dituzu (adibidez, 5 saio), bere fakturarekin saltzen dituzu, eta osatutako hitzordu bakoitzak saio bat deskontatzen du. Zuk eta zure pazienteak beti ikusten duzue zenbat geratzen zaizkion.
+Eta Doctoralia erabiltzen badut hitzorduak eskatzeko?
+Erabiltzen jarrai dezakezu paziente berriek aurki zaitzaten. Clinuak historia klinikoa, oroigarriak eta fakturak eramaten ditu. Gaur egun ez dira bere kabuz konektatzen: Doctoraliatik iristen diren hitzorduak zure Clinua agendan idazten dituzu, eta zure pazienteak behin betiko ekartzen dituzu Excel edo CSV fitxategi batekin.
+Beste programa batetik ekar ditzaket nire pazienteak?
+Bai: esportatu Excel edo CSV formatura eta inportatu Pazienteak → Inportatu atalean. Clinuak NANak eta bikoiztuak egiaztatzen ditu.
+Orduak blokeatu edo oporrak jar ditzaket?
+Bai. Tarte bat blokeatzen duzu (adibidez, 10etatik 12ak arte), opor-egun batzuk edo zentro osoko jai-egun bat. Zure egutegian ikusten da eta ez zaie pazienteei eskaintzen lineako erreserban.
+Zer gertatzen da proba amaitzean?
+Zure datuak gordeta jarraitzen dute. Jarraitzeko, Autonomo plana aktibatzen duzu (21 €/hilean + BEZ).
+Eta bakarrik hasten banaiz eta gero norbait kontratatzen badut?
+Idatzi iezaguzu eta zentroentzako neurrira egindako plana prestatuko dizugu. Zure kontua zure datu guztiekin pasatzen dugu, zure taldea gehitu ahal izateko.
+Kudeaketa klinikoa fisio, psikologo eta osasun-profesional autonomoentzat: historia klinikoa, lineako erreserba, bonuak eta VeriFactu fakturak. 21 €/hilean.
+Clinua · Zure kontsulta, paperik gabe
+Agenda, historia klinikoa, fakturazioa VeriFacturekin eta DBEO programa bakar batean.
+Clinua · Zure kontsulta, paperik gabe antolatuta
+Clinuaren agenda asteko ikuspegian, astelehenetik ostiralera, egun bakoitzeko hitzorduekin orduka eta pazienteka
+Clinuaren erreserba-orria: pazienteak hurrengo bi asteetako egun bat eta ordu libre bat aukeratzen ditu
+Adibideko paziente baten bilakaera-oharra SOAP formatuan, subjektiboa, objektiboa, balorazioa eta planarekin
+Clinuaren faktura-zerrenda, kobratutako guztizkoa, ordaintzeke dagoena eta faktura bakoitzaren egoerarekin
+Espezialitateak, mutuekin lan egiten duzuen, zein programatatik zatozten…
+Adibideko pazi…
+Posta bidezko oroigarria programatuta
+Erreserba bidalita · az. 2, 11:00
+<a href="/privacidad">Pribatutasun-politika</a> irakurri dut eta onartzen dut <span class="bn">Cli<span>nua</span></span>k datu hauek erabiltzea nire eskaerari erantzuteko. *
+Kudeaketa klinikorako softwarea osasun-profesional autonomoentzat | Clinua
+Funtzioak
+Norentzat
+Prezioak
+Zentroak
+Galderak
+Sartu
+Zure kontsulta, paperik gabe <em>antolatuta</em>
+Kudeaketa klinikorako programa fisioterapeuta, psikologo eta osasun-profesional autonomoentzat: agenda lineako erreserbarekin, historia klinikoa eta fakturak VeriFacturekin.
+<a class="btn" href="https://app.clinua.com/registro">Probatu 7 egun doan</a><a class="btn o" href="#funciones">Ikusi funtzioak</a>
+21 €/hilean + BEZ probaren ondoren. Txartelik gabe hasteko.
+VeriFactu hornitzaile ziurtatu baten bidez
+DBEO
+Bi urratseko egiaztapena
+Datuak EBn
+Huts gutxiago eta paper gutxiago
+Zure pazienteek beraiek erreserbatzen dute
+Partekatu zure esteka WhatsApp, Instagram edo Googlen bidez, eta zure tarte libreetan eskatzen dute hitzordua, edozein ordutan. Amaitu dira saio baten erdian datozen deiak.
+Historia klinikoa berehala
+Hitzordua irekitzean bere azken saioen laburpena ikusten duzu eta gaurko oharra idazten duzu. Osasun-langileek bakarrik ikusten dute, eta PIN batekin babes dezakezu.
+Fakturak VeriFacturekin klik batean
+Bat hitzordu bakoitzeko edo bat hilean paziente bakoitzeko, BEZ, PFEZ eta Ogasunaren QR kodearekin. Pazienteari posta elektronikoz iristen zaio, eta zure gestoreak hiruhileko laburpena du.
+Huts egiten duten paziente gutxiago
+Oroigarri automatikoa aurreko egunean. Norbaitek huts egiten badu, abisua agertzen zaizu bere hurrengo hitzorduan.
+Berreskuratu uzten dutenak
+Zure panelak esaten dizu nor daraman asteak etorri gabe tratamendua erdizka duela.
+Pazientearen alta paperik gabe
+Bere datuak mugikorrean betetzen ditu eta datuen babesa hatzarekin sinatzen du.
+Eta gainera: saio-bonuak, estatistikak, egiaztagiriak eta txostenak zure logoarekin, oporrak eta jaiegunak, Exceletik inportatzea eta bi urratseko egiaztapena.
+Norentzat da?
+Bere kontura kontsulta egiten duen edozein osasun-profesionalentzat.
+Fisioterapeutak
+Saioak bilakaera-oharrekin, bonuak eta hileko faktura bat paziente bakoitzeko klik batean. <a href="software-fisioterapeutas">Ikusi Clinua fisioterapeutentzat</a>
+Psikologoak
+Saio-ohar konfidentzialak PINarekin eta pazienteak bere mugikorretik sinatutako baimena. <a href="software-psicologos">Ikusi Clinua psikologoentzat</a>
+Nutrizionistak
+Galtzen ez diren berrikuspenak, jarraipen-bonuak eta lineako erreserba Instagrametik. <a href="software-nutricionistas">Ikusi Clinua nutrizionistentzat</a>
+Logopedak
+Hileko faktura familiei, txostenak eta asistentzia-egiaztagiriak zure logoarekin. <a href="software-logopedas">Ikusi Clinua logopedentzat</a>
+Podologoak
+Zure zerbitzuak bere iraupenarekin, lineako erreserba 24 orduz eta egiteke dauden berrikuspenen abisua. <a href="software-podologos">Ikusi Clinua podologoentzat</a>
+Terapeuta okupazionalak
+Agenda mugikorrean etxez etxe lan egiteko, bilakaera-oharrak eta txostenak. <a href="software-terapeutas-ocupacionales">Ikusi Clinua terapeuta okupazionalentzat</a>
+Medikuntza estetikoa
+Lineako erreserba, tratamendu-bonuak eta fakturak BEZa ondo banakatuta. <a href="software-medicina-estetica">Ikusi Clinua medikuntza estetikorako</a>
+Programen konparazioak: <a href="comparativa-software-fisioterapeutas">fisioterapeutak</a> · <a href="comparativa-software-psicologos">psikologoak</a> · <a href="comparativa-software-nutricionistas">nutrizionistak</a> · <a href="comparativa-software-logopedas">logopedak</a> · <a href="comparativa-software-podologos">podologoak</a> · <a href="comparativa-software-terapeutas-ocupacionales">terapeuta okupazionalak</a> · <a href="comparativa-software-medicina-estetica">medikuntza estetikoa</a>.
+Prezioa
+Prezioak BEZik gabe. VeriFactu barne.
+Autonomoa
+21 €<small>/hilean + BEZ</small>
+Zure agenda eta lineako erreserba
+Paziente mugagabeak
+Historia kliniko babestua
+Alta-inprimakia sinadurarekin
+Fakturazioa BEZ eta PFEZekin
+VeriFactu barne
+Oroigarri automatikoak
+Saio-bonuak eta estatistikak
+<a class="btn lg" href="https://app.clinua.com/registro">Probatu 7 egun doan</a>
+Txartelik gabe eta iraupen-konpromisorik gabe.
+Gaur hasten zara
+<strong>Sortu zure kontua.</strong> Zuk zeuk ematen duzu alta 5 minututan.
+<strong>Gehitu zure zerbitzuak eta ordutegia.</strong> Nahi baduzu, kargatu adibide-datuak probatzeko.
+<strong>Partekatu zure erreserba-esteka.</strong> Zure pazienteek hitzordua eska dezakete jada.
+Profesional gehiago dituen zentro bat duzu?
+<span class="bn">Cli<span>nua</span></span>k zentroentzat ere balio du: pertsona bakoitzak behar duena bakarrik ikusten du.
+<span class="sr">Baimena</span>
+<span class="lgl">Administrazioa</span><span class="shl" aria-hidden="true">Admin.</span>
+<span class="lgl">Osasun-langilea</span><span class="shl" aria-hidden="true">Osas.</span>
+<span class="lgl">Erizaintza</span><span class="shl" aria-hidden="true">Eriz.</span>
+<span class="lgl">Harrera</span><span class="shl" aria-hidden="true">Harr.</span>
+Pazienteak eta hitzorduak
+<span class="tick" aria-hidden="true"></span><span class="sr">Bai</span>
+Historia klinikoa eta oharrak
+<span aria-hidden="true">—</span><span class="sr">Ez</span>
+Fakturazioa
+Konfigurazioa, erabiltzaileak eta DBEO
+Zentroentzako plana, neurrira
+Hainbat profesional, bakoitza bere agendarekin
+Harrera eta administrazioa
+Profesional bakoitzaren ordainsariak eta mutuentzako fakturak
+Zentro bat edo gehiago
+Hasierako konfigurazioan laguntza
+Adibide-datuekin erakusten dizugu. Baita <a href="mailto:info@clinua.com?subject=Plan%20para%20centro">info@clinua.com</a> helbidean ere
+Eskatu zure proposamena
+Kontaiguzu nolakoa den zure zentroa. 1–2 lanegunetan erantzuten dizugu.
+Izen-abizenak *
+Zentroaren edo klinikaren izena *
+Posta elektronikoa *
+Telefonoa
+Profesional kopurua
+Aukeratu
+30 baino gehiago
+Zentro kopurua
+4 edo gehiago
+Zer agenda erabiltzen duzue orain?
+Doctoralia
+Doctolib
+Beste programa bat
+Papera edo Excel
+Zer behar duzu?
+Ez bete
+pribatutasun-politika
+Bidali eskaera
+Ohiko galderak
+Ez. <span class="bn">Cli<span>nua</span></span> osasun-profesional autonomoentzako kudeaketa klinikorako programa osoa da. Lineako erreserba duen agendaz eta oroigarriez gain, honako hauek ditu: historia klinikoa saio bakoitzeko oharrekin (SOAP) eta PIN bat paziente bakoitzeko, pazientearen alta datuen babeserako baimena mugikorrean sinatuta, txostenak eta egiaztagiriak zure logoarekin, saio-bonuak, fakturazioa BEZ, PFEZ, faktura zuzentzaileak eta VeriFacturekin, eta estatistikak. Dena 21 €/hilean + BEZ.
+Ez. <span class="bn">Cli<span>nua</span></span>k nabigatzailean funtzionatzen du, ordenagailuan, tabletan edo mugikorrean.
+<a href="/aviso-legal">Lege-oharra</a><a href="/privacidad">Pribatutasuna</a><a href="/cookies">Cookieak</a><a href="mailto:info@clinua.com">info@clinua.com</a><a href="https://www.linkedin.com/company/clinua/" rel="noopener me" target="_blank">LinkedIn</a><a href="https://app.clinua.com/login">Sartu</a>
+© 2026 <span class="bn">Cli<span>nua</span></span> · Kudeaketa-softwarea osasun-profesionalentzat.
+Orri hau ez dago.
+Ez da orria aurkitu · Clinua
+Ez dugu orri hau aurkitzen
+Baliteke helbidea gaizki idatzita egotea edo orria jada ez egotea.
+<a class="btn" href="/">Joan hasierara</a>
+Clinua lanbide bakoitzerako
+<a href="/software-fisioterapeutas">Fisioterapeutak</a> · <a href="/software-psicologos">Psikologoak</a> · <a href="/software-nutricionistas">Nutrizionistak</a> · <a href="/software-logopedas">Logopedak</a> · <a href="/software-podologos">Podologoak</a> · <a href="/software-terapeutas-ocupacionales">Terapeuta okupazionalak</a> · <a href="/software-medicina-estetica">Medikuntza estetikoa</a>
+Aplikazioaren bila zabiltza? <a href="https://app.clinua.com/login">Sartu zure kontuan</a>.
+<a href="/aviso-legal">Lege-oharra</a><a href="/privacidad">Pribatutasuna</a><a href="/cookies">Cookieak</a><a href="mailto:info@clinua.com">info@clinua.com</a>

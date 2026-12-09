@@ -1,0 +1,164 @@
+Clinua
+Programa de gestió clínica complet (no només una agenda) per a fisioterapeutes, psicòlegs i professionals sanitaris autònoms: història clínica i notes de sessió, alta del pacient amb signatura RGPD, agenda amb reserva en línia, bons de sessions i facturació amb VeriFactu.
+Pla Autònom, al mes + IVA. Prova gratuïta de 7 dies.
+Soc fisioterapeuta autònom, em serveix Clinua?
+Sí. Està pensat per a qui passa consulta pel seu compte: agenda amb reserva en línia 24 hores, recordatoris automàtics, història clínica amb notes de cada sessió, bons de sessions i factures amb VeriFactu, per 21 €/mes + IVA i sense permanència. El proves 7 dies gratis sense targeta.
+Clinua és només una agenda de cites?
+No. Clinua és un programa de gestió clínica complet per a sanitaris autònoms. A més de l'agenda amb reserva en línia i els recordatoris, inclou la història clínica amb notes de cada sessió (SOAP) i PIN per pacient, l'alta del pacient amb signatura del consentiment de protecció de dades al mòbil, informes i justificants amb el teu logo, bons de sessions, facturació amb IVA, IRPF, rectificatives i VeriFactu, i estadístiques. Tot per 21 €/mes + IVA.
+Quant costa?
+El pla Autònom costa 21 €/mes + IVA, amb tot inclòs: pacients il·limitats, reserva en línia, història clínica, facturació i VeriFactu. Per a centres amb diversos professionals preparem un pla a mida.
+Els meus pacients poden reservar cita per internet?
+Sí. Tens una pàgina de reserva pròpia que pots compartir per WhatsApp, Instagram o el teu web. El pacient tria servei, professional i hora lliure, i rep el correu de confirmació. Tu decideixes si es confirma sola o la revises.
+He d'instal·lar alguna cosa?
+No. Clinua funciona al navegador, a l'ordinador, la tauleta o el mòbil.
+On es guarden les dades?
+En servidors de la Unió Europea, amb còpies de seguretat xifrades diàries.
+Compleix amb VeriFactu?
+Sí. Les factures es registren i s'envien a l'AEAT mitjançant un proveïdor certificat, amb el QR a la factura impresa.
+Puc provar-ho abans de posar-hi dades reals?
+Sí. Pots carregar dades d'exemple i esborrar-les quan acabis.
+Es poden esborrar pacients?
+S'arxiven, perquè la història clínica s'ha de conservar. Les sol·licituds de supressió es registren a «Dades i drets».
+Puc vendre bons de sessions?
+Sí. Crees els teus bons (per exemple, 5 sessions), els vens amb la seva factura i cada cita completada descompta una sessió. Tu i el teu pacient veieu sempre quantes en queden.
+I si ja faig servir Doctoralia perquè em demanin cita?
+Pots continuar fent-la servir perquè et trobin pacients nous. Clinua porta la història clínica, els recordatoris i les factures. Avui no es connecten soles: les cites que arribin per Doctoralia les apuntes a la teva agenda de Clinua, i els teus pacients els portes d'una vegada amb un fitxer Excel o CSV.
+Puc portar els meus pacients d'un altre programa?
+Sí: exporta'ls a Excel o CSV i importa'ls a Pacients → Importar. Clinua revisa els DNI i els duplicats.
+Puc bloquejar hores o posar vacances?
+Sí. Bloqueges una franja (per exemple, de 10 a 12), diversos dies de vacances o un festiu de tot el centre. Es veu al teu calendari i no s'ofereix als pacients a la reserva en línia.
+Què passa quan acaba la prova?
+Les teves dades continuen guardades. Per continuar, actives el pla Autònom (21 €/mes + IVA).
+I si començo sol i després contracto algú?
+Escriu-nos i et preparem el pla per a centres a mida. Passem el teu compte amb totes les teves dades perquè hi puguis afegir el teu equip.
+Gestió clínica per a fisios, psicòlegs i sanitaris autònoms: història clínica, reserva en línia, bons i factures VeriFactu. 21 €/mes.
+Clinua · La teva consulta, sense paperassa
+Agenda, història clínica, facturació amb VeriFactu i RGPD en un sol programa.
+Clinua · La teva consulta, organitzada sense paperassa
+Agenda de Clinua en vista setmanal, de dilluns a divendres, amb les cites de cada dia per hora i pacient
+Pàgina de reserva de Clinua: el pacient tria un dia de les dues setmanes següents i una hora lliure
+Nota d'evolució en format SOAP d'un pacient d'exemple, amb subjectiu, objectiu, valoració i pla
+Llistat de factures de Clinua amb el total cobrat, el pendent i l'estat de cada factura
+Especialitats, si treballeu amb mútues, de quin programa veniu…
+Pacient d'exe…
+Recordatori per correu programat
+Reserva enviada · dc. 2, 11:00
+He llegit la <a href="/privacidad">política de privadesa</a> i accepto que <span class="bn">Cli<span>nua</span></span> faci servir aquestes dades per respondre la meva sol·licitud. *
+Programari de gestió clínica per a sanitaris autònoms | Clinua
+Funcions
+Per a qui
+Preus
+Centres
+Preguntes
+Entrar
+La teva consulta, <em>organitzada</em> sense paperassa
+Programa de gestió clínica per a fisioterapeutes, psicòlegs i sanitaris autònoms: agenda amb reserva en línia, història clínica i factures amb VeriFactu.
+<a class="btn" href="https://app.clinua.com/registro">Prova 7 dies gratis</a><a class="btn o" href="#funciones">Veure funcions</a>
+21 €/mes + IVA després de la prova. Sense targeta per començar.
+VeriFactu via proveïdor certificat
+RGPD
+Verificació en dos passos
+Dades a la UE
+Menys absències i menys paperassa
+Els teus pacients reserven sols
+Comparteix el teu enllaç per WhatsApp, Instagram o Google i demanen cita a les teves hores lliures, a qualsevol hora. S'han acabat les trucades enmig d'una sessió.
+Història clínica a l'instant
+En obrir la cita veus el resum de les seves últimes sessions i escrius la nota d'avui. Només la veu el personal sanitari i la pots protegir amb PIN.
+Factures amb VeriFactu en un clic
+Una per cita o una al mes per pacient, amb IVA, IRPF i el QR d'Hisenda. Li arriba al pacient per correu i el teu gestor té el resum trimestral.
+Menys pacients que no vénen
+Recordatori automàtic el dia abans. Si algú falta, et surt l'avís a la seva propera cita.
+Recupera qui ho deixa
+El teu tauler et diu qui fa setmanes que no ve amb el tractament a mitges.
+Alta del pacient sense papers
+Omple les seves dades al mòbil i signa la protecció de dades amb el dit.
+I a més: bons de sessions, estadístiques, justificants i informes amb el teu logo, vacances i festius, importació des d'Excel i verificació en dos passos.
+Per a qui és?
+Per a qualsevol professional sanitari que passa consulta pel seu compte.
+Fisioterapeutes
+Sessions amb notes d'evolució, bons i una factura mensual per pacient amb un clic. <a href="software-fisioterapeutas">Veure Clinua per a fisioterapeutes</a>
+Psicòlegs
+Notes de sessió confidencials amb PIN i consentiment signat pel pacient des del seu mòbil. <a href="software-psicologos">Veure Clinua per a psicòlegs</a>
+Nutricionistes
+Revisions que no es perden, bons de seguiment i reserva en línia des d'Instagram. <a href="software-nutricionistas">Veure Clinua per a nutricionistes</a>
+Logopedes
+Factura mensual a les famílies, informes i justificants d'assistència amb el teu logo. <a href="software-logopedas">Veure Clinua per a logopedes</a>
+Podòlegs
+Els teus serveis amb la seva durada, reserva en línia 24 h i avís de revisions pendents. <a href="software-podologos">Veure Clinua per a podòlegs</a>
+Terapeutes ocupacionals
+Agenda al mòbil per treballar a domicili, notes d'evolució i informes. <a href="software-terapeutas-ocupacionales">Veure Clinua per a terapeutes ocupacionals</a>
+Medicina estètica
+Reserva en línia, bons de tractaments i factures amb l'IVA ben desglossat. <a href="software-medicina-estetica">Veure Clinua per a medicina estètica</a>
+Comparatives de programes per a <a href="comparativa-software-fisioterapeutas">fisioterapeutes</a> · <a href="comparativa-software-psicologos">psicòlegs</a> · <a href="comparativa-software-nutricionistas">nutricionistes</a> · <a href="comparativa-software-logopedas">logopedes</a> · <a href="comparativa-software-podologos">podòlegs</a> · <a href="comparativa-software-terapeutas-ocupacionales">terapeutes ocupacionals</a> · <a href="comparativa-software-medicina-estetica">medicina estètica</a>.
+Preu
+Preus sense IVA. VeriFactu inclòs.
+Autònom
+21 €<small>/mes + IVA</small>
+La teva agenda i reserva en línia
+Pacients il·limitats
+Història clínica protegida
+Formulari d'alta amb signatura
+Facturació amb IVA i IRPF
+VeriFactu inclòs
+Recordatoris automàtics
+Bons de sessions i estadístiques
+<a class="btn lg" href="https://app.clinua.com/registro">Prova 7 dies gratis</a>
+Sense targeta i sense permanència.
+Comences avui
+<strong>Crea el teu compte.</strong> Et dones d'alta tu mateix en 5 minuts.
+<strong>Afegeix els teus serveis i el teu horari.</strong> Si vols, carrega dades d'exemple per provar.
+<strong>Comparteix el teu enllaç de reserva.</strong> Els teus pacients ja poden demanar cita.
+Tens un centre amb més professionals?
+<span class="bn">Cli<span>nua</span></span> també serveix per a centres: cada persona veu només el que necessita.
+<span class="sr">Permís</span>
+<span class="lgl">Administració</span><span class="shl" aria-hidden="true">Admin.</span>
+<span class="lgl">Sanitari</span><span class="shl" aria-hidden="true">Sanit.</span>
+<span class="lgl">Infermeria</span><span class="shl" aria-hidden="true">Inferm.</span>
+<span class="lgl">Recepció</span><span class="shl" aria-hidden="true">Recep.</span>
+Pacients i cites
+<span class="tick" aria-hidden="true"></span><span class="sr">Sí</span>
+Història clínica i notes
+<span aria-hidden="true">—</span><span class="sr">No</span>
+Facturació
+Configuració, usuaris i RGPD
+Pla per a centres, a mida
+Diversos professionals amb la seva agenda
+Recepció i administració
+Honoraris per professional i factures a mútues
+Un o diversos centres
+Ajuda amb la configuració inicial
+T'ho ensenyem amb dades d'exemple. També a <a href="mailto:info@clinua.com?subject=Plan%20para%20centro">info@clinua.com</a>
+Demana la teva proposta
+Explica'ns com és el teu centre. Et responem en 1–2 dies laborables.
+Nom i cognoms *
+Nom del centre o clínica *
+Correu electrònic *
+Telèfon
+Nre. de professionals
+Tria
+Més de 30
+Nre. de centres
+4 o més
+Quina agenda feu servir ara?
+Doctoralia
+Doctolib
+Un altre programa
+Paper o Excel
+Què necessites?
+No ho omplis
+política de privadesa
+Enviar sol·licitud
+Preguntes freqüents
+No. <span class="bn">Cli<span>nua</span></span> és un programa de gestió clínica complet per a sanitaris autònoms. A més de l'agenda amb reserva en línia i els recordatoris, inclou la història clínica amb notes de cada sessió (SOAP) i PIN per pacient, l'alta del pacient amb signatura del consentiment de protecció de dades al mòbil, informes i justificants amb el teu logo, bons de sessions, facturació amb IVA, IRPF, rectificatives i VeriFactu, i estadístiques. Tot per 21 €/mes + IVA.
+No. <span class="bn">Cli<span>nua</span></span> funciona al navegador, a l'ordinador, la tauleta o el mòbil.
+<a href="/aviso-legal">Avís legal</a><a href="/privacidad">Privadesa</a><a href="/cookies">Galetes</a><a href="mailto:info@clinua.com">info@clinua.com</a><a href="https://www.linkedin.com/company/clinua/" rel="noopener me" target="_blank">LinkedIn</a><a href="https://app.clinua.com/login">Entrar</a>
+© 2026 <span class="bn">Cli<span>nua</span></span> · Programari de gestió per a professionals sanitaris.
+Aquesta pàgina no existeix.
+Pàgina no trobada · Clinua
+No trobem aquesta pàgina
+Potser l'adreça està mal escrita o la pàgina ja no existeix.
+<a class="btn" href="/">Anar a la portada</a>
+Clinua per a cada professió
+<a href="/software-fisioterapeutas">Fisioterapeutes</a> · <a href="/software-psicologos">Psicòlegs</a> · <a href="/software-nutricionistas">Nutricionistes</a> · <a href="/software-logopedas">Logopedes</a> · <a href="/software-podologos">Podòlegs</a> · <a href="/software-terapeutas-ocupacionales">Terapeutes ocupacionals</a> · <a href="/software-medicina-estetica">Medicina estètica</a>
+Buscaves l'app? <a href="https://app.clinua.com/login">Entra al teu compte</a>.
+<a href="/aviso-legal">Avís legal</a><a href="/privacidad">Privadesa</a><a href="/cookies">Galetes</a><a href="mailto:info@clinua.com">info@clinua.com</a>
