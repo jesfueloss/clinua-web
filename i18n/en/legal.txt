@@ -1,7 +1,7 @@
 Clinua legal notice.
 Legal notice · Clinua
 Legal notice
-Site owner: <span class="ph">[RAZÓN SOCIAL]</span>, tax ID (NIF) <span class="ph">[NIF]</span>, address <span class="ph">[DIRECCIÓN]</span>, email <a href="mailto:info@clinua.com">info@clinua.com</a>. <span class="ph">[DATOS REGISTRALES, si procede]</span>.
+Site owner: Jesús Fuentes, trading as <span class="bn">Cli<span>nua</span></span>, tax ID (NIF) 30247145Y, address Avenida Joan Miró, 1, Torrejón de Ardoz (Madrid), email <a href="mailto:info@clinua.com">info@clinua.com</a>.
 This site provides information about <span class="bn">Cli<span>nua</span></span>, management software for healthcare practices. Using the site means accepting this notice. The content, brand and design belong to the owner and may not be reproduced without permission.
 The owner is not responsible for misuse of the content or for linked sites. Spanish law applies (Law 34/2002 on Information Society Services).
 © 2026 <span class="bn">Cli<span>nua</span></span> · Management software for healthcare practices.
@@ -15,7 +15,7 @@ The application (the «Log in» button) is on another domain and only uses the t
 Clinua privacy policy.
 Privacy policy · Clinua
 Privacy policy
-<b>Controller:</b> <span class="ph">[RAZÓN SOCIAL]</span>, tax ID (NIF) <span class="ph">[NIF]</span>, email <a href="mailto:info@clinua.com">info@clinua.com</a>.
+<b>Controller:</b> Jesús Fuentes, trading as <span class="bn">Cli<span>nua</span></span>, tax ID (NIF) 30247145Y, address Avenida Joan Miró, 1, Torrejón de Ardoz (Madrid), email <a href="mailto:info@clinua.com">info@clinua.com</a>.
 <b>What data we process:</b> what you send us by email when asking for information or a demo (name, practice, contact details and message). If you use the contact form or the practices form, we process the data you write in it.
 <b>Visit statistics:</b> we use Cloudflare Web Analytics, which does not use cookies or identify visitors. Cloudflare processes the IP address only to serve the site and count visits in aggregate.
 <b>Purpose and legal basis:</b> replying to your request (consent and pre-contractual steps, Art. 6(1)(a) and 6(1)(b) GDPR).

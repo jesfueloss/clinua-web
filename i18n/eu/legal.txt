@@ -1,7 +1,7 @@
 Clinuaren lege-oharra.
 Lege-oharra · Clinua
 Lege-oharra
-Webgunearen titularra: <span class="ph">[RAZÓN SOCIAL]</span>, IFZ <span class="ph">[NIF]</span>, helbidea <span class="ph">[DIRECCIÓN]</span>, posta elektronikoa <a href="mailto:info@clinua.com">info@clinua.com</a>. <span class="ph">[DATOS REGISTRALES, si procede]</span>.
+Webgunearen titularra: Jesús Fuentes, <span class="bn">Cli<span>nua</span></span> izen komertzialarekin, IFZ 30247145Y, helbidea Avenida Joan Miró, 1, Torrejón de Ardoz (Madrid), posta elektronikoa <a href="mailto:info@clinua.com">info@clinua.com</a>.
 Webgune honek <span class="bn">Cli<span>nua</span></span>ri buruzko informazioa ematen du, osasun-zentroak kudeatzeko softwarea. Webgunea erabiltzeak ohar hau onartzea dakar. Edukiak, marka eta diseinua titularrarenak dira; ezin dira erreproduzitu baimenik gabe.
 Titularra ez da edukien erabilera desegokiaren ezta estekatutako webguneen erantzule. Espainiako legedia aplikatzen da (Informazioaren Gizarteko Zerbitzuei buruzko 34/2002 Legea).
 © 2026 <span class="bn">Cli<span>nua</span></span> · Osasun-zentroak kudeatzeko softwarea.
@@ -15,7 +15,7 @@ Aplikazioa («Sartu» botoia) beste domeinu batean dago, eta saioa hasteko behar
 Clinuaren pribatutasun-politika.
 Pribatutasun-politika · Clinua
 Pribatutasun-politika
-<b>Arduraduna:</b> <span class="ph">[RAZÓN SOCIAL]</span>, IFZ <span class="ph">[NIF]</span>, posta elektronikoa <a href="mailto:info@clinua.com">info@clinua.com</a>.
+<b>Arduraduna:</b> Jesús Fuentes, <span class="bn">Cli<span>nua</span></span> izen komertzialarekin, IFZ 30247145Y, helbidea Avenida Joan Miró, 1, Torrejón de Ardoz (Madrid), posta elektronikoa <a href="mailto:info@clinua.com">info@clinua.com</a>.
 <b>Zer datu tratatzen ditugun:</b> informazioa edo erakustaldi bat eskatzean posta elektronikoz bidaltzen dizkiguzunak (izena, zentroa, harremanetarako datuak eta mezua). Harremanetarako inprimakia edo zentroena erabiltzen baduzu, bertan idazten dituzun datuak tratatzen ditugu.
 <b>Bisiten estatistikak:</b> Cloudflare Web Analytics erabiltzen dugu, ez du cookierik erabiltzen eta ez du bisitaria identifikatzen. Cloudflarek IP helbidea webgunea zerbitzatzeko eta bisitak modu bateratuan zenbatzeko bakarrik tratatzen du.
 <b>Helburua eta oinarri juridikoa:</b> zure eskaerari erantzutea (baimena eta kontratuaren aurreko neurriak, DBEOren 6.1.a eta 6.1.b art.).

@@ -1,7 +1,7 @@
 Mentions légales de Clinua.
 Mentions légales · Clinua
 Mentions légales
-Éditeur du site : <span class="ph">[RAZÓN SOCIAL]</span>, NIF <span class="ph">[NIF]</span>, adresse <span class="ph">[DIRECCIÓN]</span>, e-mail <a href="mailto:info@clinua.com">info@clinua.com</a>. <span class="ph">[DATOS REGISTRALES, si procede]</span>.
+Éditeur du site : Jesús Fuentes, sous le nom commercial <span class="bn">Cli<span>nua</span></span>, NIF 30247145Y, adresse Avenida Joan Miró, 1, Torrejón de Ardoz (Madrid), e-mail <a href="mailto:info@clinua.com">info@clinua.com</a>.
 Ce site présente <span class="bn">Cli<span>nua</span></span>, un logiciel de gestion pour les centres de santé. L'utilisation du site implique l'acceptation des présentes mentions. Les contenus, la marque et le design appartiennent à l'éditeur ; leur reproduction sans autorisation est interdite.
 L'éditeur n'est pas responsable de l'utilisation abusive des contenus ni des sites liés. Le droit espagnol s'applique (loi 34/2002 sur les services de la société de l'information).
 © 2026 <span class="bn">Cli<span>nua</span></span> · Logiciel de gestion pour les centres de santé.
@@ -15,7 +15,7 @@ L'application (bouton « Connexion ») se trouve sur un autre domaine et n'utili
 Politique de confidentialité de Clinua.
 Politique de confidentialité · Clinua
 Politique de confidentialité
-<b>Responsable du traitement :</b> <span class="ph">[RAZÓN SOCIAL]</span>, NIF <span class="ph">[NIF]</span>, e-mail <a href="mailto:info@clinua.com">info@clinua.com</a>.
+<b>Responsable du traitement :</b> Jesús Fuentes, sous le nom commercial <span class="bn">Cli<span>nua</span></span>, NIF 30247145Y, adresse Avenida Joan Miró, 1, Torrejón de Ardoz (Madrid), e-mail <a href="mailto:info@clinua.com">info@clinua.com</a>.
 <b>Données traitées :</b> celles que vous nous envoyez par e-mail pour demander des informations ou une démonstration (nom, centre, coordonnées et message). Si vous utilisez le formulaire de contact ou celui des centres, nous traitons les données que vous y saisissez.
 <b>Statistiques de visite :</b> nous utilisons Cloudflare Web Analytics, qui n'utilise pas de cookies et n'identifie pas les visiteurs. Cloudflare traite l'adresse IP uniquement pour servir le site et compter les visites de manière agrégée.
 <b>Finalité et base légale :</b> répondre à votre demande (consentement et mesures précontractuelles, art. 6.1.a et 6.1.b du RGPD).
