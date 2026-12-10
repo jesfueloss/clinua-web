@@ -1,7 +1,7 @@
 Aviso legal de Clinua.
 Aviso legal · Clinua
 Aviso legal
-Titular do sitio: <span class="ph">[RAZÓN SOCIAL]</span>, NIF <span class="ph">[NIF]</span>, domicilio <span class="ph">[DIRECCIÓN]</span>, correo <a href="mailto:info@clinua.com">info@clinua.com</a>. <span class="ph">[DATOS REGISTRALES, si procede]</span>.
+Titular do sitio: Jesús Fuentes, co nome comercial <span class="bn">Cli<span>nua</span></span>, NIF 30247145Y, domicilio Avenida Joan Miró, 1, Torrejón de Ardoz (Madrid), correo <a href="mailto:info@clinua.com">info@clinua.com</a>.
 Este sitio informa sobre <span class="bn">Cli<span>nua</span></span>, software de xestión para centros sanitarios. O uso do sitio implica a aceptación deste aviso. Os contidos, a marca e o deseño pertencen ao titular; non se permite a súa reprodución sen autorización.
 O titular non se responsabiliza do uso indebido dos contidos nin dos sitios ligados. Aplícase a lexislación española (Lei 34/2002 de servizos da sociedade da información).
 © 2026 <span class="bn">Cli<span>nua</span></span> · Software de xestión para centros sanitarios.
@@ -15,7 +15,7 @@ A aplicación (botón «Entrar») está noutro dominio e só usa o almacenamento
 Política de privacidade de Clinua.
 Política de privacidade · Clinua
 Política de privacidade
-<b>Responsable:</b> <span class="ph">[RAZÓN SOCIAL]</span>, NIF <span class="ph">[NIF]</span>, correo <a href="mailto:info@clinua.com">info@clinua.com</a>.
+<b>Responsable:</b> Jesús Fuentes, co nome comercial <span class="bn">Cli<span>nua</span></span>, NIF 30247145Y, domicilio Avenida Joan Miró, 1, Torrejón de Ardoz (Madrid), correo <a href="mailto:info@clinua.com">info@clinua.com</a>.
 <b>Que datos tratamos:</b> os que nos envíes por correo ao pedir información ou unha demostración (nome, centro, contacto e mensaxe). Se usas o formulario de contacto ou o de centros, tratamos os datos que escribas nel.
 <b>Estatísticas de visitas:</b> usamos Cloudflare Web Analytics, que non usa cookies nin identifica a quen visita. Cloudflare trata o enderezo IP só para servir a web e contar as visitas de forma agregada.
 <b>Finalidade e base legal:</b> responder á túa solicitude (consentimento e medidas precontractuais, art. 6.1.a e 6.1.b RXPD).
