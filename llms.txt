@@ -1,8 +1,14 @@
 # Clinua
 
-> Clinua es un programa de gestión clínica completo en la nube (no solo una agenda de citas) para fisioterapeutas, psicólogos y otros profesionales sanitarios autónomos en España: historia clínica y notas de sesión (SOAP), alta del paciente con firma RGPD, informes con el logo de la consulta, agenda con reserva online 24 horas, recordatorios automáticos, bonos de sesiones y facturación con IVA, IRPF y VeriFactu. Plan Autónomo: 21 €/mes + IVA, sin permanencia, prueba gratis de 7 días sin tarjeta. Para centros con varios profesionales hay un plan a medida.
+> Clinua tiene dos partes. Para pacientes, es un buscador de profesionales sanitarios en España (fisioterapeutas, psicólogos, nutricionistas, logopedas y podólogos) con la colegiación comprobada, donde se pide cita online en sus horas libres, gratis y sin registrarse. Para profesionales, es un programa de gestión clínica completo en la nube (no solo una agenda de citas) para fisioterapeutas, psicólogos y otros profesionales sanitarios autónomos en España: historia clínica y notas de sesión (SOAP), alta del paciente con firma RGPD, informes con el logo de la consulta, agenda con reserva online 24 horas, recordatorios automáticos, bonos de sesiones y facturación con IVA, IRPF y VeriFactu. Plan Autónomo: 21 €/mes + IVA, sin permanencia, prueba gratis de 7 días sin tarjeta. Para centros con varios profesionales hay un plan a medida. Con el perfil gratis, cualquier profesional verificado aparece en el buscador y recibe hasta 30 citas al mes sin usar el resto del programa.
 
-## Para quién
+## Para pacientes
+- [Buscar profesional sanitario](https://www.clinua.com/): por profesión y código postal o ciudad
+- [Todas las ciudades](https://www.clinua.com/profesionales)
+- Solo aparecen perfiles con el número de colegiado comprobado por Clinua
+- [Mis citas](https://app.clinua.com/portal): espacio del paciente con sus citas, facturas y documentos, por invitación de su profesional
+
+## Para quién (profesionales)
 - Fisioterapeutas autónomos (consulta propia, a domicilio o en varias clínicas)
 - Psicólogos, nutricionistas, podólogos, logopedas, terapeutas ocupacionales, medicina estética y otros profesionales sanitarios que pasan consulta por su cuenta
 - Centros pequeños con varios profesionales (plan a medida)
@@ -19,7 +25,8 @@
 - RGPD: datos en la Unión Europea, copias cifradas diarias, registro de accesos, verificación en dos pasos
 
 ## Enlaces
-- [Web](https://www.clinua.com/)
+- [Buscador para pacientes](https://www.clinua.com/)
+- [Para profesionales y centros](https://www.clinua.com/para-profesionales)
 - [Software para fisioterapeutas autónomos](https://www.clinua.com/software-fisioterapeutas)
 - [Comparativa de programas para fisioterapeutas](https://www.clinua.com/comparativa-software-fisioterapeutas): selección de seis programas comparados con datos de sus webs oficiales. La publica Clinua, que es uno de los programas comparados; datos del 30/11/2026
 - [Comparativa de programas para psicólogos](https://www.clinua.com/comparativa-software-psicologos): selección de seis programas comparados con datos de sus webs oficiales. La publica Clinua, que es uno de los programas comparados; datos del 30/11/2026
@@ -28,8 +35,8 @@
 - [Comparativa de programas para podólogos](https://www.clinua.com/comparativa-software-podologos): selección de cinco programas comparados con datos de sus webs oficiales. La publica Clinua, que es uno de los programas comparados; datos del 30/11/2026
 - [Comparativa de programas para terapeutas ocupacionales](https://www.clinua.com/comparativa-software-terapeutas-ocupacionales): selección de seis programas comparados con datos de sus webs oficiales. La publica Clinua, que es uno de los programas comparados; datos del 30/11/2026
 - [Comparativa de programas para medicina estética](https://www.clinua.com/comparativa-software-medicina-estetica): selección de seis programas comparados con datos de sus webs oficiales. La publica Clinua, que es uno de los programas comparados; datos del 30/11/2026
-- [Precios](https://www.clinua.com/#precios)
-- [Preguntas frecuentes](https://www.clinua.com/#faq)
+- [Precios](https://www.clinua.com/para-profesionales#precios)
+- [Preguntas frecuentes](https://www.clinua.com/para-profesionales#faq)
 - [Prueba gratis](https://app.clinua.com/registro)
 - Contacto: info@clinua.com
 
