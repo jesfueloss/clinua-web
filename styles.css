@@ -58,7 +58,7 @@ footer a{display:inline-block}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 
 /* Revisión con las guías de taste (9/12) */
-.hero{display:flex;align-items:center;min-height:calc(100svh - 65px);padding:48px 0}@media(min-width:861px){.hero .hg{grid-template-columns:1fr 1.15fr}}.hero h1{font-size:clamp(2rem,5vw,3.6rem)}
+.hero{display:flex;align-items:center;min-height:min(calc(100svh - 65px),720px);padding:56px 0}@media(min-width:861px){.hero .hg{grid-template-columns:1fr 1.15fr}}.hero h1{font-size:clamp(2rem,5vw,3.6rem)}
 .hero p{max-width:560px}.badges{flex-wrap:nowrap;gap:6px 16px;font-size:.85rem}.badges li{white-space:nowrap}
 .fx{display:grid;grid-template-columns:1fr 1.25fr;gap:56px;align-items:center;margin:0 0 72px}.fx:nth-of-type(even)>div{order:2}
 .fx h3{font-size:1.45rem;margin:0 0 10px;color:var(--tx)}.fx p{color:var(--mu);margin:0;font-size:1.05rem}
