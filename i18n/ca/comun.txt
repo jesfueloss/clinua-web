@@ -51,7 +51,7 @@ Preus
 Centres
 Preguntes
 Entrar
-La teva consulta, <em>organitzada</em> sense paperassa
+Agenda, història clínica i factures. <em>En un sol lloc.</em>
 Programa de gestió clínica per a fisioterapeutes, psicòlegs i sanitaris autònoms: agenda amb reserva en línia, història clínica i factures amb VeriFactu.
 <a class="btn" href="https://app.clinua.com/registro">Prova 7 dies gratis</a><a class="btn o" href="#funciones">Veure funcions</a>
 21 €/mes + IVA després de la prova. Sense targeta per començar.
@@ -151,7 +151,7 @@ Enviar sol·licitud
 Preguntes freqüents
 No. <span class="bn">Cli<span>nua</span></span> és un programa de gestió clínica complet per a sanitaris autònoms. A més de l'agenda amb reserva en línia i els recordatoris, inclou la història clínica amb notes de cada sessió (SOAP) i PIN per pacient, l'alta del pacient amb signatura del consentiment de protecció de dades al mòbil, informes i justificants amb el teu logo, bons de sessions, facturació amb IVA, IRPF, rectificatives i VeriFactu, i estadístiques. Tot per 21 €/mes + IVA.
 No. <span class="bn">Cli<span>nua</span></span> funciona al navegador, a l'ordinador, la tauleta o el mòbil.
-<a href="/aviso-legal">Avís legal</a><a href="/privacidad">Privadesa</a><a href="/cookies">Galetes</a><a href="mailto:info@clinua.com">info@clinua.com</a><a href="https://www.linkedin.com/company/clinua/" rel="noopener me" target="_blank">LinkedIn</a><a href="https://app.clinua.com/login">Entrar</a>
+<a href="/aviso-legal">Avís legal</a><a href="/privacidad">Privadesa</a><a href="/cookies">Galetes</a><a href="mailto:info@clinua.com">info@clinua.com</a><a href="https://www.linkedin.com/company/clinua/" rel="noopener me" target="_blank">LinkedIn</a><a href="https://www.instagram.com/app.clinua/" rel="noopener me" target="_blank">Instagram</a><a href="https://app.clinua.com/login">Entrar</a>
 © 2026 <span class="bn">Cli<span>nua</span></span> · Programari de gestió per a professionals sanitaris.
 Aquesta pàgina no existeix.
 Pàgina no trobada · Clinua
@@ -162,3 +162,8 @@ Clinua per a cada professió
 <a href="/software-fisioterapeutas">Fisioterapeutes</a> · <a href="/software-psicologos">Psicòlegs</a> · <a href="/software-nutricionistas">Nutricionistes</a> · <a href="/software-logopedas">Logopedes</a> · <a href="/software-podologos">Podòlegs</a> · <a href="/software-terapeutas-ocupacionales">Terapeutes ocupacionals</a> · <a href="/software-medicina-estetica">Medicina estètica</a>
 Buscaves l'app? <a href="https://app.clinua.com/login">Entra al teu compte</a>.
 <a href="/aviso-legal">Avís legal</a><a href="/privacidad">Privadesa</a><a href="/cookies">Galetes</a><a href="mailto:info@clinua.com">info@clinua.com</a>
+<strong>Promoció de gener:</strong> dona't d'alta aquest mes i el teu primer mes és gratis.
+Les rebaixes també arriben a Clinua
+Tanca
+<a class="btn" href="https://app.clinua.com/registro" data-sin-promo>Prova 7 dies gratis</a><a class="btn" href="https://app.clinua.com/registro" data-promo hidden>El teu primer mes gratis</a><a class="btn o" href="#funciones">Veure funcions</a>
+<a class="btn" href="https://app.clinua.com/registro">El teu primer mes gratis</a><button class="btn o" type="button" data-cerrar>Ara no</button>

@@ -52,7 +52,7 @@
 "Centros",
 "FAQ",
 "Entrar",
-"Tu consulta, <em>organizada</em> sin papeleo",
+"Agenda, historia clínica y facturas. <em>En un solo sitio.</em>",
 "Programa de gestión clínica para fisioterapeutas, psicólogos y sanitarios autónomos: agenda con reserva online, historia clínica y facturas con VeriFactu.",
 "<a class=\"btn\" href=\"https://app.clinua.com/registro\">Prueba 7 días gratis</a><a class=\"btn o\" href=\"#funciones\">Ver funciones</a>",
 "21 €/mes + IVA después de la prueba. Sin tarjeta para empezar.",
@@ -152,7 +152,7 @@
 "Preguntas frecuentes",
 "No. <span class=\"bn\">Cli<span>nua</span></span> es un programa de gestión clínica completo para sanitarios autónomos. Además de la agenda con reserva online y los recordatorios, incluye la historia clínica con notas de cada sesión (SOAP) y PIN por paciente, el alta del paciente con firma del consentimiento de protección de datos en el móvil, informes y justificantes con tu logo, bonos de sesiones, facturación con IVA, IRPF, rectificativas y VeriFactu, y estadísticas. Todo por 21 €/mes + IVA.",
 "No. <span class=\"bn\">Cli<span>nua</span></span> funciona en el navegador, en ordenador, tableta o móvil.",
-"<a href=\"/aviso-legal\">Aviso legal</a><a href=\"/privacidad\">Privacidad</a><a href=\"/cookies\">Cookies</a><a href=\"mailto:info@clinua.com\">info@clinua.com</a><a href=\"https://www.linkedin.com/company/clinua/\" rel=\"noopener me\" target=\"_blank\">LinkedIn</a><a href=\"https://app.clinua.com/login\">Entrar</a>",
+"<a href=\"/aviso-legal\">Aviso legal</a><a href=\"/privacidad\">Privacidad</a><a href=\"/cookies\">Cookies</a><a href=\"mailto:info@clinua.com\">info@clinua.com</a><a href=\"https://www.linkedin.com/company/clinua/\" rel=\"noopener me\" target=\"_blank\">LinkedIn</a><a href=\"https://www.instagram.com/app.clinua/\" rel=\"noopener me\" target=\"_blank\">Instagram</a><a href=\"https://app.clinua.com/login\">Entrar</a>",
 "© 2026 <span class=\"bn\">Cli<span>nua</span></span> · Software de gestión para profesionales sanitarios.",
 "Esta página no existe.",
 "Página no encontrada · Clinua",
@@ -162,5 +162,10 @@
 "Clinua para cada profesión",
 "<a href=\"/software-fisioterapeutas\">Fisioterapeutas</a> · <a href=\"/software-psicologos\">Psicólogos</a> · <a href=\"/software-nutricionistas\">Nutricionistas</a> · <a href=\"/software-logopedas\">Logopedas</a> · <a href=\"/software-podologos\">Podólogos</a> · <a href=\"/software-terapeutas-ocupacionales\">Terapeutas ocupacionales</a> · <a href=\"/software-medicina-estetica\">Medicina estética</a>",
 "¿Buscabas la app? <a href=\"https://app.clinua.com/login\">Entra en tu cuenta</a>.",
-"<a href=\"/aviso-legal\">Aviso legal</a><a href=\"/privacidad\">Privacidad</a><a href=\"/cookies\">Cookies</a><a href=\"mailto:info@clinua.com\">info@clinua.com</a>"
+"<a href=\"/aviso-legal\">Aviso legal</a><a href=\"/privacidad\">Privacidad</a><a href=\"/cookies\">Cookies</a><a href=\"mailto:info@clinua.com\">info@clinua.com</a>",
+"<strong>Promoción de enero:</strong> date de alta este mes y tu primer mes es gratis.",
+"Las rebajas también llegan a Clinua",
+"Cerrar",
+"<a class=\"btn\" href=\"https://app.clinua.com/registro\" data-sin-promo>Prueba 7 días gratis</a><a class=\"btn\" href=\"https://app.clinua.com/registro\" data-promo hidden>Tu primer mes gratis</a><a class=\"btn o\" href=\"#funciones\">Ver funciones</a>",
+"<a class=\"btn\" href=\"https://app.clinua.com/registro\">Tu primer mes gratis</a><button class=\"btn o\" type=\"button\" data-cerrar>Ahora no</button>"
 ]

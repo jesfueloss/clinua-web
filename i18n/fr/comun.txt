@@ -51,7 +51,7 @@ Tarifs
 Centres
 FAQ
 Connexion
-Votre cabinet, <em>organisé</em> sans paperasse
+Agenda, dossier patient et factures. <em>Au même endroit.</em>
 Logiciel de gestion de cabinet pour kinésithérapeutes, psychologues et professionnels de santé indépendants : agenda avec prise de rendez-vous en ligne, dossier patient et factures avec VeriFactu.
 <a class="btn" href="https://app.clinua.com/registro">Essai gratuit de 7 jours</a><a class="btn o" href="#funciones">Voir les fonctionnalités</a>
 21 €/mois + TVA après l'essai. Sans carte pour commencer.
@@ -151,7 +151,7 @@ Envoyer la demande
 Questions fréquentes
 Non. <span class="bn">Cli<span>nua</span></span> est un logiciel de gestion de cabinet complet pour les professionnels de santé indépendants. En plus de l'agenda avec prise de rendez-vous en ligne et des rappels, il comprend le dossier patient avec les notes de chaque séance (SOAP) et un code PIN par patient, l'admission du patient avec signature du consentement à la protection des données sur son téléphone, des rapports et attestations avec votre logo, des forfaits de séances, la facturation avec TVA, IRPF, factures rectificatives et VeriFactu, et des statistiques. Le tout pour 21 €/mois + TVA.
 Non. <span class="bn">Cli<span>nua</span></span> fonctionne dans le navigateur, sur ordinateur, tablette ou téléphone.
-<a href="/aviso-legal">Mentions légales</a><a href="/privacidad">Confidentialité</a><a href="/cookies">Cookies</a><a href="mailto:info@clinua.com">info@clinua.com</a><a href="https://www.linkedin.com/company/clinua/" rel="noopener me" target="_blank">LinkedIn</a><a href="https://app.clinua.com/login">Connexion</a>
+<a href="/aviso-legal">Mentions légales</a><a href="/privacidad">Confidentialité</a><a href="/cookies">Cookies</a><a href="mailto:info@clinua.com">info@clinua.com</a><a href="https://www.linkedin.com/company/clinua/" rel="noopener me" target="_blank">LinkedIn</a><a href="https://www.instagram.com/app.clinua/" rel="noopener me" target="_blank">Instagram</a><a href="https://app.clinua.com/login">Connexion</a>
 © 2026 <span class="bn">Cli<span>nua</span></span> · Logiciel de gestion pour professionnels de santé.
 Cette page n'existe pas.
 Page introuvable · Clinua
@@ -162,3 +162,8 @@ Clinua pour chaque profession
 <a href="/software-fisioterapeutas">Kinésithérapeutes</a> · <a href="/software-psicologos">Psychologues</a> · <a href="/software-nutricionistas">Diététiciens-nutritionnistes</a> · <a href="/software-logopedas">Orthophonistes</a> · <a href="/software-podologos">Podologues</a> · <a href="/software-terapeutas-ocupacionales">Ergothérapeutes</a> · <a href="/software-medicina-estetica">Médecine esthétique</a>
 Vous cherchiez l'application ? <a href="https://app.clinua.com/login">Connectez-vous à votre compte</a>.
 <a href="/aviso-legal">Mentions légales</a><a href="/privacidad">Confidentialité</a><a href="/cookies">Cookies</a><a href="mailto:info@clinua.com">info@clinua.com</a>
+<strong>Offre de janvier :</strong> inscrivez-vous ce mois-ci et votre premier mois est offert.
+Les soldes arrivent aussi chez Clinua
+Fermer
+<a class="btn" href="https://app.clinua.com/registro" data-sin-promo>Essai gratuit de 7 jours</a><a class="btn" href="https://app.clinua.com/registro" data-promo hidden>Votre premier mois offert</a><a class="btn o" href="#funciones">Voir les fonctionnalités</a>
+<a class="btn" href="https://app.clinua.com/registro">Votre premier mois offert</a><button class="btn o" type="button" data-cerrar>Pas maintenant</button>
