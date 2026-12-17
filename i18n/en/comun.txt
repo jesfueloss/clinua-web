@@ -51,7 +51,7 @@ Pricing
 Practices
 FAQ
 Log in
-Your practice, <em>organised</em> without the paperwork
+Calendar, clinical records and invoices. <em>All in one place.</em>
 Practice management software for self-employed physiotherapists, psychologists and healthcare professionals: calendar with online booking, clinical records and invoices with VeriFactu.
 <a class="btn" href="https://app.clinua.com/registro">Try 7 days free</a><a class="btn o" href="#funciones">See features</a>
 €21/month + VAT after the trial. No card needed to start.
@@ -151,7 +151,7 @@ Send request
 Frequently asked questions
 No. <span class="bn">Cli<span>nua</span></span> is complete practice management software for self-employed healthcare professionals. Besides the calendar with online booking and reminders, it includes clinical records with notes for every session (SOAP) and a PIN per patient, patient intake with the data protection consent signed on their phone, reports and certificates with your logo, session packages, invoicing with VAT, IRPF, corrective invoices and VeriFactu, and statistics. All for €21/month + VAT.
 No. <span class="bn">Cli<span>nua</span></span> runs in the browser, on a computer, tablet or phone.
-<a href="/aviso-legal">Legal notice</a><a href="/privacidad">Privacy</a><a href="/cookies">Cookies</a><a href="mailto:info@clinua.com">info@clinua.com</a><a href="https://www.linkedin.com/company/clinua/" rel="noopener me" target="_blank">LinkedIn</a><a href="https://app.clinua.com/login">Log in</a>
+<a href="/aviso-legal">Legal notice</a><a href="/privacidad">Privacy</a><a href="/cookies">Cookies</a><a href="mailto:info@clinua.com">info@clinua.com</a><a href="https://www.linkedin.com/company/clinua/" rel="noopener me" target="_blank">LinkedIn</a><a href="https://www.instagram.com/app.clinua/" rel="noopener me" target="_blank">Instagram</a><a href="https://app.clinua.com/login">Log in</a>
 © 2026 <span class="bn">Cli<span>nua</span></span> · Practice management software for healthcare professionals.
 This page doesn't exist.
 Page not found · Clinua
@@ -162,3 +162,8 @@ Clinua for each profession
 <a href="/software-fisioterapeutas">Physiotherapists</a> · <a href="/software-psicologos">Psychologists</a> · <a href="/software-nutricionistas">Nutritionists</a> · <a href="/software-logopedas">Speech therapists</a> · <a href="/software-podologos">Podiatrists</a> · <a href="/software-terapeutas-ocupacionales">Occupational therapists</a> · <a href="/software-medicina-estetica">Aesthetic medicine</a>
 Looking for the app? <a href="https://app.clinua.com/login">Log in to your account</a>.
 <a href="/aviso-legal">Legal notice</a><a href="/privacidad">Privacy</a><a href="/cookies">Cookies</a><a href="mailto:info@clinua.com">info@clinua.com</a>
+<strong>January offer:</strong> sign up this month and your first month is free.
+The sales have reached Clinua too
+Close
+<a class="btn" href="https://app.clinua.com/registro" data-sin-promo>Try 7 days free</a><a class="btn" href="https://app.clinua.com/registro" data-promo hidden>Your first month free</a><a class="btn o" href="#funciones">See features</a>
+<a class="btn" href="https://app.clinua.com/registro">Your first month free</a><button class="btn o" type="button" data-cerrar>Not now</button>
