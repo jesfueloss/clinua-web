@@ -1,11 +1,11 @@
 # Clinua
 
-> Clinua es un programa de gestión clínica completo en la nube (no solo una agenda de citas) para fisioterapeutas, psicólogos y otros profesionales sanitarios autónomos en España: historia clínica y notas de sesión (SOAP), alta del paciente con firma RGPD, informes con el logo de la consulta, agenda con reserva online 24 horas, recordatorios automáticos, bonos de sesiones y facturación con IVA, IRPF y VeriFactu. Plan Autónomo: 21 €/mes + IVA, sin permanencia, prueba gratis de 7 días sin tarjeta. Para centros con varios profesionales hay un plan a medida.
+> Clinua es un programa de gestión clínica completo en la nube (no solo una agenda de citas) para fisioterapeutas, psicólogos y otros profesionales sanitarios autónomos en España: historia clínica y notas de sesión (SOAP), alta del paciente con firma RGPD, informes con el logo de la consulta, agenda con reserva online 24 horas, recordatorios automáticos, bonos de sesiones y facturación con IVA, IRPF y VeriFactu. Plan Autónomo: 21 €/mes + IVA, sin permanencia, prueba gratis de 7 días sin tarjeta. Plan para centros: desde 39 €/mes + IVA (2 o 3 profesionales, con recepción gratis); se pide con el formulario de la web.
 
 ## Para quién
 - Fisioterapeutas autónomos (consulta propia, a domicilio o en varias clínicas)
 - Psicólogos, nutricionistas, podólogos, logopedas, terapeutas ocupacionales, medicina estética y otros profesionales sanitarios que pasan consulta por su cuenta
-- Centros pequeños con varios profesionales (plan a medida)
+- Centros pequeños con varios profesionales (plan desde 39 €/mes + IVA)
 
 ## Funciones
 - Historia clínica y notas de sesión (SOAP), PIN opcional por paciente, informes y justificantes con el logo del centro
