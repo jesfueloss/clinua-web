@@ -12,9 +12,9 @@ Bai. Zure erreserba-orri propioa duzu, WhatsApp, Instagram edo zure webgunearen 
 Zerbait instalatu behar dut?
 Ez. Clinuak nabigatzailean funtzionatzen du, ordenagailuan, tabletan edo mugikorrean.
 Non gordetzen dira datuak?
-Europar Batasuneko zerbitzarietan, egunero zifratutako segurtasun-kopiekin.
+Historia klinikoa eta gainerako datuak Europar Batasunean (Irlandan) gordetzen dira. Mezu elektronikoak erregistroak Estatu Batuetan gordetzen dituen hornitzaile batekin bidaltzen dira, eta han daude eguneroko segurtasun-kopia zifratuak ere. Beti DBEOren bermeekin.
 VeriFactu betetzen du?
-Bai. Fakturak erregistratu eta AEATera bidaltzen dira hornitzaile ziurtatu baten bidez, QR kodea inprimatutako fakturan dutela.
+Bai. Fakturak erregistratu eta AEATera bidaltzen dira Verifactiren bidez, QR kodea inprimatutako fakturan dutela.
 Probatu dezaket datu errealak sartu aurretik?
 Bai. Adibide-datuak karga ditzakezu eta amaitzean ezabatu.
 Pazienteak ezaba daitezke?
@@ -55,10 +55,10 @@ Hitzordu galdu gutxiago. <em>Denbora</em> gehiago zure pazienteentzat
 Kudeaketa klinikorako programa fisioterapeuta, psikologo eta osasun-profesional autonomoentzat: agenda lineako erreserbarekin, historia klinikoa eta fakturak VeriFacturekin.
 <a class="btn" href="https://app.clinua.com/registro">Probatu 7 egun doan</a><a class="btn o" href="#funciones">Ikusi funtzioak</a>
 21 €/hilean + BEZ probaren ondoren. Txartelik gabe hasteko.
-VeriFactu hornitzaile ziurtatu baten bidez
+VeriFactu, Verifactirekin
 DBEO
 Bi urratseko egiaztapena
-Datuak EBn
+Historia klinikoa EBn
 Huts gutxiago eta paper gutxiago
 Zure pazienteek beraiek erreserbatzen dute
 Partekatu zure esteka WhatsApp, Instagram edo Googlen bidez, eta zure tarte libreetan eskatzen dute hitzordua, edozein ordutan. Amaitu dira saio baten erdian datozen deiak.

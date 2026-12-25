@@ -5,7 +5,7 @@ How much does Clinua cost for a physiotherapist?
 Does it work if I do home visits or work in several clinics?
 Yes. It runs in the browser on your phone, tablet or computer, so you take your calendar and records with you. You can set your hours by day and block the hours when you're somewhere else.
 Does it comply with GDPR and invoicing rules?
-Data is stored on servers in the European Union with daily encrypted backups, with an access log and two-step verification. Invoices are registered and sent to the Spanish Tax Agency (AEAT) with VeriFactu through a certified provider.
+Clinical records are stored in the European Union, with daily encrypted backups, an access log and two-step verification. Emails and the encrypted backups are held in the United States, with GDPR safeguards. Invoices are registered and sent to the Spanish Tax Agency (AEAT) with VeriFactu through Verifacti.
 Home
 Software for physiotherapists
 Software for self-employed physios: 24-hour online booking, reminders, clinical records, packages and VeriFactu invoices. €21/month, 7 days free.
@@ -31,7 +31,7 @@ Before choosing a program, check this
 <b>Online booking:</b> patients can book without calling you. In Clinua, yes, 24 hours a day.
 <b>Automatic reminders:</b> to avoid empty slots. In Clinua, by email the day before, without lifting a finger.
 <b>Clinical records and packages:</b> notes for every session and the sessions left on each package. In Clinua, both.
-<b>VeriFactu and GDPR:</b> invoices that comply with the Tax Agency and health data protected in the European Union. In Clinua, included.
+<b>VeriFactu and GDPR:</b> invoices that comply with the Tax Agency and clinical records stored in the European Union. In Clinua, included.
 <b>A price for the self-employed:</b> without paying for features meant for large clinics. Clinua costs €21/month + VAT, no lock-in.
 Want to compare it with others? See the <a href="comparativa-software-fisioterapeutas">comparison of software for physiotherapists</a>, with prices and data from their official websites.
 <a class="btn" href="https://app.clinua.com/registro">Start free for 7 days</a>

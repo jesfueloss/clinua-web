@@ -5,7 +5,7 @@ Combien coûte Clinua pour un kinésithérapeute ?
 Est-ce adapté si je travaille à domicile ou dans plusieurs cabinets ?
 Oui. Il fonctionne dans le navigateur du téléphone, de la tablette ou de l'ordinateur : vous emportez votre agenda et vos dossiers avec vous. Vous pouvez définir vos horaires par jour et bloquer les heures où vous êtes ailleurs.
 Est-il conforme au RGPD et aux règles de facturation ?
-Les données sont stockées sur des serveurs de l'Union européenne avec des sauvegardes chiffrées quotidiennes, un journal des accès et la validation en deux étapes. Les factures sont enregistrées et transmises à l'AEAT avec VeriFactu par un prestataire certifié.
+Le dossier patient est conservé dans l'Union européenne, avec des sauvegardes chiffrées quotidiennes, un journal des accès et la validation en deux étapes. Les e-mails et les sauvegardes chiffrées se trouvent aux États-Unis, avec les garanties du RGPD. Les factures sont enregistrées et transmises à l'AEAT avec VeriFactu via Verifacti.
 Accueil
 Logiciel pour kinésithérapeutes
 Logiciel pour kinés indépendants : prise de rendez-vous en ligne 24 h/24, rappels, dossier patient, forfaits et factures VeriFactu. 21 €/mois, 7 jours gratuits.
@@ -31,7 +31,7 @@ Avant de choisir un logiciel, vérifiez ceci
 <b>Prise de rendez-vous en ligne :</b> que le patient puisse réserver sans vous appeler. Dans Clinua, oui, 24 h/24.
 <b>Rappels automatiques :</b> pour éviter les créneaux vides. Dans Clinua, la veille par e-mail, sans rien faire.
 <b>Dossier patient et forfaits :</b> notes de chaque séance et séances restantes sur chaque forfait. Dans Clinua, les deux.
-<b>VeriFactu et RGPD :</b> des factures conformes à l'administration fiscale et des données de santé protégées dans l'Union européenne. Dans Clinua, inclus.
+<b>VeriFactu et RGPD :</b> des factures conformes à l'administration fiscale et un dossier patient conservé dans l'Union européenne. Dans Clinua, inclus.
 <b>Un prix pour indépendant :</b> sans payer des fonctions pensées pour les grandes cliniques. Clinua coûte 21 €/mois + TVA, sans engagement.
 Vous voulez le comparer à d'autres ? Consultez le <a href="comparativa-software-fisioterapeutas">comparatif de logiciels pour kinésithérapeutes</a>, avec les prix et les informations de leurs sites officiels.
 <a class="btn" href="https://app.clinua.com/registro">Commencez gratuitement 7 jours</a>

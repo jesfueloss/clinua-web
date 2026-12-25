@@ -12,9 +12,9 @@ Yes. You get your own booking page that you can share on WhatsApp, Instagram or 
 Do I need to install anything?
 No. Clinua runs in the browser, on a computer, tablet or phone.
 Where is the data stored?
-On servers in the European Union, with daily encrypted backups.
+Clinical records and all other data are stored in the European Union (Ireland). Emails are sent through a provider that keeps its logs in the United States, where the daily encrypted backups are also held. Always with GDPR safeguards.
 Does it comply with VeriFactu?
-Yes. Invoices are registered and sent to the Spanish Tax Agency (AEAT) through a certified provider, with the QR code on the printed invoice.
+Yes. Invoices are registered and sent to the Spanish Tax Agency (AEAT) through Verifacti, with the QR code on the printed invoice.
 Can I try it before entering real data?
 Yes. You can load sample data and delete it when you're done.
 Can patients be deleted?
@@ -55,10 +55,10 @@ Fewer missed appointments. More <em>time</em> for your patients
 Practice management software for self-employed physiotherapists, psychologists and healthcare professionals: calendar with online booking, clinical records and invoices with VeriFactu.
 <a class="btn" href="https://app.clinua.com/registro">Try 7 days free</a><a class="btn o" href="#funciones">See features</a>
 €21/month + VAT after the trial. No card needed to start.
-VeriFactu via a certified provider
+VeriFactu with Verifacti
 GDPR
 Two-step verification
-Data in the EU
+Clinical records in the EU
 Fewer no-shows, less paperwork
 Your patients book on their own
 Share your link on WhatsApp, Instagram or Google and they book into your free slots, at any time. No more calls in the middle of a session.

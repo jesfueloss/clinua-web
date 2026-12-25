@@ -5,7 +5,7 @@ Canto custa Clinua para un fisioterapeuta?
 Serve se traballo a domicilio ou en varias clínicas?
 Si. Funciona no navegador do móbil, a tableta ou o ordenador, así que levas a axenda e a historia contigo. Podes poñer os teus horarios por días e bloquear as horas nas que estás noutro sitio.
 Cumpre o RXPD e a normativa de facturación?
-Os datos gárdanse en servidores da Unión Europea con copias cifradas diarias, hai rexistro de accesos e verificación en dous pasos. As facturas rexístranse e envíanse á AEAT con VeriFactu mediante un provedor certificado.
+A historia clínica gárdase na Unión Europea, con copias cifradas diarias, e hai rexistro de accesos e verificación en dous pasos. Os correos e as copias cifradas están nos Estados Unidos, coas garantías do RXPD. As facturas rexístranse e envíanse á AEAT con VeriFactu a través de Verifacti.
 Inicio
 Software para fisioterapeutas
 Programa para fisios autónomos: reserva en liña 24 h, lembranzas, historia clínica, bonos e facturas VeriFactu. 21 €/mes, 7 días gratis.
@@ -31,7 +31,7 @@ Antes de escoller programa, comproba isto
 <b>Reserva en liña:</b> que o paciente poida pedir cita sen chamarte. En Clinua, si, 24 horas.
 <b>Lembranzas automáticas:</b> para evitar ocos baleiros. En Clinua, o día anterior por correo, sen facer nada.
 <b>Historia clínica e bonos:</b> notas de cada sesión e sesións restantes de cada bono. En Clinua, as dúas cousas.
-<b>VeriFactu e RXPD:</b> facturas que cumpran con Facenda e datos de saúde protexidos na Unión Europea. En Clinua, incluídos.
+<b>VeriFactu e RXPD:</b> facturas que cumpran con Facenda e historia clínica gardada na Unión Europea. En Clinua, incluídos.
 <b>Prezo de autónomo:</b> sen pagar por funcións de clínicas grandes. Clinua custa 21 €/mes + IVE, sen permanencia.
 Queres comparalo con outros? Mira a <a href="comparativa-software-fisioterapeutas">comparativa de programas para fisioterapeutas</a>, con prezos e datos das súas webs oficiais.
 <a class="btn" href="https://app.clinua.com/registro">Empeza gratis 7 días</a>
