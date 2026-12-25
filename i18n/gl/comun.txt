@@ -32,9 +32,9 @@ Os teus datos seguen gardados. Para continuar, activas o plan Autónomo (21 €/
 E se empezo só e logo contrato a alguén?
 Escríbenos e pasámoste ao plan para centros, desde 39 €/mes + IVE. Pasamos a túa conta con todos os teus datos para que poidas engadir o teu equipo.
 Xestión clínica para fisios, psicólogos e sanitarios autónomos: historia clínica, reserva en liña, bonos e facturas VeriFactu. 21 €/mes.
-Clinua · Os teus pacientes reservan sós
+Clinua · Menos citas perdidas, máis tempo para os teus pacientes
 Axenda, historia clínica, facturación con VeriFactu e RXPD nun só programa.
-Clinua · Os teus pacientes reservan sós. Ti, a pasar consulta
+Clinua · Menos citas perdidas. Máis tempo para os teus pacientes
 Axenda de Clinua en vista semanal, de luns a venres, coas citas de cada día por hora e paciente
 Páxina de reserva de Clinua: o paciente escolle un día das dúas próximas semanas e unha hora libre
 Nota de evolución en formato SOAP dun paciente de exemplo, con subxectivo, obxectivo, valoración e plan
@@ -51,7 +51,7 @@ Prezos
 Centros
 Preguntas
 Entrar
-Os teus pacientes reservan <em>sós</em>. Ti, a pasar consulta
+Menos citas perdidas. Máis <em>tempo</em> para os teus pacientes
 Programa de xestión clínica para fisioterapeutas, psicólogos e sanitarios autónomos: axenda con reserva en liña, historia clínica e facturas con VeriFactu.
 <a class="btn" href="https://app.clinua.com/registro">Proba 7 días gratis</a><a class="btn o" href="#funciones">Ver funcións</a>
 21 €/mes + IVE despois da proba. Sen tarxeta para empezar.
@@ -60,7 +60,7 @@ RXPD
 Verificación en dous pasos
 Datos na UE
 Menos ausencias e menos papeis
-Reserva en liña a calquera hora
+Os teus pacientes reservan sós
 Comparte a túa ligazón por WhatsApp, Instagram ou Google e piden cita nos teus ocos libres, a calquera hora. Acabáronse as chamadas no medio dunha sesión.
 Historia clínica ao momento
 Ao abrir a cita ves o resumo das súas últimas sesións e escribes a nota de hoxe. Só a ve o persoal sanitario e podes protexela con PIN.

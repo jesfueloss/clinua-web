@@ -32,9 +32,9 @@ Your data stays saved. To carry on, you activate the Self-employed plan (€21/m
 What if I start on my own and hire someone later?
 Write to us and we'll move you to the plan for practices, from €39/month + VAT. We move your account with all your data so you can add your team.
 Practice management for self-employed physios, psychologists and healthcare professionals: clinical records, online booking, session packages and VeriFactu invoices. €21/month.
-Clinua · Your patients book themselves
+Clinua · Fewer missed appointments, more time for your patients
 Calendar, clinical records, invoicing with VeriFactu and GDPR in one program.
-Clinua · Your patients book themselves. You focus on seeing them
+Clinua · Fewer missed appointments. More time for your patients
 Clinua calendar in week view, Monday to Friday, with each day's appointments by time and patient
 Clinua booking page: the patient picks a day in the next two weeks and a free time
 SOAP progress note for a sample patient, with subjective, objective, assessment and plan
@@ -51,7 +51,7 @@ Pricing
 Practices
 FAQ
 Log in
-Your patients book <em>themselves</em>. You focus on seeing them
+Fewer missed appointments. More <em>time</em> for your patients
 Practice management software for self-employed physiotherapists, psychologists and healthcare professionals: calendar with online booking, clinical records and invoices with VeriFactu.
 <a class="btn" href="https://app.clinua.com/registro">Try 7 days free</a><a class="btn o" href="#funciones">See features</a>
 €21/month + VAT after the trial. No card needed to start.
@@ -60,7 +60,7 @@ GDPR
 Two-step verification
 Data in the EU
 Fewer no-shows, less paperwork
-Online booking at any time
+Your patients book on their own
 Share your link on WhatsApp, Instagram or Google and they book into your free slots, at any time. No more calls in the middle of a session.
 Clinical records right away
 When you open the appointment you see a summary of their last sessions and write today's note. Only clinical staff can see it, and you can protect it with a PIN.

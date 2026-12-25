@@ -32,9 +32,9 @@ Zure datuak gordeta jarraitzen dute. Jarraitzeko, Autonomo plana aktibatzen duzu
 Eta bakarrik hasten banaiz eta gero norbait kontratatzen badut?
 Idatzi iezaguzu eta zentroentzako planera pasatuko zaitugu, 39 €/hilean + BEZ-tik aurrera. Zure kontua zure datu guztiekin pasatzen dugu, zure taldea gehitu ahal izateko.
 Kudeaketa klinikoa fisio, psikologo eta osasun-profesional autonomoentzat: historia klinikoa, lineako erreserba, bonuak eta VeriFactu fakturak. 21 €/hilean.
-Clinua · Zure pazienteek beren kabuz erreserbatzen dute
+Clinua · Hitzordu galdu gutxiago, denbora gehiago zure pazienteentzat
 Agenda, historia klinikoa, fakturazioa VeriFacturekin eta DBEO programa bakar batean.
-Clinua · Zure pazienteek beren kabuz erreserbatzen dute. Zu, kontsulta egitera
+Clinua · Hitzordu galdu gutxiago. Denbora gehiago zure pazienteentzat
 Clinuaren agenda asteko ikuspegian, astelehenetik ostiralera, egun bakoitzeko hitzorduekin orduka eta pazienteka
 Clinuaren erreserba-orria: pazienteak hurrengo bi asteetako egun bat eta ordu libre bat aukeratzen ditu
 Adibideko paziente baten bilakaera-oharra SOAP formatuan, subjektiboa, objektiboa, balorazioa eta planarekin
@@ -51,7 +51,7 @@ Prezioak
 Zentroak
 Galderak
 Sartu
-Zure pazienteek <em>beren kabuz</em> erreserbatzen dute. Zu, kontsulta egitera
+Hitzordu galdu gutxiago. <em>Denbora</em> gehiago zure pazienteentzat
 Kudeaketa klinikorako programa fisioterapeuta, psikologo eta osasun-profesional autonomoentzat: agenda lineako erreserbarekin, historia klinikoa eta fakturak VeriFacturekin.
 <a class="btn" href="https://app.clinua.com/registro">Probatu 7 egun doan</a><a class="btn o" href="#funciones">Ikusi funtzioak</a>
 21 €/hilean + BEZ probaren ondoren. Txartelik gabe hasteko.
@@ -60,7 +60,7 @@ DBEO
 Bi urratseko egiaztapena
 Datuak EBn
 Huts gutxiago eta paper gutxiago
-Lineako erreserba, edozein ordutan
+Zure pazienteek beraiek erreserbatzen dute
 Partekatu zure esteka WhatsApp, Instagram edo Googlen bidez, eta zure tarte libreetan eskatzen dute hitzordua, edozein ordutan. Amaitu dira saio baten erdian datozen deiak.
 Historia klinikoa berehala
 Hitzordua irekitzean bere azken saioen laburpena ikusten duzu eta gaurko oharra idazten duzu. Osasun-langileek bakarrik ikusten dute, eta PIN batekin babes dezakezu.

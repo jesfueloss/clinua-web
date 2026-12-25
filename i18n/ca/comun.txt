@@ -32,9 +32,9 @@ Les teves dades continuen guardades. Per continuar, actives el pla Autònom (21 
 I si començo sol i després contracto algú?
 Escriu-nos i et passem al pla per a centres, des de 39 €/mes + IVA. Passem el teu compte amb totes les teves dades perquè hi puguis afegir el teu equip.
 Gestió clínica per a fisios, psicòlegs i sanitaris autònoms: història clínica, reserva en línia, bons i factures VeriFactu. 21 €/mes.
-Clinua · Els teus pacients reserven sols
+Clinua · Menys cites perdudes, més temps per als teus pacients
 Agenda, història clínica, facturació amb VeriFactu i RGPD en un sol programa.
-Clinua · Els teus pacients reserven sols. Tu, a passar consulta
+Clinua · Menys cites perdudes. Més temps per als teus pacients
 Agenda de Clinua en vista setmanal, de dilluns a divendres, amb les cites de cada dia per hora i pacient
 Pàgina de reserva de Clinua: el pacient tria un dia de les dues setmanes següents i una hora lliure
 Nota d'evolució en format SOAP d'un pacient d'exemple, amb subjectiu, objectiu, valoració i pla
@@ -51,7 +51,7 @@ Preus
 Centres
 Preguntes
 Entrar
-Els teus pacients reserven <em>sols</em>. Tu, a passar consulta
+Menys cites perdudes. Més <em>temps</em> per als teus pacients
 Programa de gestió clínica per a fisioterapeutes, psicòlegs i sanitaris autònoms: agenda amb reserva en línia, història clínica i factures amb VeriFactu.
 <a class="btn" href="https://app.clinua.com/registro">Prova 7 dies gratis</a><a class="btn o" href="#funciones">Veure funcions</a>
 21 €/mes + IVA després de la prova. Sense targeta per començar.
@@ -60,7 +60,7 @@ RGPD
 Verificació en dos passos
 Dades a la UE
 Menys absències i menys paperassa
-Reserva en línia a qualsevol hora
+Els teus pacients reserven sols
 Comparteix el teu enllaç per WhatsApp, Instagram o Google i demanen cita a les teves hores lliures, a qualsevol hora. S'han acabat les trucades enmig d'una sessió.
 Història clínica a l'instant
 En obrir la cita veus el resum de les seves últimes sessions i escrius la nota d'avui. Només la veu el personal sanitari i la pots protegir amb PIN.

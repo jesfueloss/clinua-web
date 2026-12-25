@@ -32,9 +32,9 @@ Vos données restent enregistrées. Pour continuer, vous activez l'offre Indépe
 Et si je commence seul et que j'embauche quelqu'un ensuite ?
 Écrivez-nous et nous vous passons à l'offre pour centres, à partir de 39 €/mois + TVA. Nous transférons votre compte avec toutes vos données pour que vous puissiez ajouter votre équipe.
 Gestion de cabinet pour kinés, psychologues et professionnels de santé indépendants : dossier patient, rendez-vous en ligne, forfaits et factures VeriFactu. 21 €/mois.
-Clinua · Vos patients réservent seuls
+Clinua · Moins de rendez-vous manqués, plus de temps pour vos patients
 Agenda, dossier patient, facturation avec VeriFactu et RGPD dans un seul logiciel.
-Clinua · Vos patients réservent seuls. Vous, vous consultez
+Clinua · Moins de rendez-vous manqués. Plus de temps pour vos patients
 Agenda Clinua en vue semaine, du lundi au vendredi, avec les rendez-vous de chaque jour par heure et par patient
 Page de réservation Clinua : le patient choisit un jour dans les deux semaines à venir et un horaire libre
 Note d'évolution au format SOAP d'un patient fictif, avec subjectif, objectif, évaluation et plan
@@ -51,7 +51,7 @@ Tarifs
 Centres
 FAQ
 Connexion
-Vos patients réservent <em>seuls</em>. Vous, vous consultez
+Moins de rendez-vous manqués. Plus de <em>temps</em> pour vos patients
 Logiciel de gestion de cabinet pour kinésithérapeutes, psychologues et professionnels de santé indépendants : agenda avec prise de rendez-vous en ligne, dossier patient et factures avec VeriFactu.
 <a class="btn" href="https://app.clinua.com/registro">Essai gratuit de 7 jours</a><a class="btn o" href="#funciones">Voir les fonctionnalités</a>
 21 €/mois + TVA après l'essai. Sans carte pour commencer.
@@ -60,7 +60,7 @@ RGPD
 Validation en deux étapes
 Données dans l'UE
 Moins de rendez-vous manqués, moins de paperasse
-Rendez-vous en ligne à toute heure
+Vos patients réservent seuls
 Partagez votre lien sur WhatsApp, Instagram ou Google et ils prennent rendez-vous sur vos créneaux libres, à toute heure. Fini les appels en pleine séance.
 Le dossier patient en un instant
 En ouvrant le rendez-vous, vous voyez le résumé de ses dernières séances et rédigez la note du jour. Seul le personnel soignant y a accès, et vous pouvez la protéger par un code PIN.
