@@ -6,7 +6,7 @@ Bai. Bere kontura kontsulta egiten duenarentzat pentsatuta dago: agenda lineako 
 Clinua hitzorduen agenda bat besterik ez da?
 Ez. Clinua osasun-profesional autonomoentzako kudeaketa klinikorako programa osoa da. Lineako erreserba duen agendaz eta oroigarriez gain, honako hauek ditu: historia klinikoa saio bakoitzeko oharrekin (SOAP) eta PIN bat paziente bakoitzeko, pazientearen alta datuen babeserako baimena mugikorrean sinatuta, txostenak eta egiaztagiriak zure logoarekin, saio-bonuak, fakturazioa BEZ, PFEZ, faktura zuzentzaileak eta VeriFacturekin, eta estatistikak. Dena 21 €/hilean + BEZ.
 Zenbat balio du?
-Autonomo planak 21 €/hilean + BEZ balio du, dena barne: paziente mugagabeak, lineako erreserba, historia klinikoa, fakturazioa eta VeriFactu. Profesional bat baino gehiago dituzten zentroentzat neurrira egindako plana prestatzen dugu.
+Autonomo planak 21 €/hilean + BEZ balio du, dena barne: paziente mugagabeak, lineako erreserba, historia klinikoa, fakturazioa eta VeriFactu. Zentroentzako plana 39 €/hilean + BEZ-tik hasten da (2 edo 3 profesional, harrera doan): bete formularioa eta zurekin harremanetan jarriko gara aukerak ikusteko.
 Nire pazienteek interneten bidez erreserba dezakete hitzordua?
 Bai. Zure erreserba-orri propioa duzu, WhatsApp, Instagram edo zure webgunearen bidez parteka dezakezuna. Pazienteak zerbitzua, profesionala eta tarte librea aukeratzen ditu, eta berrespen-mezua jasotzen du posta elektronikoz. Zuk erabakitzen duzu bere kabuz berresten den ala zuk berrikusten duzun.
 Zerbait instalatu behar dut?
@@ -30,11 +30,11 @@ Bai. Tarte bat blokeatzen duzu (adibidez, 10etatik 12ak arte), opor-egun batzuk 
 Zer gertatzen da proba amaitzean?
 Zure datuak gordeta jarraitzen dute. Jarraitzeko, Autonomo plana aktibatzen duzu (21 €/hilean + BEZ).
 Eta bakarrik hasten banaiz eta gero norbait kontratatzen badut?
-Idatzi iezaguzu eta zentroentzako neurrira egindako plana prestatuko dizugu. Zure kontua zure datu guztiekin pasatzen dugu, zure taldea gehitu ahal izateko.
+Idatzi iezaguzu eta zentroentzako planera pasatuko zaitugu, 39 €/hilean + BEZ-tik aurrera. Zure kontua zure datu guztiekin pasatzen dugu, zure taldea gehitu ahal izateko.
 Kudeaketa klinikoa fisio, psikologo eta osasun-profesional autonomoentzat: historia klinikoa, lineako erreserba, bonuak eta VeriFactu fakturak. 21 €/hilean.
-Clinua · Zure kontsulta, paperik gabe
+Clinua · Hitzordu galdu gutxiago, denbora gehiago zure pazienteentzat
 Agenda, historia klinikoa, fakturazioa VeriFacturekin eta DBEO programa bakar batean.
-Clinua · Zure kontsulta, paperik gabe antolatuta
+Clinua · Hitzordu galdu gutxiago. Denbora gehiago zure pazienteentzat
 Clinuaren agenda asteko ikuspegian, astelehenetik ostiralera, egun bakoitzeko hitzorduekin orduka eta pazienteka
 Clinuaren erreserba-orria: pazienteak hurrengo bi asteetako egun bat eta ordu libre bat aukeratzen ditu
 Adibideko paziente baten bilakaera-oharra SOAP formatuan, subjektiboa, objektiboa, balorazioa eta planarekin
@@ -51,7 +51,7 @@ Prezioak
 Zentroak
 Galderak
 Sartu
-Zure kontsulta, paperik gabe <em>antolatuta</em>
+Hitzordu galdu gutxiago. <em>Denbora</em> gehiago zure pazienteentzat
 Kudeaketa klinikorako programa fisioterapeuta, psikologo eta osasun-profesional autonomoentzat: agenda lineako erreserbarekin, historia klinikoa eta fakturak VeriFacturekin.
 <a class="btn" href="https://app.clinua.com/registro">Probatu 7 egun doan</a><a class="btn o" href="#funciones">Ikusi funtzioak</a>
 21 €/hilean + BEZ probaren ondoren. Txartelik gabe hasteko.
@@ -121,13 +121,13 @@ Historia klinikoa eta oharrak
 <span aria-hidden="true">—</span><span class="sr">Ez</span>
 Fakturazioa
 Konfigurazioa, erabiltzaileak eta DBEO
-Zentroentzako plana, neurrira
-Hainbat profesional, bakoitza bere agendarekin
-Harrera eta administrazioa
+Zentroentzako plana
+Agenda bat profesional bakoitzarentzat
+Harrera eta administrazioa, doan
 Profesional bakoitzaren ordainsariak eta mutuentzako fakturak
-Zentro bat edo gehiago
+Lineako erreserba, historia klinikoa eta fakturak
 Hasierako konfigurazioan laguntza
-Adibide-datuekin erakusten dizugu. Baita <a href="mailto:info@clinua.com?subject=Plan%20para%20centro">info@clinua.com</a> helbidean ere
+Bete formularioa: aztertu eta zurekin harremanetan jarriko gara, zure zentrorako aukerarik egokiena ikusteko. Baita <a href="mailto:info@clinua.com?subject=Plan%20para%20centro">info@clinua.com</a> helbidean ere
 Eskatu zure proposamena
 Kontaiguzu nolakoa den zure zentroa. 1–2 lanegunetan erantzuten dizugu.
 Izen-abizenak *
@@ -162,3 +162,6 @@ Clinua lanbide bakoitzerako
 <a href="/software-fisioterapeutas">Fisioterapeutak</a> · <a href="/software-psicologos">Psikologoak</a> · <a href="/software-nutricionistas">Nutrizionistak</a> · <a href="/software-logopedas">Logopedak</a> · <a href="/software-podologos">Podologoak</a> · <a href="/software-terapeutas-ocupacionales">Terapeuta okupazionalak</a> · <a href="/software-medicina-estetica">Medikuntza estetikoa</a>
 Aplikazioaren bila zabiltza? <a href="https://app.clinua.com/login">Sartu zure kontuan</a>.
 <a href="/aviso-legal">Lege-oharra</a><a href="/privacidad">Pribatutasuna</a><a href="/cookies">Cookieak</a><a href="mailto:info@clinua.com">info@clinua.com</a>
+39 €-tik aurrera<small>/hilean + BEZ</small>
+2 edo 3 profesionalentzako prezioa da. Gehiago bazarete edo zentro bat baino gehiago baduzue, kalkulatuko dizugu. Barne hartzen du:
+Hainbat profesional zarete? Zentroak 39 €/hilean + BEZ-tik aurrera. <a href="#centros">Ikusi zentroentzako plana</a>

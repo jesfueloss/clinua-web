@@ -6,7 +6,7 @@ Sí. Està pensat per a qui passa consulta pel seu compte: agenda amb reserva en
 Clinua és només una agenda de cites?
 No. Clinua és un programa de gestió clínica complet per a sanitaris autònoms. A més de l'agenda amb reserva en línia i els recordatoris, inclou la història clínica amb notes de cada sessió (SOAP) i PIN per pacient, l'alta del pacient amb signatura del consentiment de protecció de dades al mòbil, informes i justificants amb el teu logo, bons de sessions, facturació amb IVA, IRPF, rectificatives i VeriFactu, i estadístiques. Tot per 21 €/mes + IVA.
 Quant costa?
-El pla Autònom costa 21 €/mes + IVA, amb tot inclòs: pacients il·limitats, reserva en línia, història clínica, facturació i VeriFactu. Per a centres amb diversos professionals preparem un pla a mida.
+El pla Autònom costa 21 €/mes + IVA, amb tot inclòs: pacients il·limitats, reserva en línia, història clínica, facturació i VeriFactu. El pla per a centres comença en 39 €/mes + IVA (2 o 3 professionals, amb recepció gratuïta): omple el formulari i et contactem per veure les opcions.
 Els meus pacients poden reservar cita per internet?
 Sí. Tens una pàgina de reserva pròpia que pots compartir per WhatsApp, Instagram o el teu web. El pacient tria servei, professional i hora lliure, i rep el correu de confirmació. Tu decideixes si es confirma sola o la revises.
 He d'instal·lar alguna cosa?
@@ -30,11 +30,11 @@ Sí. Bloqueges una franja (per exemple, de 10 a 12), diversos dies de vacances o
 Què passa quan acaba la prova?
 Les teves dades continuen guardades. Per continuar, actives el pla Autònom (21 €/mes + IVA).
 I si començo sol i després contracto algú?
-Escriu-nos i et preparem el pla per a centres a mida. Passem el teu compte amb totes les teves dades perquè hi puguis afegir el teu equip.
+Escriu-nos i et passem al pla per a centres, des de 39 €/mes + IVA. Passem el teu compte amb totes les teves dades perquè hi puguis afegir el teu equip.
 Gestió clínica per a fisios, psicòlegs i sanitaris autònoms: història clínica, reserva en línia, bons i factures VeriFactu. 21 €/mes.
-Clinua · La teva consulta, sense paperassa
+Clinua · Menys cites perdudes, més temps per als teus pacients
 Agenda, història clínica, facturació amb VeriFactu i RGPD en un sol programa.
-Clinua · La teva consulta, organitzada sense paperassa
+Clinua · Menys cites perdudes. Més temps per als teus pacients
 Agenda de Clinua en vista setmanal, de dilluns a divendres, amb les cites de cada dia per hora i pacient
 Pàgina de reserva de Clinua: el pacient tria un dia de les dues setmanes següents i una hora lliure
 Nota d'evolució en format SOAP d'un pacient d'exemple, amb subjectiu, objectiu, valoració i pla
@@ -51,7 +51,7 @@ Preus
 Centres
 Preguntes
 Entrar
-La teva consulta, <em>organitzada</em> sense paperassa
+Menys cites perdudes. Més <em>temps</em> per als teus pacients
 Programa de gestió clínica per a fisioterapeutes, psicòlegs i sanitaris autònoms: agenda amb reserva en línia, història clínica i factures amb VeriFactu.
 <a class="btn" href="https://app.clinua.com/registro">Prova 7 dies gratis</a><a class="btn o" href="#funciones">Veure funcions</a>
 21 €/mes + IVA després de la prova. Sense targeta per començar.
@@ -121,13 +121,13 @@ Història clínica i notes
 <span aria-hidden="true">—</span><span class="sr">No</span>
 Facturació
 Configuració, usuaris i RGPD
-Pla per a centres, a mida
-Diversos professionals amb la seva agenda
-Recepció i administració
+Pla per a centres
+Una agenda per a cada professional
+Recepció i administració, gratis
 Honoraris per professional i factures a mútues
-Un o diversos centres
+Reserva en línia, història clínica i factures
 Ajuda amb la configuració inicial
-T'ho ensenyem amb dades d'exemple. També a <a href="mailto:info@clinua.com?subject=Plan%20para%20centro">info@clinua.com</a>
+Omple el formulari: el revisem i et contactem per veure quina opció encaixa amb el teu centre. També a <a href="mailto:info@clinua.com?subject=Plan%20para%20centro">info@clinua.com</a>
 Demana la teva proposta
 Explica'ns com és el teu centre. Et responem en 1–2 dies laborables.
 Nom i cognoms *
@@ -162,3 +162,6 @@ Clinua per a cada professió
 <a href="/software-fisioterapeutas">Fisioterapeutes</a> · <a href="/software-psicologos">Psicòlegs</a> · <a href="/software-nutricionistas">Nutricionistes</a> · <a href="/software-logopedas">Logopedes</a> · <a href="/software-podologos">Podòlegs</a> · <a href="/software-terapeutas-ocupacionales">Terapeutes ocupacionals</a> · <a href="/software-medicina-estetica">Medicina estètica</a>
 Buscaves l'app? <a href="https://app.clinua.com/login">Entra al teu compte</a>.
 <a href="/aviso-legal">Avís legal</a><a href="/privacidad">Privadesa</a><a href="/cookies">Galetes</a><a href="mailto:info@clinua.com">info@clinua.com</a>
+Des de 39 €<small>/mes + IVA</small>
+És el preu per a 2 o 3 professionals. Si sou més o teniu diversos centres, te'l calculem. Inclou:
+Sou diversos professionals? Centres des de 39 €/mes + IVA. <a href="#centros">Veure el pla per a centres</a>
