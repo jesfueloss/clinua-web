@@ -12,9 +12,9 @@ Oui. Vous avez votre propre page de réservation à partager sur WhatsApp, Insta
 Dois-je installer quelque chose ?
 Non. Clinua fonctionne dans le navigateur, sur ordinateur, tablette ou téléphone.
 Où sont stockées les données ?
-Sur des serveurs situés dans l'Union européenne, avec des sauvegardes chiffrées quotidiennes.
+Le dossier patient et les autres données sont conservés dans l'Union européenne (Irlande). Les e-mails sont envoyés par un prestataire qui conserve ses journaux aux États-Unis, où se trouvent aussi les sauvegardes quotidiennes chiffrées. Toujours avec les garanties du RGPD.
 Est-il conforme à VeriFactu ?
-Oui. Les factures sont enregistrées et transmises à l'administration fiscale espagnole (AEAT) par un prestataire certifié, avec le QR code sur la facture imprimée.
+Oui. Les factures sont enregistrées et transmises à l'administration fiscale espagnole (AEAT) via Verifacti, avec le QR code sur la facture imprimée.
 Puis-je l'essayer avant de saisir de vraies données ?
 Oui. Vous pouvez charger des données d'exemple et les supprimer quand vous avez terminé.
 Peut-on supprimer des patients ?
@@ -55,10 +55,10 @@ Moins de rendez-vous manqués. Plus de <em>temps</em> pour vos patients
 Logiciel de gestion de cabinet pour kinésithérapeutes, psychologues et professionnels de santé indépendants : agenda avec prise de rendez-vous en ligne, dossier patient et factures avec VeriFactu.
 <a class="btn" href="https://app.clinua.com/registro">Essai gratuit de 7 jours</a><a class="btn o" href="#funciones">Voir les fonctionnalités</a>
 21 €/mois + TVA après l'essai. Sans carte pour commencer.
-VeriFactu via un prestataire certifié
+VeriFactu avec Verifacti
 RGPD
 Validation en deux étapes
-Données dans l'UE
+Dossier patient dans l'UE
 Moins de rendez-vous manqués, moins de paperasse
 Vos patients réservent seuls
 Partagez votre lien sur WhatsApp, Instagram ou Google et ils prennent rendez-vous sur vos créneaux libres, à toute heure. Fini les appels en pleine séance.

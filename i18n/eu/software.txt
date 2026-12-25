@@ -5,7 +5,7 @@ Zenbat balio du Clinuak fisioterapeuta batentzat?
 Balio du etxez etxe edo hainbat klinikatan lan egiten badut?
 Bai. Mugikorreko, tabletako edo ordenagailuko nabigatzailean funtzionatzen du, beraz agenda eta historia zurekin eramaten dituzu. Zure ordutegiak egunka jar ditzakezu eta beste leku batean zauden orduak blokeatu.
 DBEO eta fakturazio-araudia betetzen ditu?
-Datuak Europar Batasuneko zerbitzarietan gordetzen dira, egunero zifratutako kopiekin, sarbide-erregistroarekin eta bi urratseko egiaztapenarekin. Fakturak erregistratu eta AEATera bidaltzen dira VeriFacturekin, hornitzaile ziurtatu baten bidez.
+Historia klinikoa Europar Batasunean gordetzen da, egunero zifratutako kopiekin, sarbide-erregistroarekin eta bi urratseko egiaztapenarekin. Mezu elektronikoak eta kopia zifratuak Estatu Batuetan daude, DBEOren bermeekin. Fakturak erregistratu eta AEATera bidaltzen dira VeriFacturekin, Verifactiren bidez.
 Hasiera
 Softwarea fisioterapeutentzat
 Fisio autonomoentzako programa: lineako erreserba 24 orduz, oroigarriak, historia klinikoa, bonuak eta VeriFactu fakturak. 21 €/hilean, 7 egun doan.
@@ -31,7 +31,7 @@ Programa aukeratu aurretik, egiaztatu hau
 <b>Lineako erreserba:</b> pazienteak hitzordua eska dezala zuri deitu gabe. Clinuan, bai, 24 orduz.
 <b>Oroigarri automatikoak:</b> tarte hutsak saihesteko. Clinuan, aurreko egunean posta bidez, ezer egin gabe.
 <b>Historia klinikoa eta bonuak:</b> saio bakoitzeko oharrak eta bonu bakoitzean geratzen diren saioak. Clinuan, biak.
-<b>VeriFactu eta DBEO:</b> Ogasunarekin betetzen duten fakturak eta osasun-datuak Europar Batasunean babestuta. Clinuan, barne.
+<b>VeriFactu eta DBEO:</b> Ogasunarekin betetzen duten fakturak eta historia klinikoa Europar Batasunean gordeta. Clinuan, barne.
 <b>Autonomoentzako prezioa:</b> klinika handietarako funtzioengatik ordaindu gabe. Clinuak 21 €/hilean + BEZ balio du, iraupen-konpromisorik gabe.
 Beste batzuekin alderatu nahi duzu? Begiratu <a href="comparativa-software-fisioterapeutas">fisioterapeutentzako programen konparazioa</a>, prezioekin eta haien webgune ofizialetako datuekin.
 <a class="btn" href="https://app.clinua.com/registro">Hasi doan 7 egunez</a>

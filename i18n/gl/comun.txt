@@ -12,9 +12,9 @@ Si. Tes unha páxina de reserva propia que podes compartir por WhatsApp, Instagr
 Teño que instalar algo?
 Non. Clinua funciona no navegador, no ordenador, na tableta ou no móbil.
 Onde se gardan os datos?
-En servidores da Unión Europea, con copias de seguridade cifradas diarias.
+A historia clínica e o resto de datos gárdanse na Unión Europea (Irlanda). Os correos envíanse cun provedor que garda os seus rexistros nos Estados Unidos, e alí están tamén as copias de seguridade diarias, cifradas. Sempre coas garantías do RXPD.
 Cumpre con VeriFactu?
-Si. As facturas rexístranse e envíanse á AEAT mediante un provedor certificado, co QR na factura impresa.
+Si. As facturas rexístranse e envíanse á AEAT a través de Verifacti, co QR na factura impresa.
 Podo probalo antes de meter datos reais?
 Si. Podes cargar datos de exemplo e borralos cando remates.
 Pódense borrar pacientes?
@@ -55,10 +55,10 @@ Menos citas perdidas. Máis <em>tempo</em> para os teus pacientes
 Programa de xestión clínica para fisioterapeutas, psicólogos e sanitarios autónomos: axenda con reserva en liña, historia clínica e facturas con VeriFactu.
 <a class="btn" href="https://app.clinua.com/registro">Proba 7 días gratis</a><a class="btn o" href="#funciones">Ver funcións</a>
 21 €/mes + IVE despois da proba. Sen tarxeta para empezar.
-VeriFactu vía provedor certificado
+VeriFactu con Verifacti
 RXPD
 Verificación en dous pasos
-Datos na UE
+Historia clínica na UE
 Menos ausencias e menos papeis
 Os teus pacientes reservan sós
 Comparte a túa ligazón por WhatsApp, Instagram ou Google e piden cita nos teus ocos libres, a calquera hora. Acabáronse as chamadas no medio dunha sesión.

@@ -5,7 +5,7 @@ Quant costa Clinua per a un fisioterapeuta?
 Serveix si treballo a domicili o en diverses clíniques?
 Sí. Funciona al navegador del mòbil, la tauleta o l'ordinador, així que portes l'agenda i la història amb tu. Pots posar els teus horaris per dies i bloquejar les hores en què ets en un altre lloc.
 Compleix el RGPD i la normativa de facturació?
-Les dades es guarden en servidors de la Unió Europea amb còpies xifrades diàries, hi ha registre d'accessos i verificació en dos passos. Les factures es registren i s'envien a l'AEAT amb VeriFactu mitjançant un proveïdor certificat.
+La història clínica es guarda a la Unió Europea, amb còpies xifrades diàries, i hi ha registre d'accessos i verificació en dos passos. Els correus i les còpies xifrades són als Estats Units, amb les garanties del RGPD. Les factures es registren i s'envien a l'AEAT amb VeriFactu a través de Verifacti.
 Inici
 Programari per a fisioterapeutes
 Programa per a fisios autònoms: reserva en línia 24 h, recordatoris, història clínica, bons i factures VeriFactu. 21 €/mes, 7 dies gratis.
@@ -31,7 +31,7 @@ Abans de triar programa, comprova això
 <b>Reserva en línia:</b> que el pacient pugui demanar cita sense trucar-te. A Clinua, sí, 24 hores.
 <b>Recordatoris automàtics:</b> per evitar hores buides. A Clinua, el dia abans per correu, sense fer res.
 <b>Història clínica i bons:</b> notes de cada sessió i sessions restants de cada bo. A Clinua, totes dues coses.
-<b>VeriFactu i RGPD:</b> factures que compleixin amb Hisenda i dades de salut protegides a la Unió Europea. A Clinua, incloses.
+<b>VeriFactu i RGPD:</b> factures que compleixin amb Hisenda i història clínica guardada a la Unió Europea. A Clinua, inclosos.
 <b>Preu d'autònom:</b> sense pagar per funcions de clíniques grans. Clinua costa 21 €/mes + IVA, sense permanència.
 Vols comparar-lo amb d'altres? Mira la <a href="comparativa-software-fisioterapeutas">comparativa de programes per a fisioterapeutes</a>, amb preus i dades dels seus webs oficials.
 <a class="btn" href="https://app.clinua.com/registro">Comença gratis 7 dies</a>

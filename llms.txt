@@ -14,9 +14,9 @@
 - Reserva online 24 h con página propia del profesional; confirmación automática o manual
 - Recordatorio de cita por correo el día anterior; cancelaciones fuera de plazo y «No se presentó» con aviso en la siguiente cita
 - Bonos de sesiones con descuento automático en cada cita
-- Facturación: factura por cita, mensual por paciente o manual; IVA, IRPF, rectificativas, envío por correo; VeriFactu con proveedor certificado
+- Facturación: factura por cita, mensual por paciente o manual; IVA, IRPF, rectificativas, envío por correo; VeriFactu a través de Verifacti
 - Panel con pacientes con tratamiento a medias y estadísticas del centro
-- RGPD: datos en la Unión Europea, copias cifradas diarias, registro de accesos, verificación en dos pasos
+- RGPD: historia clínica guardada en la Unión Europea (los correos y las copias cifradas, en Estados Unidos con las garantías del RGPD), registro de accesos, verificación en dos pasos
 
 ## Enlaces
 - [Web](https://www.clinua.com/)
