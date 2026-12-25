@@ -1,0 +1,28 @@
+Clinua pour Android · Télécharger l'application
+Téléchargez l'application Clinua pour Android : votre agenda, vos patients et vos factures sur votre téléphone. Connectez-vous avec votre compte habituel.
+Clinua sur votre téléphone Android
+Votre agenda, vos patients et vos factures dans une application. Vous vous connectez avec le même compte que sur le web.
+Télécharger pour Android
+Créer un compte
+Fichier APK. Téléchargez-le uniquement depuis cette page.
+Comment l'installer
+Ouvrez cette page sur votre téléphone Android et appuyez sur « Télécharger pour Android ».
+Une fois le téléchargement terminé, ouvrez le fichier clinua.apk.
+Android vous demandera l'autorisation d'installer des applications depuis votre navigateur. Activez-la et revenez en arrière.
+Appuyez sur « Installer » et connectez-vous avec votre compte Clinua.
+Ensuite, vous pouvez retirer cette autorisation dans les réglages du téléphone.
+Avant de l'installer
+Comment la mettre à jour ?
+Revenez sur cette page, téléchargez à nouveau l'application et installez-la par-dessus. Vous ne perdez rien : vos données sont dans votre compte.
+Pourquoi Android m'avertit-il ?
+Parce que l'application se télécharge depuis notre site et non depuis Google Play. Android affiche cet avertissement pour toute application extérieure à sa boutique.
+Et si j'ai un iPhone ?
+Pour l'instant, utilisez Clinua depuis le navigateur de l'iPhone : <a href="https://app.clinua.com/login">connectez-vous à votre compte</a>.
+L'installation échoue ?
+Écrivez-nous à <a href="mailto:info@clinua.com">info@clinua.com</a> en indiquant le modèle de votre téléphone. En attendant, vous pouvez utiliser Clinua depuis le navigateur.
+Téléchargez l'application Android
+télécharger l'application
+Non. Clinua fonctionne dans le navigateur, sur ordinateur, tablette ou téléphone. Si vous utilisez Android, vous pouvez aussi télécharger l'application.
+Non. <span class="bn">Cli<span>nua</span></span> fonctionne dans le navigateur, sur ordinateur, tablette ou téléphone. Si vous utilisez Android, vous pouvez aussi <a href="/android">télécharger l'application</a>.
+<a class="btn" href="https://github.com/jesfueloss/clinua-web/releases/latest/download/clinua.apk">Télécharger pour Android</a> <a class="btn o" href="https://app.clinua.com/registro">Créer un compte</a>
+<a href="/android">Téléchargez l'application Android</a>

@@ -1,0 +1,28 @@
+Clinua per a Android · Descarrega l'app
+Descarrega l'app de Clinua per a Android: la teva agenda, els teus pacients i les teves factures al mòbil. Entra amb el teu compte de sempre.
+Clinua al teu mòbil Android
+La teva agenda, els teus pacients i les teves factures en una app. Hi entres amb el mateix compte que al web.
+Descarrega per a Android
+Crea un compte
+Fitxer APK. Descarrega'l només des d'aquesta pàgina.
+Com s'instal·la
+Obre aquesta pàgina al teu mòbil Android i prem «Descarrega per a Android».
+Quan acabi, obre el fitxer clinua.apk.
+Android et demanarà permís per instal·lar apps des del navegador. Activa'l i torna enrere.
+Prem «Instal·la» i entra amb el teu compte de Clinua.
+En acabar, pots treure aquest permís a la configuració del mòbil.
+Abans d'instal·lar-la
+Com l'actualitzo?
+Torna a aquesta pàgina, descarrega l'app un altre cop i instal·la-la a sobre. No perds res: les teves dades són al teu compte.
+Per què m'avisa Android?
+Perquè l'app es descarrega des del nostre web i no des de Google Play. Android mostra aquest avís amb qualsevol app que ve de fora de la seva botiga.
+I si tinc un iPhone?
+De moment, fes servir Clinua des del navegador de l'iPhone: <a href="https://app.clinua.com/login">entra al teu compte</a>.
+No s'instal·la?
+Escriu-nos a <a href="mailto:info@clinua.com">info@clinua.com</a> amb el model del teu mòbil. Mentrestant, pots fer servir Clinua des del navegador.
+Descarrega l'app per a Android
+descarregar l'app
+No. Clinua funciona al navegador, a l'ordinador, la tauleta o el mòbil. Si fas servir Android, també pots descarregar l'app.
+No. <span class="bn">Cli<span>nua</span></span> funciona al navegador, a l'ordinador, la tauleta o el mòbil. Si fas servir Android, també pots <a href="/android">descarregar l'app</a>.
+<a class="btn" href="https://github.com/jesfueloss/clinua-web/releases/latest/download/clinua.apk">Descarrega per a Android</a> <a class="btn o" href="https://app.clinua.com/registro">Crea un compte</a>
+<a href="/android">Descarrega l'app per a Android</a>

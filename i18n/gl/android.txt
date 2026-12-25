@@ -1,0 +1,28 @@
+Clinua para Android · Descargar a app
+Descarga a app de Clinua para Android: a túa axenda, os teus pacientes e as túas facturas no móbil. Entra coa túa conta de sempre.
+Clinua no teu móbil Android
+A túa axenda, os teus pacientes e as túas facturas nunha app. Entras coa mesma conta que na web.
+Descargar para Android
+Crear unha conta
+Ficheiro APK. Descárgao só desde esta páxina.
+Como se instala
+Abre esta páxina no teu móbil Android e preme «Descargar para Android».
+Cando remate, abre o ficheiro clinua.apk.
+Android pediráche permiso para instalar apps desde o teu navegador. Actívao e volve atrás.
+Preme «Instalar» e entra coa túa conta de Clinua.
+Ao rematar, podes quitar ese permiso nos axustes do móbil.
+Antes de instalala
+Como a actualizo?
+Volve a esta páxina, descarga a app outra vez e instálaa enriba. Non perdes nada: os teus datos están na túa conta.
+Por que me avisa Android?
+Porque a app se descarga desde a nosa web e non desde Google Play. Android mostra ese aviso con calquera app que chega de fóra da súa tenda.
+E se teño un iPhone?
+Polo momento, usa Clinua desde o navegador do iPhone: <a href="https://app.clinua.com/login">entra na túa conta</a>.
+Non se instala?
+Escríbenos a <a href="mailto:info@clinua.com">info@clinua.com</a> co modelo do teu móbil. Mentres tanto, podes usar Clinua desde o navegador.
+Descarga a app para Android
+descargar a app
+Non. Clinua funciona no navegador, no ordenador, na tableta ou no móbil. Se usas Android, tamén podes descargar a app.
+Non. <span class="bn">Cli<span>nua</span></span> funciona no navegador, no ordenador, na tableta ou no móbil. Se usas Android, tamén podes <a href="/android">descargar a app</a>.
+<a class="btn" href="https://github.com/jesfueloss/clinua-web/releases/latest/download/clinua.apk">Descargar para Android</a> <a class="btn o" href="https://app.clinua.com/registro">Crear unha conta</a>
+<a href="/android">Descarga a app para Android</a>

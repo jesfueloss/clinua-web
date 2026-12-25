@@ -1,0 +1,28 @@
+Clinua Androiderako · Deskargatu aplikazioa
+Deskargatu Clinuaren Androiderako aplikazioa: zure agenda, pazienteak eta fakturak mugikorrean. Sartu ohiko kontuarekin.
+Clinua zure Android mugikorrean
+Zure agenda, pazienteak eta fakturak aplikazio batean. Webguneko kontu berarekin sartzen zara.
+Deskargatu Androiderako
+Sortu kontu bat
+APK fitxategia. Deskargatu orri honetatik bakarrik.
+Nola instalatu
+Ireki orri hau zure Android mugikorrean eta sakatu «Deskargatu Androiderako».
+Amaitzean, ireki clinua.apk fitxategia.
+Androidek nabigatzailetik aplikazioak instalatzeko baimena eskatuko dizu. Aktibatu eta egin atzera.
+Sakatu «Instalatu» eta sartu zure Clinuako kontuarekin.
+Amaitzean, baimen hori ken dezakezu mugikorraren ezarpenetan.
+Instalatu aurretik
+Nola eguneratzen dut?
+Itzuli orri honetara, deskargatu berriro aplikazioa eta instalatu gainean. Ez duzu ezer galduko: datuak zure kontuan daude.
+Zergatik ohartarazten nau Androidek?
+Aplikazioa gure webgunetik deskargatzen delako, eta ez Google Playtik. Androidek abisu hori erakusten du bere dendatik kanpoko edozein aplikaziorekin.
+Eta iPhone bat badut?
+Oraingoz, erabili Clinua iPhonearen nabigatzailetik: <a href="https://app.clinua.com/login">sartu zure kontuan</a>.
+Ez da instalatzen?
+Idatzi <a href="mailto:info@clinua.com">info@clinua.com</a> helbidera zure mugikorraren modeloarekin. Bitartean, Clinua nabigatzailetik erabil dezakezu.
+Deskargatu Androiderako aplikazioa
+aplikazioa deskargatu
+Ez. Clinuak nabigatzailean funtzionatzen du, ordenagailuan, tabletan edo mugikorrean. Android erabiltzen baduzu, aplikazioa deskargatu ere egin dezakezu.
+Ez. <span class="bn">Cli<span>nua</span></span>k nabigatzailean funtzionatzen du, ordenagailuan, tabletan edo mugikorrean. Android erabiltzen baduzu, <a href="/android">aplikazioa deskargatu</a> ere egin dezakezu.
+<a class="btn" href="https://github.com/jesfueloss/clinua-web/releases/latest/download/clinua.apk">Deskargatu Androiderako</a> <a class="btn o" href="https://app.clinua.com/registro">Sortu kontu bat</a>
+<a href="/android">Deskargatu Androiderako aplikazioa</a>

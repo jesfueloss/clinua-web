@@ -1,0 +1,28 @@
+Clinua for Android · Download the app
+Download the Clinua app for Android: your calendar, patients and invoices on your phone. Sign in with your usual account.
+Clinua on your Android phone
+Your calendar, patients and invoices in one app. Sign in with the same account you use on the web.
+Download for Android
+Create an account
+APK file. Only download it from this page.
+How to install it
+Open this page on your Android phone and tap “Download for Android”.
+When it finishes, open the clinua.apk file.
+Android will ask for permission to install apps from your browser. Turn it on and go back.
+Tap “Install” and sign in with your Clinua account.
+Once it's done, you can turn that permission off in your phone's settings.
+Before you install it
+How do I update it?
+Come back to this page, download the app again and install it over the old one. You won't lose anything: your data is in your account.
+Why does Android warn me?
+Because the app is downloaded from our website, not from Google Play. Android shows that warning for any app from outside its store.
+What if I have an iPhone?
+For now, use Clinua in your iPhone's browser: <a href="https://app.clinua.com/login">sign in to your account</a>.
+Won't it install?
+Email us at <a href="mailto:info@clinua.com">info@clinua.com</a> with your phone model. In the meantime, you can use Clinua in the browser.
+Download the Android app
+download the app
+No. Clinua runs in the browser, on a computer, tablet or phone. If you use Android, you can also download the app.
+No. <span class="bn">Cli<span>nua</span></span> runs in the browser, on a computer, tablet or phone. If you use Android, you can also <a href="/android">download the app</a>.
+<a class="btn" href="https://github.com/jesfueloss/clinua-web/releases/latest/download/clinua.apk">Download for Android</a> <a class="btn o" href="https://app.clinua.com/registro">Create an account</a>
+<a href="/android">Download the Android app</a>
