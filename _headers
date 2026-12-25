@@ -6,3 +6,9 @@
   X-Frame-Options: DENY
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
   Cross-Origin-Opener-Policy: same-origin
+
+/cita.ics
+  Content-Type: text/calendar; charset=utf-8
+  Content-Disposition: inline; filename="cita.ics"
+  Cache-Control: no-store
+  X-Robots-Tag: noindex
