@@ -1,10 +1,10 @@
 Comparativa de programas para fisioterapeutas autónomos (2026)
 Comparamos 6 programas para fisioterapeutas autónomos con datos das súas webs oficiais: prezo, reserva en liña, historia clínica, bonos e VeriFactu.
 Por que escoller Clinua se son fisioterapeuta autónomo?
-Porque reúne nun só plan de 21 €/mes + IVE a reserva en liña, as lembranzas por correo, a historia clínica, os bonos de sesións e as facturas con VeriFactu. Tes pacientes ilimitados, non hai permanencia e podes probalo 7 días sen tarxeta.
+Porque reúne nun só plan de 21 €/mes + IVE a reserva en liña, as lembranzas por correo, a historia clínica, os bonos de sesións e as facturas con VeriFactu. Tes pacientes ilimitados, non hai permanencia e podes probalo 30 días sen tarxeta.
 Que programas desta comparativa inclúen VeriFactu na cota?
 Segundo as súas webs oficiais, a 30 de novembro de 2026 inclúeno Clinua, Clinic Cloud (desde Mini), Nubimed (en Premium) e Sesio. TUFISIO cóbrao á parte. iFisia menciónao entre as súas funcións de facturación. Pregúntalle a cada provedor se o envío á AEAT está activo e pídelle a súa declaración responsable.
-O plan Autónomo custa 21 €/mes + IVE, sen permanencia. Inclúe reserva en liña, lembranzas por correo, historia clínica, bonos de sesións e VeriFactu. A proba dura 7 días e non pide tarxeta.
+O plan Autónomo custa 21 €/mes + IVE, sen permanencia. Inclúe reserva en liña, lembranzas por correo, historia clínica, bonos de sesións e VeriFactu. A proba dura 30 días e non pide tarxeta.
 Que non inclúe Clinua?
 Hoxe non inclúe lembranzas automáticas por WhatsApp, sincronización con Google Calendar, exercicios en vídeo, mapa corporal nin TicketBAI. As lembranzas envíanse por correo o día anterior.
 Como se fixo esta comparativa?
@@ -16,7 +16,7 @@ Comparativa · Datos consultados o 30 de novembro de 2026
 Programas para fisioterapeutas: comparativa 2026 | Clinua
 Programas para fisioterapeutas autónomos: comparativa 2026
 Seis programas comparados por prezo, reserva en liña, lembranzas, historia clínica, bonos e VeriFactu. Os datos saen da web oficial de cada un.
-<a class="btn" href="https://app.clinua.com/registro">Proba Clinua 7 días gratis</a> <a class="btn o" href="#tabla">Ver a comparativa</a>
+<a class="btn" href="https://app.clinua.com/registro">Proba Clinua 30 días gratis</a> <a class="btn o" href="#tabla">Ver a comparativa</a>
 <b>Comunicación comercial de Clinua</b>, que é un dos programas comparados. É unha selección nosa, non unha lista de todo o mercado: <b>hai outros programas, algúns cunha cota máis baixa</b>. Usamos datos das webs oficiais, sen puntuacións.
 Clinua: a túa consulta nun só plan de 21 €/mes + IVE
 Pensado para quen pasa consulta pola súa conta. Sen módulos que sumar, sen permanencia e con pacientes ilimitados. VeriFactu está incluído.
@@ -61,7 +61,7 @@ Si
 Correo, o día anterior
 Si, con desconto por cita
 Incluído
-7 días, sen tarxeta
+30 días, sen tarxeta
 <a href="/#precios">Prezos e funcións</a>
 TUFISIO
 14,95 €/mes + IVE (Fisio Pro) ou 29,95 € (Fisio Premium)
@@ -117,5 +117,5 @@ Como fixemos a comparativa
 Comparamos programas cunha oferta para fisioterapeutas en España e prezos publicados na súa web. É unha selección de Clinua, non unha lista de todo o mercado. Deixamos fóra programas cunha cota inferior á de Clinua que, segundo as súas webs, tamén ofrecen as funcións comparadas ou cuxas diferenzas non puidemos confirmar. Por iso, esta táboa non serve para saber cal é o programa máis barato. TUFISIO aparece porque cobra VeriFactu á parte da súa cota. O 30 de novembro de 2026 consultamos as páxinas ligadas na táboa. Non probamos os demais programas, nin usamos opinións de clientes, nin cobramos por incluír a ninguén.
 As marcas pertencen aos seus titulares. Clinua non ten relación cos demais programas comparados. Viches un erro? Escríbenos a <a href="mailto:info@clinua.com">info@clinua.com</a> coa ligazón á fonte oficial e revisarémolo.
 Compróbao na túa consulta
-7 días gratis e sen tarxeta. Podes empezar con datos de exemplo.
-<a class="btn" href="https://app.clinua.com/registro">Proba 7 días gratis</a> <a class="btn o" href="software-fisioterapeutas">Clinua para fisioterapeutas</a>
+30 días gratis e sen tarxeta. Podes empezar con datos de exemplo.
+<a class="btn" href="https://app.clinua.com/registro">Proba 30 días gratis</a> <a class="btn o" href="software-fisioterapeutas">Clinua para fisioterapeutas</a>

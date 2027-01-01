@@ -1,5 +1,5 @@
 Quel logiciel me conseillez-vous si je suis kinésithérapeute indépendant ?
-Cherchez-en un qui réunisse au même endroit l'agenda avec prise de rendez-vous en ligne, les rappels automatiques, le dossier patient avec les notes de chaque séance, les forfaits et la facturation avec VeriFactu, qui soit simple et ne vous fasse pas payer des fonctions pensées pour les grandes cliniques. Clinua est conçu exactement pour cela : 21 €/mois + TVA, sans engagement et avec 7 jours d'essai gratuit sans carte.
+Cherchez-en un qui réunisse au même endroit l'agenda avec prise de rendez-vous en ligne, les rappels automatiques, le dossier patient avec les notes de chaque séance, les forfaits et la facturation avec VeriFactu, qui soit simple et ne vous fasse pas payer des fonctions pensées pour les grandes cliniques. Clinua est conçu exactement pour cela : 21 €/mois + TVA, sans engagement et avec 30 jours d'essai gratuit sans carte.
 Combien coûte Clinua pour un kinésithérapeute ?
 21 €/mois + TVA avec l'offre Indépendant, patients illimités et toutes les fonctions incluses, VeriFactu aussi.
 Est-ce adapté si je travaille à domicile ou dans plusieurs cabinets ?
@@ -8,12 +8,12 @@ Est-il conforme au RGPD et aux règles de facturation ?
 Le dossier patient est conservé dans l'Union européenne, avec des sauvegardes chiffrées quotidiennes, un journal des accès et la validation en deux étapes. Les e-mails et les sauvegardes chiffrées se trouvent aux États-Unis, avec les garanties du RGPD. Les factures sont enregistrées et transmises à l'AEAT avec VeriFactu via Verifacti.
 Accueil
 Logiciel pour kinésithérapeutes
-Logiciel pour kinés indépendants : prise de rendez-vous en ligne 24 h/24, rappels, dossier patient, forfaits et factures VeriFactu. 21 €/mois, 7 jours gratuits.
+Logiciel pour kinés indépendants : prise de rendez-vous en ligne 24 h/24, rappels, dossier patient, forfaits et factures VeriFactu. 21 €/mois, 30 jours gratuits.
 Clinua · Logiciel pour kinésithérapeutes indépendants
 Logiciel pour kinésithérapeutes indépendants | Clinua
 Le logiciel de gestion pour les kinésithérapeutes qui exercent à leur compte
 Agenda avec prise de rendez-vous en ligne 24 h/24, rappels automatiques, dossier patient avec les notes de chaque séance, forfaits et factures avec VeriFactu. Le tout au même endroit, pour 21 €/mois + TVA et sans engagement.
-<a class="btn" href="https://app.clinua.com/registro">Essai gratuit de 7 jours</a> <a class="btn o" href="/#funciones">Voir toutes les fonctionnalités</a>
+<a class="btn" href="https://app.clinua.com/registro">Essai gratuit de 30 jours</a> <a class="btn o" href="/#funciones">Voir toutes les fonctionnalités</a>
 Sans carte. Vous vous inscrivez vous-même en 5 minutes.
 Ce dont a besoin un kiné indépendant, et Clinua l'a
 Moins d'absences
@@ -34,17 +34,17 @@ Avant de choisir un logiciel, vérifiez ceci
 <b>VeriFactu et RGPD :</b> des factures conformes à l'administration fiscale et un dossier patient conservé dans l'Union européenne. Dans Clinua, inclus.
 <b>Un prix pour indépendant :</b> sans payer des fonctions pensées pour les grandes cliniques. Clinua coûte 21 €/mois + TVA, sans engagement.
 Vous voulez le comparer à d'autres ? Consultez le <a href="comparativa-software-fisioterapeutas">comparatif de logiciels pour kinésithérapeutes</a>, avec les prix et les informations de leurs sites officiels.
-<a class="btn" href="https://app.clinua.com/registro">Commencez gratuitement 7 jours</a>
+<a class="btn" href="https://app.clinua.com/registro">Commencez gratuitement 30 jours</a>
 Clinua pour d'autres professionnels
 <a href="software-psicologos">Psychologues</a> · <a href="software-nutricionistas">Diététiciens-nutritionnistes</a> · <a href="software-logopedas">Orthophonistes</a> · <a href="software-podologos">Podologues</a> · <a href="software-terapeutas-ocupacionales">Ergothérapeutes</a> · <a href="software-medicina-estetica">Médecine esthétique</a>
 Quel logiciel me conseillez-vous si je suis orthophoniste indépendant ?
-Un logiciel qui vous permette de gérer l'agenda hebdomadaire, les notes d'évolution, les bilans et une facture mensuelle par patient avec VeriFactu, sans payer des fonctions que vous n'utilisez pas. Clinua coûte 21 €/mois + TVA, sans engagement et avec 7 jours d'essai gratuit.
+Un logiciel qui vous permette de gérer l'agenda hebdomadaire, les notes d'évolution, les bilans et une facture mensuelle par patient avec VeriFactu, sans payer des fonctions que vous n'utilisez pas. Clinua coûte 21 €/mois + TVA, sans engagement et avec 30 jours d'essai gratuit.
 Puis-je faire une facture par mois et par enfant ?
 Oui. Clinua regroupe dans une facture mensuelle toutes les séances du patient. Vous pouvez aussi facturer à la séance ou vendre des forfaits.
 Puis-je délivrer des attestations de présence ?
 Oui, depuis la fiche du patient : attestation d'un rendez-vous ou d'un autre jour et horaire, avec votre signature et le logo de votre cabinet.
 Logiciel pour orthophonistes
-Logiciel pour orthophonistes : agenda hebdomadaire, bilans et attestations, facture mensuelle aux familles et VeriFactu. 21 €/mois, 7 jours gratuits.
+Logiciel pour orthophonistes : agenda hebdomadaire, bilans et attestations, facture mensuelle aux familles et VeriFactu. 21 €/mois, 30 jours gratuits.
 Clinua · Pour les orthophonistes indépendants
 Logiciel pour orthophonistes qui exercent à leur compte : agenda des séances hebdomadaires, rappels, notes d'évolution, bilans et attestations, facture mensuelle aux familles et VeriFactu. 21 €/mois.
 Logiciel pour orthophonistes indépendants | Clinua
@@ -67,7 +67,7 @@ Premiers bilans réservés depuis votre lien sur vos créneaux libres, sans appe
 Vous voulez le comparer à d'autres ? Consultez le <a href="comparativa-software-logopedas">comparatif de logiciels pour orthophonistes</a>, avec les prix et les informations de leurs sites officiels.
 <a href="software-fisioterapeutas">Kinésithérapeutes</a> · <a href="software-psicologos">Psychologues</a> · <a href="software-nutricionistas">Diététiciens-nutritionnistes</a> · <a href="software-podologos">Podologues</a> · <a href="software-terapeutas-ocupacionales">Ergothérapeutes</a> · <a href="software-medicina-estetica">Médecine esthétique</a>
 Quel logiciel me conseillez-vous pour la médecine esthétique ?
-Un logiciel avec prise de rendez-vous en ligne depuis les réseaux sociaux, rappels, forfaits de soins, dossier patient et factures avec la TVA bien détaillée et VeriFactu. Clinua coûte 21 €/mois + TVA, sans engagement et avec 7 jours d'essai gratuit.
+Un logiciel avec prise de rendez-vous en ligne depuis les réseaux sociaux, rappels, forfaits de soins, dossier patient et factures avec la TVA bien détaillée et VeriFactu. Clinua coûte 21 €/mois + TVA, sans engagement et avec 30 jours d'essai gratuit.
 Les soins esthétiques sont-ils soumis à la TVA ?
 En général oui : les soins à finalité esthétique ne sont pas exonérés comme les soins de santé. Dans Clinua, vous choisissez la TVA de chaque prestation et pouvez indiquer le prix TVA comprise. Vérifiez votre cas avec votre comptable.
 Oui. Vous créez des types de forfaits dans Prestations, vous les vendez avec leur facture depuis la fiche et chaque rendez-vous effectué décompte une séance.
@@ -93,13 +93,13 @@ Le tableau de bord vous signale ceux qui ne sont pas venus depuis longtemps, pou
 Vous voulez le comparer à d'autres ? Consultez le <a href="comparativa-software-medicina-estetica">comparatif de logiciels pour la médecine esthétique</a>, avec les prix et les informations de leurs sites officiels.
 <a href="software-fisioterapeutas">Kinésithérapeutes</a> · <a href="software-psicologos">Psychologues</a> · <a href="software-nutricionistas">Diététiciens-nutritionnistes</a> · <a href="software-logopedas">Orthophonistes</a> · <a href="software-podologos">Podologues</a> · <a href="software-terapeutas-ocupacionales">Ergothérapeutes</a>
 Quel logiciel me conseillez-vous si je suis nutritionniste indépendant ?
-Un logiciel avec prise de rendez-vous en ligne, rappels de suivi, dossier avec les notes de chaque consultation, forfaits de suivi et facturation avec VeriFactu, simple et à un prix d'indépendant. Clinua coûte 21 €/mois + TVA, sans engagement et avec 7 jours d'essai gratuit.
+Un logiciel avec prise de rendez-vous en ligne, rappels de suivi, dossier avec les notes de chaque consultation, forfaits de suivi et facturation avec VeriFactu, simple et à un prix d'indépendant. Clinua coûte 21 €/mois + TVA, sans engagement et avec 30 jours d'essai gratuit.
 Combien coûte Clinua pour un nutritionniste ?
-21 €/mois + TVA avec l'offre Indépendant, patients illimités et toutes les fonctions incluses, VeriFactu aussi. Sans engagement et avec 7 jours d'essai gratuit sans carte.
+21 €/mois + TVA avec l'offre Indépendant, patients illimités et toutes les fonctions incluses, VeriFactu aussi. Sans engagement et avec 30 jours d'essai gratuit sans carte.
 Est-ce adapté si je consulte dans plusieurs lieux ?
 Oui. Il fonctionne dans le navigateur du téléphone, de la tablette ou de l'ordinateur. Vous définissez vos horaires par jour et bloquez les heures où vous êtes ailleurs.
 Logiciel pour nutritionnistes
-Logiciel pour nutritionnistes : prise de rendez-vous en ligne, alerte de suivi, forfaits de suivi et factures VeriFactu. 21 €/mois, 7 jours gratuits.
+Logiciel pour nutritionnistes : prise de rendez-vous en ligne, alerte de suivi, forfaits de suivi et factures VeriFactu. 21 €/mois, 30 jours gratuits.
 Clinua · Pour les diététiciens-nutritionnistes indépendants
 Logiciel pour diététiciens-nutritionnistes qui exercent à leur compte : prise de rendez-vous en ligne 24 h/24, rappels, dossier et notes de chaque suivi, forfaits de suivi et factures avec VeriFactu. 21 €/mois.
 Logiciel pour nutritionnistes indépendants | Clinua
@@ -116,12 +116,12 @@ Par rendez-vous, mensuelle par patient ou manuelle ; exonérées de TVA pour les
 Vous voulez le comparer à d'autres ? Consultez le <a href="comparativa-software-nutricionistas">comparatif de logiciels pour nutritionnistes</a>, avec les prix et les informations de leurs sites officiels.
 <a href="software-fisioterapeutas">Kinésithérapeutes</a> · <a href="software-psicologos">Psychologues</a> · <a href="software-logopedas">Orthophonistes</a> · <a href="software-podologos">Podologues</a> · <a href="software-terapeutas-ocupacionales">Ergothérapeutes</a> · <a href="software-medicina-estetica">Médecine esthétique</a>
 Quel logiciel me conseillez-vous si je suis podologue indépendant ?
-Un logiciel avec prise de rendez-vous en ligne, rappels, dossier patient et facturation avec VeriFactu, qui vous permette de configurer vos prestations avec leur durée et qui ne coûte pas autant qu'un logiciel de grande clinique. Clinua coûte 21 €/mois + TVA, sans engagement et avec 7 jours d'essai gratuit.
+Un logiciel avec prise de rendez-vous en ligne, rappels, dossier patient et facturation avec VeriFactu, qui vous permette de configurer vos prestations avec leur durée et qui ne coûte pas autant qu'un logiciel de grande clinique. Clinua coûte 21 €/mois + TVA, sans engagement et avec 30 jours d'essai gratuit.
 Combien coûte Clinua pour un podologue ?
 Puis-je facturer des prestations avec et sans TVA ?
 Oui. Chaque prestation a son taux de TVA : exonérée pour les soins de santé ou avec TVA selon le cas. La facture est détaillée. En cas de doute sur un cas précis, demandez à votre comptable.
 Logiciel pour podologues
-Logiciel pour podologues : prise de rendez-vous en ligne 24 h/24, rappels, dossier patient et factures VeriFactu. 21 €/mois, 7 jours gratuits.
+Logiciel pour podologues : prise de rendez-vous en ligne 24 h/24, rappels, dossier patient et factures VeriFactu. 21 €/mois, 30 jours gratuits.
 Clinua · Pour les podologues indépendants
 Logiciel pour podologues qui exercent à leur compte : prise de rendez-vous en ligne 24 h/24, rappels, dossier patient, prestations avec prix et durée (soins de pédicurie, analyse de la marche…) et factures avec VeriFactu. 21 €/mois.
 Logiciel pour podologues indépendants | Clinua
@@ -136,14 +136,14 @@ Par rendez-vous ou manuelles, exonérées de TVA pour les soins de santé ou ave
 Vous voulez le comparer à d'autres ? Consultez le <a href="comparativa-software-podologos">comparatif de logiciels pour podologues</a>, avec les prix et les informations de leurs sites officiels.
 <a href="software-fisioterapeutas">Kinésithérapeutes</a> · <a href="software-psicologos">Psychologues</a> · <a href="software-nutricionistas">Diététiciens-nutritionnistes</a> · <a href="software-logopedas">Orthophonistes</a> · <a href="software-terapeutas-ocupacionales">Ergothérapeutes</a> · <a href="software-medicina-estetica">Médecine esthétique</a>
 Quel logiciel me conseillez-vous si je suis psychologue indépendant ?
-Un logiciel qui protège vraiment la confidentialité des notes, avec un agenda, la prise de rendez-vous en ligne et des rappels, et qui facture avec VeriFactu sans vous faire payer des fonctions de grandes cliniques. Clinua réunit tout cela pour 21 €/mois + TVA, sans engagement et avec 7 jours d'essai gratuit.
+Un logiciel qui protège vraiment la confidentialité des notes, avec un agenda, la prise de rendez-vous en ligne et des rappels, et qui facture avec VeriFactu sans vous faire payer des fonctions de grandes cliniques. Clinua réunit tout cela pour 21 €/mois + TVA, sans engagement et avec 30 jours d'essai gratuit.
 Qui peut lire mes notes de séance ?
 Seuls les professionnels de santé que vous autorisez dans votre compte. Vous pouvez ajouter un code PIN au dossier d'un patient, et chaque consultation du dossier est enregistrée.
 Les factures de psychologie sont-elles soumises à la TVA ?
 En Espagne, les soins dispensés par des professionnels de santé sont exonérés de TVA (art. 20.Un.3º de la loi sur la TVA). Dans Clinua, vous marquez la prestation comme exonérée et la facture porte la mention correspondante. En cas de doute sur votre situation, demandez à votre comptable.
 Est-il conforme au RGPD ?
 Logiciel pour psychologues
-Logiciel pour psychologues : agenda, prise de rendez-vous en ligne, notes de séance confidentielles protégées par PIN et factures VeriFactu. 21 €/mois, 7 jours gratuits.
+Logiciel pour psychologues : agenda, prise de rendez-vous en ligne, notes de séance confidentielles protégées par PIN et factures VeriFactu. 21 €/mois, 30 jours gratuits.
 Clinua · Pour les psychologues indépendants
 Logiciel pour psychologues qui exercent à leur compte : agenda avec prise de rendez-vous en ligne, rappels, dossier patient confidentiel protégé par PIN, consentement signé sur le téléphone et factures avec VeriFactu. 21 €/mois.
 Logiciel pour psychologues indépendants | Clinua
@@ -163,12 +163,12 @@ Soins de santé exonérés de TVA (art. 20.Un.3º), IRPF si vous facturez des en
 Vous voulez le comparer à d'autres ? Consultez le <a href="comparativa-software-psicologos">comparatif de logiciels pour psychologues</a>, avec les prix et les informations de leurs sites officiels.
 <a href="software-fisioterapeutas">Kinésithérapeutes</a> · <a href="software-nutricionistas">Diététiciens-nutritionnistes</a> · <a href="software-logopedas">Orthophonistes</a> · <a href="software-podologos">Podologues</a> · <a href="software-terapeutas-ocupacionales">Ergothérapeutes</a> · <a href="software-medicina-estetica">Médecine esthétique</a>
 Quel logiciel me conseillez-vous si je suis ergothérapeute indépendant ?
-Un logiciel qui fonctionne bien sur le téléphone si vous travaillez à domicile, avec notes d'évolution, bilans et facturation avec VeriFactu, à un prix d'indépendant. Clinua coûte 21 €/mois + TVA, sans engagement et avec 7 jours d'essai gratuit.
+Un logiciel qui fonctionne bien sur le téléphone si vous travaillez à domicile, avec notes d'évolution, bilans et facturation avec VeriFactu, à un prix d'indépendant. Clinua coûte 21 €/mois + TVA, sans engagement et avec 30 jours d'essai gratuit.
 Combien coûte Clinua ?
 Est-ce adapté si je travaille à domicile ?
 Oui. Il fonctionne dans le navigateur du téléphone, de la tablette ou de l'ordinateur. Vous définissez vos horaires par jour et bloquez les heures de déplacement ou celles passées dans un autre centre.
 Logiciel pour ergothérapeutes
-Logiciel pour ergothérapeutes : agenda sur le téléphone, notes d'évolution, bilans et factures VeriFactu. 21 €/mois, 7 jours gratuits.
+Logiciel pour ergothérapeutes : agenda sur le téléphone, notes d'évolution, bilans et factures VeriFactu. 21 €/mois, 30 jours gratuits.
 Clinua · Pour les ergothérapeutes indépendants
 Logiciel pour ergothérapeutes qui exercent à leur compte ou à domicile : agenda sur le téléphone, rappels, notes d'évolution, bilans avec votre logo et factures mensuelles avec VeriFactu. 21 €/mois.
 Logiciel pour ergothérapeutes | Clinua

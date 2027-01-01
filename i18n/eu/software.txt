@@ -1,5 +1,5 @@
 Zer programa gomendatzen didazu fisioterapeuta autonomoa banaiz?
-Bilatu leku bakarrean biltzen dituen bat: agenda lineako erreserbarekin, oroigarri automatikoak, historia klinikoa saio bakoitzeko oharrekin, bonuak eta fakturazioa VeriFacturekin; erraza izan dadila eta klinika handietarako funtzioengatik kobratu ez diezazula. Clinua horretarako egina dago: 21 €/hilean + BEZ, iraupen-konpromisorik gabe eta 7 eguneko doako probarekin, txartelik gabe.
+Bilatu leku bakarrean biltzen dituen bat: agenda lineako erreserbarekin, oroigarri automatikoak, historia klinikoa saio bakoitzeko oharrekin, bonuak eta fakturazioa VeriFacturekin; erraza izan dadila eta klinika handietarako funtzioengatik kobratu ez diezazula. Clinua horretarako egina dago: 21 €/hilean + BEZ, iraupen-konpromisorik gabe eta 30 eguneko doako probarekin, txartelik gabe.
 Zenbat balio du Clinuak fisioterapeuta batentzat?
 21 €/hilean + BEZ Autonomo planean, paziente mugagabeekin eta funtzio guztiak barne, VeriFactu ere bai.
 Balio du etxez etxe edo hainbat klinikatan lan egiten badut?
@@ -8,12 +8,12 @@ DBEO eta fakturazio-araudia betetzen ditu?
 Historia klinikoa Europar Batasunean gordetzen da, egunero zifratutako kopiekin, sarbide-erregistroarekin eta bi urratseko egiaztapenarekin. Mezu elektronikoak eta kopia zifratuak Estatu Batuetan daude, DBEOren bermeekin. Fakturak erregistratu eta AEATera bidaltzen dira VeriFacturekin, Verifactiren bidez.
 Hasiera
 Softwarea fisioterapeutentzat
-Fisio autonomoentzako programa: lineako erreserba 24 orduz, oroigarriak, historia klinikoa, bonuak eta VeriFactu fakturak. 21 €/hilean, 7 egun doan.
+Fisio autonomoentzako programa: lineako erreserba 24 orduz, oroigarriak, historia klinikoa, bonuak eta VeriFactu fakturak. 21 €/hilean, 30 egun doan.
 Clinua · Softwarea fisioterapeuta autonomoentzat
 Softwarea fisioterapeuta autonomoentzat | Clinua
 Bere kontura lan egiten duten fisioterapeutentzako kudeaketa-programa
 Agenda lineako erreserbarekin 24 orduz, oroigarri automatikoak, historia klinikoa saio bakoitzeko oharrekin, bonuak eta fakturak VeriFacturekin. Dena leku bakarrean, 21 €/hilean + BEZ, iraupen-konpromisorik gabe.
-<a class="btn" href="https://app.clinua.com/registro">Probatu 7 egun doan</a> <a class="btn o" href="/#funciones">Ikusi funtzio guztiak</a>
+<a class="btn" href="https://app.clinua.com/registro">Probatu 30 egun doan</a> <a class="btn o" href="/#funciones">Ikusi funtzio guztiak</a>
 Txartelik gabe. Zuk zeuk ematen duzu alta 5 minututan.
 Fisio autonomo batek behar duena, eta Clinuak badu
 Huts gutxiago
@@ -34,17 +34,17 @@ Programa aukeratu aurretik, egiaztatu hau
 <b>VeriFactu eta DBEO:</b> Ogasunarekin betetzen duten fakturak eta historia klinikoa Europar Batasunean gordeta. Clinuan, barne.
 <b>Autonomoentzako prezioa:</b> klinika handietarako funtzioengatik ordaindu gabe. Clinuak 21 €/hilean + BEZ balio du, iraupen-konpromisorik gabe.
 Beste batzuekin alderatu nahi duzu? Begiratu <a href="comparativa-software-fisioterapeutas">fisioterapeutentzako programen konparazioa</a>, prezioekin eta haien webgune ofizialetako datuekin.
-<a class="btn" href="https://app.clinua.com/registro">Hasi doan 7 egunez</a>
+<a class="btn" href="https://app.clinua.com/registro">Hasi doan 30 egunez</a>
 Clinua beste profesionalentzat
 <a href="software-psicologos">Psikologoak</a> · <a href="software-nutricionistas">Nutrizionistak</a> · <a href="software-logopedas">Logopedak</a> · <a href="software-podologos">Podologoak</a> · <a href="software-terapeutas-ocupacionales">Terapeuta okupazionalak</a> · <a href="software-medicina-estetica">Medikuntza estetikoa</a>
 Zer programa gomendatzen didazu logopeda autonomoa banaiz?
-Asteko agenda, bilakaera-oharrak, txostenak eta paziente bakoitzeko hileko faktura bat VeriFacturekin eramaten uzten dizuna, erabiltzen ez dituzun funtzioengatik ordaindu gabe. Clinuak 21 €/hilean + BEZ balio du, iraupen-konpromisorik gabe eta 7 eguneko doako probarekin.
+Asteko agenda, bilakaera-oharrak, txostenak eta paziente bakoitzeko hileko faktura bat VeriFacturekin eramaten uzten dizuna, erabiltzen ez dituzun funtzioengatik ordaindu gabe. Clinuak 21 €/hilean + BEZ balio du, iraupen-konpromisorik gabe eta 30 eguneko doako probarekin.
 Faktura bat egin dezaket hilean haur bakoitzeko?
 Bai. Clinuak pazientearen saio guztiak hileko faktura bakarrean biltzen ditu. Saioka fakturatu edo bonuak ere sal ditzakezu.
 Asistentzia-egiaztagiriak eman ditzaket?
 Bai, pazientearen fitxatik: hitzordu baten edo beste egun eta ordu baten egiaztagiria, zure sinadurarekin eta zure kontsultaren logoarekin.
 Softwarea logopedentzat
-Logopedentzako programa: asteko agenda, txostenak eta egiaztagiriak, hileko faktura familiei eta VeriFactu. 21 €/hilean, 7 egun doan.
+Logopedentzako programa: asteko agenda, txostenak eta egiaztagiriak, hileko faktura familiei eta VeriFactu. 21 €/hilean, 30 egun doan.
 Clinua · Logopeda autonomoentzat
 Bere kontura lan egiten duten logopedentzako programa: asteko saioen agenda, oroigarriak, bilakaera-oharrak, txostenak eta egiaztagiriak, hileko faktura familiei eta VeriFactu. 21 €/hilean.
 Softwarea logopeda autonomoentzat | Clinua
@@ -67,7 +67,7 @@ Lehen balorazioak zure estekatik eskatuta zure tarte libreetan, saio baten erdia
 Beste batzuekin alderatu nahi duzu? Begiratu <a href="comparativa-software-logopedas">logopedentzako programen konparazioa</a>, prezioekin eta haien webgune ofizialetako datuekin.
 <a href="software-fisioterapeutas">Fisioterapeutak</a> · <a href="software-psicologos">Psikologoak</a> · <a href="software-nutricionistas">Nutrizionistak</a> · <a href="software-podologos">Podologoak</a> · <a href="software-terapeutas-ocupacionales">Terapeuta okupazionalak</a> · <a href="software-medicina-estetica">Medikuntza estetikoa</a>
 Zer programa gomendatzen didazu medikuntza estetikorako?
-Sare sozialetatik lineako erreserba, oroigarriak, tratamendu-bonuak, historia klinikoa eta BEZa ondo banakatuta eta VeriFacturekin fakturak dituen bat. Clinuak 21 €/hilean + BEZ balio du, iraupen-konpromisorik gabe eta 7 eguneko doako probarekin.
+Sare sozialetatik lineako erreserba, oroigarriak, tratamendu-bonuak, historia klinikoa eta BEZa ondo banakatuta eta VeriFacturekin fakturak dituen bat. Clinuak 21 €/hilean + BEZ balio du, iraupen-konpromisorik gabe eta 30 eguneko doako probarekin.
 Tratamendu estetikoek BEZa dute?
 Oro har, bai: helburu estetikoa duten tratamenduak ez daude salbuetsita osasun-laguntza bezala. Clinuan zerbitzu bakoitzaren BEZa aukeratzen duzu eta prezioa BEZa barne jar dezakezu. Berretsi zure kasua zure gestorearekin.
 Bai. Bonu motak Zerbitzuak atalean sortzen dituzu, fitxatik bere fakturarekin saltzen dituzu eta osatutako hitzordu bakoitzak saio bat deskontatzen du.
@@ -93,13 +93,13 @@ Panelak abisatzen dizu aspaldi etorri ez denaz, bere berrikuspena edo hurrengo t
 Beste batzuekin alderatu nahi duzu? Begiratu <a href="comparativa-software-medicina-estetica">medikuntza estetikorako programen konparazioa</a>, prezioekin eta haien webgune ofizialetako datuekin.
 <a href="software-fisioterapeutas">Fisioterapeutak</a> · <a href="software-psicologos">Psikologoak</a> · <a href="software-nutricionistas">Nutrizionistak</a> · <a href="software-logopedas">Logopedak</a> · <a href="software-podologos">Podologoak</a> · <a href="software-terapeutas-ocupacionales">Terapeuta okupazionalak</a>
 Zer programa gomendatzen didazu nutrizionista autonomoa banaiz?
-Lineako erreserba, berrikuspenen oroigarriak, kontsulta bakoitzeko oharrak dituen historia, jarraipen-bonuak eta fakturazioa VeriFacturekin dituen bat, erraza eta autonomoentzako prezioarekin. Clinuak 21 €/hilean + BEZ balio du, iraupen-konpromisorik gabe eta 7 eguneko doako probarekin.
+Lineako erreserba, berrikuspenen oroigarriak, kontsulta bakoitzeko oharrak dituen historia, jarraipen-bonuak eta fakturazioa VeriFacturekin dituen bat, erraza eta autonomoentzako prezioarekin. Clinuak 21 €/hilean + BEZ balio du, iraupen-konpromisorik gabe eta 30 eguneko doako probarekin.
 Zenbat balio du Clinuak nutrizionista batentzat?
-21 €/hilean + BEZ Autonomo planean, paziente mugagabeekin eta funtzio guztiak barne, VeriFactu ere bai. Iraupen-konpromisorik gabe eta 7 eguneko doako probarekin, txartelik gabe.
+21 €/hilean + BEZ Autonomo planean, paziente mugagabeekin eta funtzio guztiak barne, VeriFactu ere bai. Iraupen-konpromisorik gabe eta 30 eguneko doako probarekin, txartelik gabe.
 Balio du hainbat lekutan kontsulta egiten badut?
 Bai. Mugikorreko, tabletako edo ordenagailuko nabigatzailean funtzionatzen du. Zure ordutegiak egunka jartzen dituzu eta beste leku batean zauden orduak blokeatzen dituzu.
 Softwarea nutrizionistentzat
-Nutrizionistentzako programa: lineako erreserba, berrikuspenen abisua, jarraipen-bonuak eta VeriFactu fakturak. 21 €/hilean, 7 egun doan.
+Nutrizionistentzako programa: lineako erreserba, berrikuspenen abisua, jarraipen-bonuak eta VeriFactu fakturak. 21 €/hilean, 30 egun doan.
 Clinua · Dietista-nutrizionista autonomoentzat
 Bere kontura lan egiten duten dietista-nutrizionistentzako programa: lineako erreserba 24 orduz, oroigarriak, berrikuspen bakoitzeko historia eta oharrak, jarraipen-bonuak eta fakturak VeriFacturekin. 21 €/hilean.
 Softwarea nutrizionista autonomoentzat | Clinua
@@ -116,12 +116,12 @@ Hitzorduka, hilean paziente bakoitzeko edo eskuz; BEZetik salbuetsita osasun-lag
 Beste batzuekin alderatu nahi duzu? Begiratu <a href="comparativa-software-nutricionistas">nutrizionistentzako programen konparazioa</a>, prezioekin eta haien webgune ofizialetako datuekin.
 <a href="software-fisioterapeutas">Fisioterapeutak</a> · <a href="software-psicologos">Psikologoak</a> · <a href="software-logopedas">Logopedak</a> · <a href="software-podologos">Podologoak</a> · <a href="software-terapeutas-ocupacionales">Terapeuta okupazionalak</a> · <a href="software-medicina-estetica">Medikuntza estetikoa</a>
 Zer programa gomendatzen didazu podologo autonomoa banaiz?
-Lineako erreserba, oroigarriak, historia klinikoa eta fakturazioa VeriFacturekin dituen bat, zure zerbitzuak bere iraupenarekin konfiguratzen uzten dizuna eta klinika handi baten programak bezainbeste balio ez duena. Clinuak 21 €/hilean + BEZ balio du, iraupen-konpromisorik gabe eta 7 eguneko doako probarekin.
+Lineako erreserba, oroigarriak, historia klinikoa eta fakturazioa VeriFacturekin dituen bat, zure zerbitzuak bere iraupenarekin konfiguratzen uzten dizuna eta klinika handi baten programak bezainbeste balio ez duena. Clinuak 21 €/hilean + BEZ balio du, iraupen-konpromisorik gabe eta 30 eguneko doako probarekin.
 Zenbat balio du Clinuak podologo batentzat?
 Zerbitzuak BEZarekin eta BEZik gabe faktura ditzaket?
 Bai. Zerbitzu bakoitzak bere BEZ mota du: salbuetsia osasun-laguntzarako edo BEZarekin dagokionerako. Faktura banakatuta ateratzen da. Kasu jakin bati buruzko zalantzarik baduzu, galdetu zure gestoreari.
 Softwarea podologoentzat
-Podologoentzako programa: lineako erreserba 24 orduz, oroigarriak, historia klinikoa eta VeriFactu fakturak. 21 €/hilean, 7 egun doan.
+Podologoentzako programa: lineako erreserba 24 orduz, oroigarriak, historia klinikoa eta VeriFactu fakturak. 21 €/hilean, 30 egun doan.
 Clinua · Podologo autonomoentzat
 Bere kontura lan egiten duten podologoentzako programa: lineako erreserba 24 orduz, oroigarriak, historia klinikoa, zerbitzuak prezioarekin eta iraupenarekin (kiropodia, oinatzaren azterketa…) eta fakturak VeriFacturekin. 21 €/hilean.
 Softwarea podologo autonomoentzat | Clinua
@@ -136,14 +136,14 @@ Hitzorduka edo eskuz, BEZetik salbuetsita osasun-laguntzan edo BEZarekin produkt
 Beste batzuekin alderatu nahi duzu? Begiratu <a href="comparativa-software-podologos">podologoentzako programen konparazioa</a>, prezioekin eta haien webgune ofizialetako datuekin.
 <a href="software-fisioterapeutas">Fisioterapeutak</a> · <a href="software-psicologos">Psikologoak</a> · <a href="software-nutricionistas">Nutrizionistak</a> · <a href="software-logopedas">Logopedak</a> · <a href="software-terapeutas-ocupacionales">Terapeuta okupazionalak</a> · <a href="software-medicina-estetica">Medikuntza estetikoa</a>
 Zer programa gomendatzen didazu psikologo autonomoa banaiz?
-Oharren konfidentzialtasuna benetan babesten duena, agenda lineako erreserbarekin eta oroigarriekin duena, eta VeriFacturekin fakturatzen duena klinika handietarako funtzioengatik ordaindu gabe. Clinuak hori guztia biltzen du 21 €/hilean + BEZ, iraupen-konpromisorik gabe eta 7 eguneko doako probarekin.
+Oharren konfidentzialtasuna benetan babesten duena, agenda lineako erreserbarekin eta oroigarriekin duena, eta VeriFacturekin fakturatzen duena klinika handietarako funtzioengatik ordaindu gabe. Clinuak hori guztia biltzen du 21 €/hilean + BEZ, iraupen-konpromisorik gabe eta 30 eguneko doako probarekin.
 Nork irakur ditzake nire saio-oharrak?
 Zuk zure kontuan baimentzen dituzun osasun-profesionalek bakarrik. Paziente baten historiari PIN bat gehi diezaiokezu, eta historiaren kontsulta bakoitza erregistratuta geratzen da.
 Psikologia-fakturek BEZa dute?
 Osasun-profesionalek emandako osasun-laguntza BEZetik salbuetsita dago (BEZaren Legearen 20.Bat.3. art.). Clinuan zerbitzua salbuetsi gisa markatzen duzu eta faktura dagokion aipamenarekin ateratzen da. Zure kasuari buruzko zalantzarik baduzu, galdetu zure gestoreari.
 DBEO betetzen du?
 Softwarea psikologoentzat
-Psikologoentzako programa: agenda, lineako erreserba, saio-ohar konfidentzialak PINarekin eta VeriFactu fakturak. 21 €/hilean, 7 egun doan.
+Psikologoentzako programa: agenda, lineako erreserba, saio-ohar konfidentzialak PINarekin eta VeriFactu fakturak. 21 €/hilean, 30 egun doan.
 Clinua · Psikologo autonomoentzat
 Bere kontura lan egiten duten psikologoentzako programa: agenda lineako erreserbarekin, oroigarriak, historia kliniko konfidentziala PINarekin, mugikorrean sinatutako baimena eta fakturak VeriFacturekin. 21 €/hilean.
 Softwarea psikologo autonomoentzat | Clinua
@@ -163,12 +163,12 @@ BEZetik salbuetsitako osasun-zerbitzuak (20.Bat.3. art.), PFEZ enpresei fakturat
 Beste batzuekin alderatu nahi duzu? Begiratu <a href="comparativa-software-psicologos">psikologoentzako programen konparazioa</a>, prezioekin eta haien webgune ofizialetako datuekin.
 <a href="software-fisioterapeutas">Fisioterapeutak</a> · <a href="software-nutricionistas">Nutrizionistak</a> · <a href="software-logopedas">Logopedak</a> · <a href="software-podologos">Podologoak</a> · <a href="software-terapeutas-ocupacionales">Terapeuta okupazionalak</a> · <a href="software-medicina-estetica">Medikuntza estetikoa</a>
 Zer programa gomendatzen didazu terapeuta okupazional autonomoa banaiz?
-Etxez etxe lan egiten baduzu mugikorrean ondo funtzionatzen duena, bilakaera-oharrekin, txostenekin eta fakturazioarekin VeriFacturekin, autonomoentzako prezioan. Clinuak 21 €/hilean + BEZ balio du, iraupen-konpromisorik gabe eta 7 eguneko doako probarekin.
+Etxez etxe lan egiten baduzu mugikorrean ondo funtzionatzen duena, bilakaera-oharrekin, txostenekin eta fakturazioarekin VeriFacturekin, autonomoentzako prezioan. Clinuak 21 €/hilean + BEZ balio du, iraupen-konpromisorik gabe eta 30 eguneko doako probarekin.
 Zenbat balio du Clinuak?
 Balio du etxez etxe lan egiten badut?
 Bai. Mugikorreko, tabletako edo ordenagailuko nabigatzailean funtzionatzen du. Zure ordutegiak egunka jartzen dituzu eta joan-etorrietan edo beste zentro batean zauden orduak blokeatzen dituzu.
 Softwarea terapeuta okupazionalentzat
-Terapeuta okupazionalentzako programa: agenda mugikorrean, bilakaera-oharrak, txostenak eta VeriFactu fakturak. 21 €/hilean, 7 egun doan.
+Terapeuta okupazionalentzako programa: agenda mugikorrean, bilakaera-oharrak, txostenak eta VeriFactu fakturak. 21 €/hilean, 30 egun doan.
 Clinua · Terapeuta okupazional autonomoentzat
 Bere kontura edo etxez etxe lan egiten duten terapeuta okupazionalentzako programa: agenda mugikorrean, oroigarriak, bilakaera-oharrak, txostenak zure logoarekin eta hileko fakturak VeriFacturekin. 21 €/hilean.
 Softwarea terapeuta okupazionalentzat | Clinua

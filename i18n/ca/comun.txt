@@ -1,8 +1,8 @@
 Clinua
 Programa de gestió clínica complet (no només una agenda) per a fisioterapeutes, psicòlegs i professionals sanitaris autònoms: història clínica i notes de sessió, alta del pacient amb signatura RGPD, agenda amb reserva en línia, bons de sessions i facturació amb VeriFactu.
-Pla Autònom, al mes + IVA. Prova gratuïta de 7 dies.
+Pla Autònom, al mes + IVA. Prova gratuïta de 30 dies.
 Soc fisioterapeuta autònom, em serveix Clinua?
-Sí. Està pensat per a qui passa consulta pel seu compte: agenda amb reserva en línia 24 hores, recordatoris automàtics, història clínica amb notes de cada sessió, bons de sessions i factures amb VeriFactu, per 21 €/mes + IVA i sense permanència. El proves 7 dies gratis sense targeta.
+Sí. Està pensat per a qui passa consulta pel seu compte: agenda amb reserva en línia 24 hores, recordatoris automàtics, història clínica amb notes de cada sessió, bons de sessions i factures amb VeriFactu, per 21 €/mes + IVA i sense permanència. El proves 30 dies gratis sense targeta.
 Clinua és només una agenda de cites?
 No. Clinua és un programa de gestió clínica complet per a sanitaris autònoms. A més de l'agenda amb reserva en línia i els recordatoris, inclou la història clínica amb notes de cada sessió (SOAP) i PIN per pacient, l'alta del pacient amb signatura del consentiment de protecció de dades al mòbil, informes i justificants amb el teu logo, bons de sessions, facturació amb IVA, IRPF, rectificatives i VeriFactu, i estadístiques. Tot per 21 €/mes + IVA.
 Quant costa?
@@ -53,7 +53,7 @@ Preguntes
 Entrar
 Menys cites perdudes. Més <em>temps</em> per als teus pacients
 Programa de gestió clínica per a fisioterapeutes, psicòlegs i sanitaris autònoms: agenda amb reserva en línia, història clínica i factures amb VeriFactu.
-<a class="btn" href="https://app.clinua.com/registro">Prova 7 dies gratis</a><a class="btn o" href="#funciones">Veure funcions</a>
+<a class="btn" href="https://app.clinua.com/registro">Prova 30 dies gratis</a><a class="btn o" href="#funciones">Veure funcions</a>
 21 €/mes + IVA després de la prova. Sense targeta per començar.
 VeriFactu amb Verifacti
 RGPD
@@ -102,7 +102,7 @@ Facturació amb IVA i IRPF
 VeriFactu inclòs
 Recordatoris automàtics
 Bons de sessions i estadístiques
-<a class="btn lg" href="https://app.clinua.com/registro">Prova 7 dies gratis</a>
+<a class="btn lg" href="https://app.clinua.com/registro">Prova 30 dies gratis</a>
 Sense targeta i sense permanència.
 Comences avui
 <strong>Crea el teu compte.</strong> Et dones d'alta tu mateix en 5 minuts.

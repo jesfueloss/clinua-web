@@ -1,7 +1,7 @@
 Programes per a medicina estètica pel teu compte: comparativa 2026
 Sis programes per a medicina estètica: preu, reserves, bons de tractaments, història clínica i VeriFactu, amb dades de webs oficials.
 Per què triar Clinua per a medicina estètica?
-Perquè permet reservar des de les teves xarxes i reuneix història, bons i factures amb IVA i VeriFactu per 21 €/mes + IVA. Tens pacients il·limitats i 7 dies de prova sense targeta.
+Perquè permet reservar des de les teves xarxes i reuneix història, bons i factures amb IVA i VeriFactu per 21 €/mes + IVA. Tens pacients il·limitats i 30 dies de prova sense targeta.
 Clinua registra els lots dels injectables?
 No. Clinua no té traçabilitat de lots ni control d'existències. Necessites un altre sistema per a aquest registre; si ho vols tot junt, compara opcions que ho ofereixin.
 Els bons es descompten sols?
@@ -47,4 +47,4 @@ El que has de comprovar abans de fer-lo servir amb pacients
 <b>Què es paga a part?</b> Revisa els missatges, la signatura electrònica, el control d'existències i els altres mòduls.
 Comparem programes amb una oferta per a medicina estètica o centres d'estètica a Espanya i preus publicats al seu web. Alguns s'adrecen a tots dos tipus de negoci: comprova que cobreixen les obligacions de la teva activitat. És una selecció de Clinua, no una llista de tot el mercat. Hem deixat fora programes amb una quota inferior a la de Clinua que, segons els seus webs, també ofereixen les funcions comparades o les diferències dels quals no hem pogut confirmar. Per això, aquesta taula no serveix per saber quin és el programa més barat. El 30 de novembre de 2026 vam consultar les pàgines enllaçades a la taula. No hem provat els altres programes, ni fet servir opinions de clients, ni cobrat per incloure ningú.
 Prova una reserva, un bo i una factura
-<a class="btn" href="https://app.clinua.com/registro">Prova 7 dies gratis</a> <a class="btn o" href="software-medicina-estetica">Clinua per a medicina estètica</a>
+<a class="btn" href="https://app.clinua.com/registro">Prova 30 dies gratis</a> <a class="btn o" href="software-medicina-estetica">Clinua per a medicina estètica</a>

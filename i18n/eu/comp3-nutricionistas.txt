@@ -1,7 +1,7 @@
 Nutrizionista autonomoentzako programak: 2026ko konparazioa
 Alderatu nutrizionista autonomoentzako 6 programa: prezioa, erreserbak, historia, berrikuspen-sortak eta VeriFactu. Haien webgune ofizialetako datuak.
 Zergatik aukeratu Clinua nutrizionista autonomoa banaiz?
-Erreserbak, berrikuspenak, historia, sortak eta fakturak VeriFacturekin biltzen dituelako 21 €/hilean + BEZ truke. Gainera erakusten dizu nor daraman asteak etorri gabe eta hurrengo hitzordurik gabe. Paziente mugagabeak dituzu eta 7 eguneko proba txartelik gabe.
+Erreserbak, berrikuspenak, historia, sortak eta fakturak VeriFacturekin biltzen dituelako 21 €/hilean + BEZ truke. Gainera erakusten dizu nor daraman asteak etorri gabe eta hurrengo hitzordurik gabe. Paziente mugagabeak dituzu eta 30 eguneko proba txartelik gabe.
 Dietak egin ditzaket Clinuarekin?
 Ez. Clinuak kontsulta antolatzen du, baina ez ditu elikadura-planak prestatzen. Zure dieta-tresna erabil dezakezu eta Clinuan eraman agenda, oharrak, bonuak eta fakturak.
 Berrikuspen-sorta bat sal dezaket?
@@ -61,4 +61,5 @@ Zer berrikusi nutrizio-jarraipena egiten baduzu
 <b>Datuak eraman ditzakezu?</b> Galdetu zer esportatu ahal izango duzun programaz aldatzen baduzu.
 Espainian nutrizionistentzako eskaintza duten eta prezioak beren webgunean argitaratzen dituzten programak alderatzen ditugu. Clinuaren hautaketa bat da, ez merkatu osoaren zerrenda. Kanpoan utzi ditugu Clinuarena baino kuota txikiagoa duten programak, haien webguneen arabera alderatutako funtzioak ere eskaintzen dituztenak edo haien desberdintasunak berretsi ezin izan ditugunak. Horregatik, taula honek ez du balio programarik merkeena zein den jakiteko. 2026ko azaroaren 30ean taulan estekatutako orriak kontsultatu genituen. Ez ditugu gainerako programak probatu, ez dugu bezeroen iritzirik erabili eta ez dugu inor sartzeagatik kobratu.
 Jarri ordenan zure hurrengo berrikuspenak
-<a class="btn" href="https://app.clinua.com/registro">Probatu 7 egun doan</a> <a class="btn o" href="software-nutricionistas">Clinua nutrizionistentzat</a>
+<a class="btn" href="https://app.clinua.com/registro">Probatu 30 egun doan</a> <a class="btn o" href="software-nutricionistas">Clinua nutrizionistentzat</a>
+30 egun

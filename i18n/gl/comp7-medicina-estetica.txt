@@ -1,7 +1,7 @@
 Programas para medicina estética pola túa conta: comparativa 2026
 Seis programas para medicina estética: prezo, reservas, bonos de tratamentos, historia clínica e VeriFactu, con datos de webs oficiais.
 Por que escoller Clinua para medicina estética?
-Porque permite reservar desde as túas redes e reúne historia, bonos e facturas con IVE e VeriFactu por 21 €/mes + IVE. Tes pacientes ilimitados e 7 días de proba sen tarxeta.
+Porque permite reservar desde as túas redes e reúne historia, bonos e facturas con IVE e VeriFactu por 21 €/mes + IVE. Tes pacientes ilimitados e 30 días de proba sen tarxeta.
 Clinua rexistra os lotes dos inxectables?
 Non. Clinua non ten trazabilidade de lotes nin control de existencias. Necesitas outro sistema para ese rexistro; se o queres todo xunto, compara opcións que o ofrezan.
 Os bonos descóntanse sós?
@@ -47,4 +47,4 @@ O que debes comprobar antes de usalo con pacientes
 <b>Que se paga á parte?</b> Revisa as mensaxes, a sinatura electrónica, o control de existencias e os demais módulos.
 Comparamos programas cunha oferta para medicina estética ou centros de estética en España e prezos publicados na súa web. Algúns diríxense a ambos os tipos de negocio: comproba que cobren as obrigas da túa actividade. É unha selección de Clinua, non unha lista de todo o mercado. Deixamos fóra programas cunha cota inferior á de Clinua que, segundo as súas webs, tamén ofrecen as funcións comparadas ou cuxas diferenzas non puidemos confirmar. Por iso, esta táboa non serve para saber cal é o programa máis barato. O 30 de novembro de 2026 consultamos as páxinas ligadas na táboa. Non probamos os demais programas, nin usamos opinións de clientes, nin cobramos por incluír a ninguén.
 Proba unha reserva, un bono e unha factura
-<a class="btn" href="https://app.clinua.com/registro">Proba 7 días gratis</a> <a class="btn o" href="software-medicina-estetica">Clinua para medicina estética</a>
+<a class="btn" href="https://app.clinua.com/registro">Proba 30 días gratis</a> <a class="btn o" href="software-medicina-estetica">Clinua para medicina estética</a>

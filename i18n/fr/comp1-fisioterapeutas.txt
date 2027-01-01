@@ -1,10 +1,10 @@
 Comparatif des logiciels pour kinésithérapeutes indépendants (2026)
 Nous comparons 6 logiciels pour kinésithérapeutes indépendants avec les informations de leurs sites officiels : prix, prise de rendez-vous en ligne, dossier patient, forfaits et VeriFactu.
 Pourquoi choisir Clinua si je suis kinésithérapeute indépendant ?
-Parce qu'il réunit dans une seule offre à 21 €/mois + TVA la prise de rendez-vous en ligne, les rappels par e-mail, le dossier patient, les forfaits de séances et les factures avec VeriFactu. Patients illimités, sans engagement, et vous pouvez l'essayer 7 jours sans carte.
+Parce qu'il réunit dans une seule offre à 21 €/mois + TVA la prise de rendez-vous en ligne, les rappels par e-mail, le dossier patient, les forfaits de séances et les factures avec VeriFactu. Patients illimités, sans engagement, et vous pouvez l'essayer 30 jours sans carte.
 Quels logiciels de ce comparatif incluent VeriFactu dans l'abonnement ?
 D'après leurs sites officiels, au 30 novembre 2026, Clinua, Clinic Cloud (à partir de Mini), Nubimed (en Premium) et Sesio l'incluent. TUFISIO le facture en supplément. iFisia le mentionne parmi ses fonctions de facturation. Demandez à chaque fournisseur si l'envoi à l'AEAT est actif et réclamez sa déclaration de conformité.
-L'offre Indépendant coûte 21 €/mois + TVA, sans engagement. Elle comprend la prise de rendez-vous en ligne, les rappels par e-mail, le dossier patient, les forfaits de séances et VeriFactu. L'essai dure 7 jours et ne demande pas de carte.
+L'offre Indépendant coûte 21 €/mois + TVA, sans engagement. Elle comprend la prise de rendez-vous en ligne, les rappels par e-mail, le dossier patient, les forfaits de séances et VeriFactu. L'essai dure 30 jours et ne demande pas de carte.
 Qu'est-ce que Clinua n'inclut pas ?
 Aujourd'hui, il n'inclut pas les rappels automatiques par WhatsApp, la synchronisation avec Google Agenda, les exercices en vidéo, le schéma corporel ni TicketBAI. Les rappels sont envoyés par e-mail la veille.
 Comment ce comparatif a-t-il été réalisé ?
@@ -16,7 +16,7 @@ Comparatif · Informations consultées le 30 novembre 2026
 Logiciels pour kinésithérapeutes : comparatif 2026 | Clinua
 Logiciels pour kinésithérapeutes indépendants : comparatif 2026
 Six logiciels comparés selon le prix, la prise de rendez-vous en ligne, les rappels, le dossier patient, les forfaits et VeriFactu. Les informations proviennent du site officiel de chacun.
-<a class="btn" href="https://app.clinua.com/registro">Essayez Clinua 7 jours gratuitement</a> <a class="btn o" href="#tabla">Voir le comparatif</a>
+<a class="btn" href="https://app.clinua.com/registro">Essayez Clinua 30 jours gratuitement</a> <a class="btn o" href="#tabla">Voir le comparatif</a>
 <b>Communication commerciale de Clinua</b>, qui est l'un des logiciels comparés. C'est notre propre sélection, pas une liste de tout le marché : <b>il existe d'autres logiciels, certains moins chers</b>. Nous utilisons les informations des sites officiels, sans notes.
 Clinua : votre cabinet dans une seule offre à 21 €/mois + TVA
 Pensé pour ceux qui exercent à leur compte. Pas de modules à additionner, sans engagement et patients illimités. VeriFactu est inclus.
@@ -61,7 +61,7 @@ Oui
 E-mail, la veille
 Oui, décompte par rendez-vous
 Inclus
-7 jours, sans carte
+30 jours, sans carte
 <a href="/#precios">Tarifs et fonctions</a>
 TUFISIO
 14,95 €/mois + TVA (Fisio Pro) ou 29,95 € (Fisio Premium)
@@ -117,5 +117,5 @@ Comment nous avons réalisé ce comparatif
 Nous comparons des logiciels qui ont une offre pour les kinésithérapeutes en Espagne et publient leurs prix sur leur site. C'est une sélection de Clinua, pas une liste de tout le marché. Nous avons écarté des logiciels moins chers que Clinua qui, selon leurs sites, offrent aussi les fonctions comparées ou dont nous n'avons pas pu confirmer les différences. Ce tableau ne permet donc pas de savoir quel est le logiciel le moins cher. TUFISIO y figure parce qu'il facture VeriFactu en plus de son abonnement. Le 30 novembre 2026, nous avons consulté les pages liées dans le tableau. Nous n'avons pas testé les autres logiciels, ni utilisé d'avis clients, ni été payés pour inclure qui que ce soit.
 Les marques appartiennent à leurs propriétaires. Clinua n'a aucun lien avec les autres logiciels comparés. Vous avez repéré une erreur ? Écrivez-nous à <a href="mailto:info@clinua.com">info@clinua.com</a> avec le lien vers la source officielle et nous vérifierons.
 Vérifiez-le dans votre cabinet
-7 jours gratuits et sans carte. Vous pouvez commencer avec des données d'exemple.
-<a class="btn" href="https://app.clinua.com/registro">Essai gratuit de 7 jours</a> <a class="btn o" href="software-fisioterapeutas">Clinua pour les kinésithérapeutes</a>
+30 jours gratuits et sans carte. Vous pouvez commencer avec des données d'exemple.
+<a class="btn" href="https://app.clinua.com/registro">Essai gratuit de 30 jours</a> <a class="btn o" href="software-fisioterapeutas">Clinua pour les kinésithérapeutes</a>

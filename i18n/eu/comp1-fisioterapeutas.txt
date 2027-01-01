@@ -1,10 +1,10 @@
 Fisioterapeuta autonomoentzako programen konparazioa (2026)
 Fisioterapeuta autonomoentzako 6 programa alderatzen ditugu haien webgune ofizialetako datuekin: prezioa, lineako erreserba, historia klinikoa, bonuak eta VeriFactu.
 Zergatik aukeratu Clinua fisioterapeuta autonomoa banaiz?
-21 €/hilean + BEZ-ko plan bakar batean biltzen dituelako lineako erreserba, posta bidezko oroigarriak, historia klinikoa, saio-bonuak eta fakturak VeriFacturekin. Paziente mugagabeak dituzu, ez dago iraupen-konpromisorik eta 7 egunez proba dezakezu txartelik gabe.
+21 €/hilean + BEZ-ko plan bakar batean biltzen dituelako lineako erreserba, posta bidezko oroigarriak, historia klinikoa, saio-bonuak eta fakturak VeriFacturekin. Paziente mugagabeak dituzu, ez dago iraupen-konpromisorik eta 30 egunez proba dezakezu txartelik gabe.
 Konparazio honetako zein programak dute VeriFactu kuotan barne?
 Haien webgune ofizialen arabera, 2026ko azaroaren 30ean Clinuak, Clinic Cloudek (Minitik aurrera), Nubimedek (Premiumen) eta Sesiok dute barne. TUFISIOk aparte kobratzen du. iFisiak bere fakturazio-funtzioen artean aipatzen du. Galdetu hornitzaile bakoitzari AEATera bidaltzea aktibo dagoen eta eskatu bere erantzukizunpeko adierazpena.
-Autonomo planak 21 €/hilean + BEZ balio du, iraupen-konpromisorik gabe. Lineako erreserba, posta bidezko oroigarriak, historia klinikoa, saio-bonuak eta VeriFactu ditu barne. Probak 7 egun irauten du eta ez du txartelik eskatzen.
+Autonomo planak 21 €/hilean + BEZ balio du, iraupen-konpromisorik gabe. Lineako erreserba, posta bidezko oroigarriak, historia klinikoa, saio-bonuak eta VeriFactu ditu barne. Probak 30 egun irauten du eta ez du txartelik eskatzen.
 Zer ez du Clinuak barne?
 Gaur egun ez ditu barne WhatsApp bidezko oroigarri automatikoak, Google Calendarrekin sinkronizazioa, bideo-ariketak, gorputz-mapa ezta TicketBAI ere. Oroigarriak aurreko egunean bidaltzen dira posta bidez.
 Nola egin da konparazio hau?
@@ -16,7 +16,7 @@ Konparazioa · Datuak 2026ko azaroaren 30ean kontsultatuak
 Fisioterapeutentzako programak: 2026ko konparazioa | Clinua
 Fisioterapeuta autonomoentzako programak: 2026ko konparazioa
 Sei programa alderatuta prezioaren, lineako erreserbaren, oroigarrien, historia klinikoaren, bonuen eta VeriFacturen arabera. Datuak bakoitzaren webgune ofizialetik ateratzen dira.
-<a class="btn" href="https://app.clinua.com/registro">Probatu Clinua 7 egun doan</a> <a class="btn o" href="#tabla">Ikusi konparazioa</a>
+<a class="btn" href="https://app.clinua.com/registro">Probatu Clinua 30 egun doan</a> <a class="btn o" href="#tabla">Ikusi konparazioa</a>
 <b>Clinuaren komunikazio komertziala</b>, alderatutako programetako bat baita. Gure hautaketa bat da, ez merkatu osoaren zerrenda: <b>beste programa batzuk badaude, batzuk kuota txikiagoarekin</b>. Webgune ofizialetako datuak erabiltzen ditugu, puntuaziorik gabe.
 Clinua: zure kontsulta 21 €/hilean + BEZ-ko plan bakar batean
 Bere kontura kontsulta egiten duenarentzat pentsatua. Batu beharreko modulurik gabe, iraupen-konpromisorik gabe eta paziente mugagabeekin. VeriFactu barne dago.
@@ -61,7 +61,7 @@ Bai
 Posta elektronikoa, aurreko egunean
 Bai, hitzorduko deskontuarekin
 Barne
-7 egun, txartelik gabe
+30 egun, txartelik gabe
 <a href="/#precios">Prezioak eta funtzioak</a>
 TUFISIO
 14,95 €/hilean + BEZ (Fisio Pro) edo 29,95 € (Fisio Premium)
@@ -117,5 +117,5 @@ Nola egin dugu konparazioa
 Espainian fisioterapeutentzako eskaintza duten eta prezioak beren webgunean argitaratzen dituzten programak alderatzen ditugu. Clinuaren hautaketa bat da, ez merkatu osoaren zerrenda. Kanpoan utzi ditugu Clinuarena baino kuota txikiagoa duten programak, haien webguneen arabera alderatutako funtzioak ere eskaintzen dituztenak edo haien desberdintasunak berretsi ezin izan ditugunak. Horregatik, taula honek ez du balio programarik merkeena zein den jakiteko. TUFISIO agertzen da VeriFactu bere kuotaz aparte kobratzen duelako. 2026ko azaroaren 30ean taulan estekatutako orriak kontsultatu genituen. Ez ditugu gainerako programak probatu, ez dugu bezeroen iritzirik erabili eta ez dugu inor sartzeagatik kobratu.
 Markak beren titularrenak dira. Clinuak ez du harremanik alderatutako gainerako programekin. Akatsen bat ikusi duzu? Idatzi iezaguzu <a href="mailto:info@clinua.com">info@clinua.com</a> helbidera iturri ofizialaren estekarekin eta berrikusiko dugu.
 Egiaztatu zure kontsultan
-7 egun doan eta txartelik gabe. Adibide-datuekin has zaitezke.
-<a class="btn" href="https://app.clinua.com/registro">Probatu 7 egun doan</a> <a class="btn o" href="software-fisioterapeutas">Clinua fisioterapeutentzat</a>
+30 egun doan eta txartelik gabe. Adibide-datuekin has zaitezke.
+<a class="btn" href="https://app.clinua.com/registro">Probatu 30 egun doan</a> <a class="btn o" href="software-fisioterapeutas">Clinua fisioterapeutentzat</a>

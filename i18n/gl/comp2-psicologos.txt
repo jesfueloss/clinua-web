@@ -74,4 +74,4 @@ Que preguntar antes de confiarlle as túas notas
 <b>Como funciona VeriFactu?</b> Pregunta se o envío está activo e pide a declaración responsable.
 Comparamos programas cunha oferta para psicólogos en España e prezos publicados na súa web. É unha selección de Clinua, non unha lista de todo o mercado. Deixamos fóra programas cunha cota inferior á de Clinua que, segundo as súas webs, tamén ofrecen as funcións comparadas ou cuxas diferenzas non puidemos confirmar. Por iso, esta táboa non serve para saber cal é o programa máis barato. PsicoGest aparece porque os seus dous plans con cota inferior á de Clinua limitan os pacientes activos; mostramos os seus tres prezos. O 30 de novembro de 2026 consultamos as páxinas ligadas na táboa. Non probamos os demais programas, nin usamos opinións de clientes, nin cobramos por incluír a ninguén.
 Proba como quedaría a túa consulta
-<a class="btn" href="https://app.clinua.com/registro">Proba 7 días gratis</a> <a class="btn o" href="software-psicologos">Clinua para psicólogos</a>
+<a class="btn" href="https://app.clinua.com/registro">Proba 30 días gratis</a> <a class="btn o" href="software-psicologos">Clinua para psicólogos</a>
