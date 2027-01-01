@@ -1,7 +1,7 @@
 Programes per a nutricionistes autònoms: comparativa 2026
 Compara 6 programes per a nutricionistes autònoms: preu, reserves, història, paquets de revisions i VeriFactu. Dades dels seus webs oficials.
 Per què triar Clinua si soc nutricionista autònom?
-Perquè reuneix reserves, revisions, història, paquets i factures amb VeriFactu per 21 €/mes + IVA. També et mostra qui fa setmanes que no ve i no té propera cita. Tens pacients il·limitats i 7 dies de prova sense targeta.
+Perquè reuneix reserves, revisions, història, paquets i factures amb VeriFactu per 21 €/mes + IVA. També et mostra qui fa setmanes que no ve i no té propera cita. Tens pacients il·limitats i 30 dies de prova sense targeta.
 Puc fer dietes amb Clinua?
 No. Clinua organitza la consulta, però no prepara plans d'alimentació. Pots fer servir la teva eina de dietes i portar a Clinua l'agenda, les notes, els bons i les factures.
 Puc vendre un paquet de revisions?
@@ -61,4 +61,5 @@ Què revisar si fas seguiment nutricional
 <b>Pots endur-te les dades?</b> Pregunta què podràs exportar si canvies de programa.
 Comparem programes amb una oferta per a nutricionistes a Espanya i preus publicats al seu web. És una selecció de Clinua, no una llista de tot el mercat. Hem deixat fora programes amb una quota inferior a la de Clinua que, segons els seus webs, també ofereixen les funcions comparades o les diferències dels quals no hem pogut confirmar. Per això, aquesta taula no serveix per saber quin és el programa més barat. El 30 de novembre de 2026 vam consultar les pàgines enllaçades a la taula. No hem provat els altres programes, ni fet servir opinions de clients, ni cobrat per incloure ningú.
 Posa en ordre les teves properes revisions
-<a class="btn" href="https://app.clinua.com/registro">Prova 7 dies gratis</a> <a class="btn o" href="software-nutricionistas">Clinua per a nutricionistes</a>
+<a class="btn" href="https://app.clinua.com/registro">Prova 30 dies gratis</a> <a class="btn o" href="software-nutricionistas">Clinua per a nutricionistes</a>
+30 dies

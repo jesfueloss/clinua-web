@@ -1,7 +1,7 @@
 Logiciels pour nutritionnistes indépendants : comparatif 2026
 Comparez 6 logiciels pour nutritionnistes indépendants : prix, réservations, dossier, forfaits de suivi et VeriFactu. Informations issues de leurs sites officiels.
 Pourquoi choisir Clinua si je suis nutritionniste indépendant ?
-Parce qu'il réunit réservations, suivis, dossier, forfaits et factures avec VeriFactu pour 21 €/mois + TVA. Il vous montre aussi qui ne vient plus depuis des semaines et n'a pas de prochain rendez-vous. Patients illimités et 7 jours d'essai sans carte.
+Parce qu'il réunit réservations, suivis, dossier, forfaits et factures avec VeriFactu pour 21 €/mois + TVA. Il vous montre aussi qui ne vient plus depuis des semaines et n'a pas de prochain rendez-vous. Patients illimités et 30 jours d'essai sans carte.
 Puis-je créer des régimes avec Clinua ?
 Non. Clinua organise le cabinet, mais ne prépare pas de plans alimentaires. Vous pouvez utiliser votre outil de diététique et gérer dans Clinua l'agenda, les notes, les forfaits et les factures.
 Puis-je vendre un forfait de suivi ?
@@ -61,4 +61,5 @@ Ce qu'il faut vérifier si vous faites du suivi nutritionnel
 <b>Pouvez-vous récupérer vos données ?</b> Demandez ce que vous pourrez exporter si vous changez de logiciel.
 Nous comparons des logiciels qui ont une offre pour les nutritionnistes en Espagne et publient leurs prix sur leur site. C'est une sélection de Clinua, pas une liste de tout le marché. Nous avons écarté des logiciels moins chers que Clinua qui, selon leurs sites, offrent aussi les fonctions comparées ou dont nous n'avons pas pu confirmer les différences. Ce tableau ne permet donc pas de savoir quel est le logiciel le moins cher. Le 30 novembre 2026, nous avons consulté les pages liées dans le tableau. Nous n'avons pas testé les autres logiciels, ni utilisé d'avis clients, ni été payés pour inclure qui que ce soit.
 Mettez de l'ordre dans vos prochains suivis
-<a class="btn" href="https://app.clinua.com/registro">Essai gratuit de 7 jours</a> <a class="btn o" href="software-nutricionistas">Clinua pour les nutritionnistes</a>
+<a class="btn" href="https://app.clinua.com/registro">Essai gratuit de 30 jours</a> <a class="btn o" href="software-nutricionistas">Clinua pour les nutritionnistes</a>
+30 jours

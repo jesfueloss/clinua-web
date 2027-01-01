@@ -1,8 +1,8 @@
 Clinua
 Logiciel de gestion de cabinet complet (pas seulement un agenda) pour kinésithérapeutes, psychologues et professionnels de santé indépendants : dossier patient et notes de séance, admission du patient avec signature RGPD, agenda avec prise de rendez-vous en ligne, forfaits de séances et facturation avec VeriFactu.
-Offre Indépendant, par mois + TVA. Essai gratuit de 7 jours.
+Offre Indépendant, par mois + TVA. Essai gratuit de 30 jours.
 Je suis kinésithérapeute indépendant : Clinua me convient-il ?
-Oui. Il est pensé pour ceux qui exercent à leur compte : agenda avec prise de rendez-vous en ligne 24 h/24, rappels automatiques, dossier patient avec les notes de chaque séance, forfaits de séances et factures avec VeriFactu, pour 21 €/mois + TVA et sans engagement. Vous l'essayez 7 jours gratuitement, sans carte.
+Oui. Il est pensé pour ceux qui exercent à leur compte : agenda avec prise de rendez-vous en ligne 24 h/24, rappels automatiques, dossier patient avec les notes de chaque séance, forfaits de séances et factures avec VeriFactu, pour 21 €/mois + TVA et sans engagement. Vous l'essayez 30 jours gratuitement, sans carte.
 Clinua est-il seulement un agenda de rendez-vous ?
 Non. Clinua est un logiciel de gestion de cabinet complet pour les professionnels de santé indépendants. En plus de l'agenda avec prise de rendez-vous en ligne et des rappels, il comprend le dossier patient avec les notes de chaque séance (SOAP) et un code PIN par patient, l'admission du patient avec signature du consentement à la protection des données sur son téléphone, des rapports et attestations avec votre logo, des forfaits de séances, la facturation avec TVA, IRPF, factures rectificatives et VeriFactu, et des statistiques. Le tout pour 21 €/mois + TVA.
 Combien ça coûte ?
@@ -53,7 +53,7 @@ FAQ
 Connexion
 Moins de rendez-vous manqués. Plus de <em>temps</em> pour vos patients
 Logiciel de gestion de cabinet pour kinésithérapeutes, psychologues et professionnels de santé indépendants : agenda avec prise de rendez-vous en ligne, dossier patient et factures avec VeriFactu.
-<a class="btn" href="https://app.clinua.com/registro">Essai gratuit de 7 jours</a><a class="btn o" href="#funciones">Voir les fonctionnalités</a>
+<a class="btn" href="https://app.clinua.com/registro">Essai gratuit de 30 jours</a><a class="btn o" href="#funciones">Voir les fonctionnalités</a>
 21 €/mois + TVA après l'essai. Sans carte pour commencer.
 VeriFactu avec Verifacti
 RGPD
@@ -102,7 +102,7 @@ Facturation avec TVA et IRPF
 VeriFactu inclus
 Rappels automatiques
 Forfaits de séances et statistiques
-<a class="btn lg" href="https://app.clinua.com/registro">Essai gratuit de 7 jours</a>
+<a class="btn lg" href="https://app.clinua.com/registro">Essai gratuit de 30 jours</a>
 Sans carte et sans engagement.
 Vous commencez aujourd'hui
 <strong>Créez votre compte.</strong> Vous vous inscrivez vous-même en 5 minutes.

@@ -51,4 +51,4 @@ Zer begiratu zure kontsultarako aukeratu aurretik
 <b>Zer dago prezioan barne?</b> Egiaztatu erabiltzaileak, espazioa, BEZa eta VeriFactu plan horretan dagoen.
 Espainian podologoentzako eskaintza duten eta prezioak beren webgunean argitaratzen dituzten programak alderatzen ditugu. Clinuaren hautaketa bat da, ez merkatu osoaren zerrenda. Kanpoan utzi ditugu Clinuarena baino kuota txikiagoa duten programak, haien webguneen arabera alderatutako funtzioak ere eskaintzen dituztenak edo haien desberdintasunak berretsi ezin izan ditugunak. Horregatik, taula honek ez du balio programarik merkeena zein den jakiteko. 2026ko azaroaren 30ean taulan estekatutako orriak kontsultatu genituen. Ez ditugu gainerako programak probatu, ez dugu bezeroen iritzirik erabili eta ez dugu inor sartzeagatik kobratu.
 Probatu kiropodia batekin eta berrikuspen batekin
-<a class="btn" href="https://app.clinua.com/registro">Probatu 7 egun doan</a> <a class="btn o" href="software-podologos">Clinua podologoentzat</a>
+<a class="btn" href="https://app.clinua.com/registro">Probatu 30 egun doan</a> <a class="btn o" href="software-podologos">Clinua podologoentzat</a>

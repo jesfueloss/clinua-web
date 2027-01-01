@@ -1,5 +1,5 @@
 Which program do you recommend for a self-employed physiotherapist?
-Look for one that brings together the calendar with online booking, automatic reminders, clinical records with notes for every session, packages and invoicing with VeriFactu, that is simple and doesn't charge you for features meant for large clinics. Clinua is made exactly for that: €21/month + VAT, no lock-in and a 7-day free trial with no card.
+Look for one that brings together the calendar with online booking, automatic reminders, clinical records with notes for every session, packages and invoicing with VeriFactu, that is simple and doesn't charge you for features meant for large clinics. Clinua is made exactly for that: €21/month + VAT, no lock-in and a 30-day free trial with no card.
 How much does Clinua cost for a physiotherapist?
 €21/month + VAT on the Self-employed plan, with unlimited patients and every feature included, VeriFactu too.
 Does it work if I do home visits or work in several clinics?
@@ -8,12 +8,12 @@ Does it comply with GDPR and invoicing rules?
 Clinical records are stored in the European Union, with daily encrypted backups, an access log and two-step verification. Emails and the encrypted backups are held in the United States, with GDPR safeguards. Invoices are registered and sent to the Spanish Tax Agency (AEAT) with VeriFactu through Verifacti.
 Home
 Software for physiotherapists
-Software for self-employed physios: 24-hour online booking, reminders, clinical records, packages and VeriFactu invoices. €21/month, 7 days free.
+Software for self-employed physios: 24-hour online booking, reminders, clinical records, packages and VeriFactu invoices. €21/month, 30 days free.
 Clinua · Software for self-employed physiotherapists
 Software for self-employed physiotherapists | Clinua
 Practice management software for physiotherapists who work for themselves
 Calendar with 24-hour online booking, automatic reminders, clinical records with notes for every session, packages and invoices with VeriFactu. All in one place, for €21/month + VAT with no lock-in.
-<a class="btn" href="https://app.clinua.com/registro">Try 7 days free</a> <a class="btn o" href="/#funciones">See all features</a>
+<a class="btn" href="https://app.clinua.com/registro">Try 30 days free</a> <a class="btn o" href="/#funciones">See all features</a>
 No card. Sign up yourself in 5 minutes.
 What a self-employed physio needs, and Clinua has it
 Fewer no-shows
@@ -34,17 +34,17 @@ Before choosing a program, check this
 <b>VeriFactu and GDPR:</b> invoices that comply with the Tax Agency and clinical records stored in the European Union. In Clinua, included.
 <b>A price for the self-employed:</b> without paying for features meant for large clinics. Clinua costs €21/month + VAT, no lock-in.
 Want to compare it with others? See the <a href="comparativa-software-fisioterapeutas">comparison of software for physiotherapists</a>, with prices and data from their official websites.
-<a class="btn" href="https://app.clinua.com/registro">Start free for 7 days</a>
+<a class="btn" href="https://app.clinua.com/registro">Start free for 30 days</a>
 Clinua for other professionals
 <a href="software-psicologos">Psychologists</a> · <a href="software-nutricionistas">Nutritionists</a> · <a href="software-logopedas">Speech therapists</a> · <a href="software-podologos">Podiatrists</a> · <a href="software-terapeutas-ocupacionales">Occupational therapists</a> · <a href="software-medicina-estetica">Aesthetic medicine</a>
 Which program do you recommend for a self-employed speech therapist?
-One that lets you manage your weekly calendar, progress notes, reports and a monthly invoice per patient with VeriFactu, without paying for features you don't use. Clinua costs €21/month + VAT, no lock-in and with a 7-day free trial.
+One that lets you manage your weekly calendar, progress notes, reports and a monthly invoice per patient with VeriFactu, without paying for features you don't use. Clinua costs €21/month + VAT, no lock-in and with a 30-day free trial.
 Can I make one invoice a month per child?
 Yes. Clinua groups all of the patient's sessions into one monthly invoice. You can also invoice per session or sell packages.
 Can I give attendance certificates?
 Yes, from the patient's record: a certificate for an appointment or for another day and time, with your signature and your practice's logo.
 Software for speech therapists
-Software for speech therapists: weekly calendar, reports and certificates, monthly invoice to families and VeriFactu. €21/month, 7 days free.
+Software for speech therapists: weekly calendar, reports and certificates, monthly invoice to families and VeriFactu. €21/month, 30 days free.
 Clinua · For self-employed speech therapists
 Software for speech therapists who work for themselves: weekly session calendar, reminders, progress notes, reports and certificates, monthly invoice to families and VeriFactu. €21/month.
 Software for self-employed speech therapists | Clinua
@@ -67,7 +67,7 @@ First assessments booked through your link in your free slots, with no calls in 
 Want to compare it with others? See the <a href="comparativa-software-logopedas">comparison of software for speech therapists</a>, with prices and data from their official websites.
 <a href="software-fisioterapeutas">Physiotherapists</a> · <a href="software-psicologos">Psychologists</a> · <a href="software-nutricionistas">Nutritionists</a> · <a href="software-podologos">Podiatrists</a> · <a href="software-terapeutas-ocupacionales">Occupational therapists</a> · <a href="software-medicina-estetica">Aesthetic medicine</a>
 Which program do you recommend for aesthetic medicine?
-One with online booking from social media, reminders, treatment packages, clinical records and invoices with VAT properly itemised and VeriFactu. Clinua costs €21/month + VAT, no lock-in and with a 7-day free trial.
+One with online booking from social media, reminders, treatment packages, clinical records and invoices with VAT properly itemised and VeriFactu. Clinua costs €21/month + VAT, no lock-in and with a 30-day free trial.
 Do aesthetic treatments carry VAT?
 Generally yes: treatments with an aesthetic purpose are not exempt like healthcare. In Clinua you choose the VAT rate for each service and can set the price with VAT already included. Check your case with your accountant.
 Yes. You create package types in Services, sell them with their invoice from the patient's record, and each completed appointment uses up one session.
@@ -93,13 +93,13 @@ Your dashboard flags who hasn't been in for a while, so you can offer them a che
 Want to compare it with others? See the <a href="comparativa-software-medicina-estetica">comparison of software for aesthetic medicine</a>, with prices and data from their official websites.
 <a href="software-fisioterapeutas">Physiotherapists</a> · <a href="software-psicologos">Psychologists</a> · <a href="software-nutricionistas">Nutritionists</a> · <a href="software-logopedas">Speech therapists</a> · <a href="software-podologos">Podiatrists</a> · <a href="software-terapeutas-ocupacionales">Occupational therapists</a>
 Which program do you recommend for a self-employed nutritionist?
-One with online booking, check-up reminders, records with notes for every consultation, follow-up packages and invoicing with VeriFactu, simple and priced for the self-employed. Clinua costs €21/month + VAT, no lock-in and with a 7-day free trial.
+One with online booking, check-up reminders, records with notes for every consultation, follow-up packages and invoicing with VeriFactu, simple and priced for the self-employed. Clinua costs €21/month + VAT, no lock-in and with a 30-day free trial.
 How much does Clinua cost for a nutritionist?
-€21/month + VAT on the Self-employed plan, with unlimited patients and every feature included, VeriFactu too. No lock-in and a 7-day free trial with no card.
+€21/month + VAT on the Self-employed plan, with unlimited patients and every feature included, VeriFactu too. No lock-in and a 30-day free trial with no card.
 Does it work if I see patients in several places?
 Yes. It runs in the browser on your phone, tablet or computer. You set your hours by day and block the hours when you're somewhere else.
 Software for nutritionists
-Software for nutritionists: online booking, check-up alerts, follow-up packages and VeriFactu invoices. €21/month, 7 days free.
+Software for nutritionists: online booking, check-up alerts, follow-up packages and VeriFactu invoices. €21/month, 30 days free.
 Clinua · For self-employed dietitians and nutritionists
 Software for dietitians and nutritionists who work for themselves: 24-hour online booking, reminders, records and notes for every check-up, follow-up packages and invoices with VeriFactu. €21/month.
 Software for self-employed nutritionists | Clinua
@@ -116,12 +116,12 @@ Per appointment, monthly per patient or manual; VAT-exempt when it's healthcare,
 Want to compare it with others? See the <a href="comparativa-software-nutricionistas">comparison of software for nutritionists</a>, with prices and data from their official websites.
 <a href="software-fisioterapeutas">Physiotherapists</a> · <a href="software-psicologos">Psychologists</a> · <a href="software-logopedas">Speech therapists</a> · <a href="software-podologos">Podiatrists</a> · <a href="software-terapeutas-ocupacionales">Occupational therapists</a> · <a href="software-medicina-estetica">Aesthetic medicine</a>
 Which program do you recommend for a self-employed podiatrist?
-One with online booking, reminders, clinical records and invoicing with VeriFactu, that lets you set up your services with their duration and doesn't cost as much as software for a large clinic. Clinua costs €21/month + VAT, no lock-in and with a 7-day free trial.
+One with online booking, reminders, clinical records and invoicing with VeriFactu, that lets you set up your services with their duration and doesn't cost as much as software for a large clinic. Clinua costs €21/month + VAT, no lock-in and with a 30-day free trial.
 How much does Clinua cost for a podiatrist?
 Can I invoice services with and without VAT?
 Yes. Each service has its own VAT rate: exempt for healthcare or with VAT where it applies. The invoice is itemised. If you have questions about a specific case, check with your accountant.
 Software for podiatrists
-Software for podiatrists: 24-hour online booking, reminders, clinical records and VeriFactu invoices. €21/month, 7 days free.
+Software for podiatrists: 24-hour online booking, reminders, clinical records and VeriFactu invoices. €21/month, 30 days free.
 Clinua · For self-employed podiatrists
 Software for podiatrists who work for themselves: 24-hour online booking, reminders, clinical records, services with price and duration (chiropody, gait analysis…) and invoices with VeriFactu. €21/month.
 Software for self-employed podiatrists | Clinua
@@ -136,14 +136,14 @@ Per appointment or manual, VAT-exempt for healthcare or with VAT on products, wi
 Want to compare it with others? See the <a href="comparativa-software-podologos">comparison of software for podiatrists</a>, with prices and data from their official websites.
 <a href="software-fisioterapeutas">Physiotherapists</a> · <a href="software-psicologos">Psychologists</a> · <a href="software-nutricionistas">Nutritionists</a> · <a href="software-logopedas">Speech therapists</a> · <a href="software-terapeutas-ocupacionales">Occupational therapists</a> · <a href="software-medicina-estetica">Aesthetic medicine</a>
 Which program do you recommend for a self-employed psychologist?
-One that truly protects the confidentiality of your notes, has a calendar with online booking and reminders, and invoices with VeriFactu without charging you for features meant for large clinics. Clinua brings all of that together for €21/month + VAT, no lock-in and with a 7-day free trial.
+One that truly protects the confidentiality of your notes, has a calendar with online booking and reminders, and invoices with VeriFactu without charging you for features meant for large clinics. Clinua brings all of that together for €21/month + VAT, no lock-in and with a 30-day free trial.
 Who can read my session notes?
 Only the healthcare professionals you authorise in your account. You can add a PIN to a patient's record, and every time the record is viewed it is logged.
 Do psychology invoices carry VAT?
 Healthcare provided by healthcare professionals is VAT-exempt in Spain (Art. 20.One.3 of the VAT Law). In Clinua you mark the service as exempt and the invoice shows the corresponding note. If you have questions about your case, check with your accountant.
 Does it comply with GDPR?
 Software for psychologists
-Software for psychologists: calendar, online booking, confidential session notes with a PIN and VeriFactu invoices. €21/month, 7 days free.
+Software for psychologists: calendar, online booking, confidential session notes with a PIN and VeriFactu invoices. €21/month, 30 days free.
 Clinua · For self-employed psychologists
 Software for psychologists who work for themselves: calendar with online booking, reminders, confidential clinical records with a PIN, consent signed on the phone and invoices with VeriFactu. €21/month.
 Software for self-employed psychologists | Clinua
@@ -163,12 +163,12 @@ VAT-exempt healthcare services (Art. 20.One.3), IRPF if you invoice companies, a
 Want to compare it with others? See the <a href="comparativa-software-psicologos">comparison of software for psychologists</a>, with prices and data from their official websites.
 <a href="software-fisioterapeutas">Physiotherapists</a> · <a href="software-nutricionistas">Nutritionists</a> · <a href="software-logopedas">Speech therapists</a> · <a href="software-podologos">Podiatrists</a> · <a href="software-terapeutas-ocupacionales">Occupational therapists</a> · <a href="software-medicina-estetica">Aesthetic medicine</a>
 Which program do you recommend for a self-employed occupational therapist?
-One that works well on your phone if you do home visits, with progress notes, reports and invoicing with VeriFactu, at a price for the self-employed. Clinua costs €21/month + VAT, no lock-in and with a 7-day free trial.
+One that works well on your phone if you do home visits, with progress notes, reports and invoicing with VeriFactu, at a price for the self-employed. Clinua costs €21/month + VAT, no lock-in and with a 30-day free trial.
 How much does Clinua cost?
 Does it work if I do home visits?
 Yes. It runs in the browser on your phone, tablet or computer. You set your hours by day and block the hours when you're travelling or at another centre.
 Software for occupational therapists
-Software for occupational therapists: calendar on your phone, progress notes, reports and VeriFactu invoices. €21/month, 7 days free.
+Software for occupational therapists: calendar on your phone, progress notes, reports and VeriFactu invoices. €21/month, 30 days free.
 Clinua · For self-employed occupational therapists
 Software for occupational therapists who work for themselves or do home visits: calendar on your phone, reminders, progress notes, reports with your logo and monthly invoices with VeriFactu. €21/month.
 Software for occupational therapists | Clinua

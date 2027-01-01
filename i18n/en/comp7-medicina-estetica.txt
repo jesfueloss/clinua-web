@@ -1,7 +1,7 @@
 Software for independent aesthetic medicine: 2026 comparison
 Six programs for aesthetic medicine: price, bookings, treatment packages, clinical records and VeriFactu, with data from official websites.
 Why choose Clinua for aesthetic medicine?
-Because it lets people book from your social media and brings together records, packages and invoices with VAT and VeriFactu for €21/month + VAT. You get unlimited patients and a 7-day trial without a card.
+Because it lets people book from your social media and brings together records, packages and invoices with VAT and VeriFactu for €21/month + VAT. You get unlimited patients and a 30-day trial without a card.
 Does Clinua record injectable batch numbers?
 No. Clinua has no batch traceability or stock control. You need another system for that record; if you want it all together, compare options that offer it.
 Do packages count down by themselves?
@@ -47,4 +47,4 @@ What to check before using it with patients
 <b>What costs extra?</b> Check messages, e-signature, stock control and other modules.
 We compare programs that target aesthetic medicine or beauty centres in Spain and publish prices on their website. Some are aimed at both types of business: check that they cover the obligations of your activity. It is a selection made by Clinua, not a list of the whole market. We left out programs with a lower fee than Clinua that, according to their websites, also offer the features compared or whose differences we could not confirm. So this table cannot tell you which program is the cheapest. On 30 November 2026 we checked the pages linked in the table. We haven't tried the other programs, used customer reviews or charged anyone to be included.
 Try a booking, a package and an invoice
-<a class="btn" href="https://app.clinua.com/registro">Try 7 days free</a> <a class="btn o" href="software-medicina-estetica">Clinua for aesthetic medicine</a>
+<a class="btn" href="https://app.clinua.com/registro">Try 30 days free</a> <a class="btn o" href="software-medicina-estetica">Clinua for aesthetic medicine</a>

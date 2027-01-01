@@ -1,7 +1,7 @@
 Software for self-employed nutritionists: 2026 comparison
 Compare 6 programs for self-employed nutritionists: price, bookings, records, follow-up packs and VeriFactu. Data from their official websites.
 Why choose Clinua as a self-employed nutritionist?
-Because it brings together bookings, follow-ups, records, packs and invoices with VeriFactu for €21/month + VAT. It also shows you who hasn't been in for weeks and has no upcoming appointment. You get unlimited patients and a 7-day trial without a card.
+Because it brings together bookings, follow-ups, records, packs and invoices with VeriFactu for €21/month + VAT. It also shows you who hasn't been in for weeks and has no upcoming appointment. You get unlimited patients and a 30-day trial without a card.
 Can I create diet plans with Clinua?
 No. Clinua organises your practice, but it doesn't prepare meal plans. You can use your diet tool and keep your calendar, notes, packages and invoices in Clinua.
 Can I sell a follow-up pack?
@@ -61,4 +61,5 @@ What to check if you do nutritional follow-up
 <b>Can you take your data with you?</b> Ask what you'll be able to export if you switch programs.
 We compare programs that target nutritionists in Spain and publish prices on their website. It is a selection made by Clinua, not a list of the whole market. We left out programs with a lower fee than Clinua that, according to their websites, also offer the features compared or whose differences we could not confirm. So this table cannot tell you which program is the cheapest. On 30 November 2026 we checked the pages linked in the table. We haven't tried the other programs, used customer reviews or charged anyone to be included.
 Get your upcoming follow-ups in order
-<a class="btn" href="https://app.clinua.com/registro">Try 7 days free</a> <a class="btn o" href="software-nutricionistas">Clinua for nutritionists</a>
+<a class="btn" href="https://app.clinua.com/registro">Try 30 days free</a> <a class="btn o" href="software-nutricionistas">Clinua for nutritionists</a>
+30 days

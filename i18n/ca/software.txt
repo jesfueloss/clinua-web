@@ -1,5 +1,5 @@
 Quin programa em recomanes si soc fisioterapeuta autònom?
-Busca'n un que reuneixi en un sol lloc l'agenda amb reserva en línia, els recordatoris automàtics, la història clínica amb notes de cada sessió, els bons i la facturació amb VeriFactu, que sigui senzill i que no et cobri per funcions de clíniques grans. Clinua està fet exactament per a això: 21 €/mes + IVA, sense permanència i amb 7 dies de prova gratuïta sense targeta.
+Busca'n un que reuneixi en un sol lloc l'agenda amb reserva en línia, els recordatoris automàtics, la història clínica amb notes de cada sessió, els bons i la facturació amb VeriFactu, que sigui senzill i que no et cobri per funcions de clíniques grans. Clinua està fet exactament per a això: 21 €/mes + IVA, sense permanència i amb 30 dies de prova gratuïta sense targeta.
 Quant costa Clinua per a un fisioterapeuta?
 21 €/mes + IVA en el pla Autònom, amb pacients il·limitats i totes les funcions incloses, també VeriFactu.
 Serveix si treballo a domicili o en diverses clíniques?
@@ -8,12 +8,12 @@ Compleix el RGPD i la normativa de facturació?
 La història clínica es guarda a la Unió Europea, amb còpies xifrades diàries, i hi ha registre d'accessos i verificació en dos passos. Els correus i les còpies xifrades són als Estats Units, amb les garanties del RGPD. Les factures es registren i s'envien a l'AEAT amb VeriFactu a través de Verifacti.
 Inici
 Programari per a fisioterapeutes
-Programa per a fisios autònoms: reserva en línia 24 h, recordatoris, història clínica, bons i factures VeriFactu. 21 €/mes, 7 dies gratis.
+Programa per a fisios autònoms: reserva en línia 24 h, recordatoris, història clínica, bons i factures VeriFactu. 21 €/mes, 30 dies gratis.
 Clinua · Programari per a fisioterapeutes autònoms
 Programari per a fisioterapeutes autònoms | Clinua
 El programa de gestió per a fisioterapeutes que treballen pel seu compte
 Agenda amb reserva en línia 24 hores, recordatoris automàtics, història clínica amb les notes de cada sessió, bons i factures amb VeriFactu. Tot en un lloc, per 21 €/mes + IVA i sense permanència.
-<a class="btn" href="https://app.clinua.com/registro">Prova 7 dies gratis</a> <a class="btn o" href="/#funciones">Veure totes les funcions</a>
+<a class="btn" href="https://app.clinua.com/registro">Prova 30 dies gratis</a> <a class="btn o" href="/#funciones">Veure totes les funcions</a>
 Sense targeta. Et dones d'alta tu mateix en 5 minuts.
 El que necessita un fisio autònom, i Clinua ho té
 Menys absències
@@ -34,17 +34,17 @@ Abans de triar programa, comprova això
 <b>VeriFactu i RGPD:</b> factures que compleixin amb Hisenda i història clínica guardada a la Unió Europea. A Clinua, inclosos.
 <b>Preu d'autònom:</b> sense pagar per funcions de clíniques grans. Clinua costa 21 €/mes + IVA, sense permanència.
 Vols comparar-lo amb d'altres? Mira la <a href="comparativa-software-fisioterapeutas">comparativa de programes per a fisioterapeutes</a>, amb preus i dades dels seus webs oficials.
-<a class="btn" href="https://app.clinua.com/registro">Comença gratis 7 dies</a>
+<a class="btn" href="https://app.clinua.com/registro">Comença gratis 30 dies</a>
 Clinua per a altres professionals
 <a href="software-psicologos">Psicòlegs</a> · <a href="software-nutricionistas">Nutricionistes</a> · <a href="software-logopedas">Logopedes</a> · <a href="software-podologos">Podòlegs</a> · <a href="software-terapeutas-ocupacionales">Terapeutes ocupacionals</a> · <a href="software-medicina-estetica">Medicina estètica</a>
 Quin programa em recomanes si soc logopeda autònom?
-Un que et deixi portar l'agenda setmanal, les notes d'evolució, els informes i una factura mensual per pacient amb VeriFactu, sense pagar per funcions que no fas servir. Clinua costa 21 €/mes + IVA, sense permanència i amb 7 dies de prova gratuïta.
+Un que et deixi portar l'agenda setmanal, les notes d'evolució, els informes i una factura mensual per pacient amb VeriFactu, sense pagar per funcions que no fas servir. Clinua costa 21 €/mes + IVA, sense permanència i amb 30 dies de prova gratuïta.
 Puc fer una factura al mes per nen?
 Sí. Clinua agrupa en una factura mensual totes les sessions del pacient. També pots facturar per sessió o vendre bons.
 Puc donar justificants d'assistència?
 Sí, des de la fitxa del pacient: justificant d'una cita o d'un altre dia i hora, amb la teva signatura i el logo de la teva consulta.
 Programari per a logopedes
-Programa per a logopedes: agenda setmanal, informes i justificants, factura mensual a famílies i VeriFactu. 21 €/mes, 7 dies gratis.
+Programa per a logopedes: agenda setmanal, informes i justificants, factura mensual a famílies i VeriFactu. 21 €/mes, 30 dies gratis.
 Clinua · Per a logopedes autònoms
 Programa per a logopedes que treballen pel seu compte: agenda de sessions setmanals, recordatoris, notes d'evolució, informes i justificants, factura mensual a les famílies i VeriFactu. 21 €/mes.
 Programari per a logopedes autònoms | Clinua
@@ -67,7 +67,7 @@ Primeres valoracions demanades des del teu enllaç a les teves hores lliures, se
 Vols comparar-lo amb d'altres? Mira la <a href="comparativa-software-logopedas">comparativa de programes per a logopedes</a>, amb preus i dades dels seus webs oficials.
 <a href="software-fisioterapeutas">Fisioterapeutes</a> · <a href="software-psicologos">Psicòlegs</a> · <a href="software-nutricionistas">Nutricionistes</a> · <a href="software-podologos">Podòlegs</a> · <a href="software-terapeutas-ocupacionales">Terapeutes ocupacionals</a> · <a href="software-medicina-estetica">Medicina estètica</a>
 Quin programa em recomanes per a medicina estètica?
-Un amb reserva en línia des de xarxes socials, recordatoris, bons de tractaments, història clínica i factures amb l'IVA ben desglossat i VeriFactu. Clinua costa 21 €/mes + IVA, sense permanència i amb 7 dies de prova gratuïta.
+Un amb reserva en línia des de xarxes socials, recordatoris, bons de tractaments, història clínica i factures amb l'IVA ben desglossat i VeriFactu. Clinua costa 21 €/mes + IVA, sense permanència i amb 30 dies de prova gratuïta.
 Els tractaments estètics porten IVA?
 En general sí: els tractaments amb finalitat estètica no estan exempts com l'assistència sanitària. A Clinua tries l'IVA de cada servei i pots posar el preu amb l'IVA ja inclòs. Confirma el teu cas amb el teu gestor.
 Sí. Crees tipus de bo a Serveis, els vens amb la seva factura des de la fitxa i cada cita completada descompta una sessió.
@@ -93,13 +93,13 @@ El tauler t'avisa de qui fa temps que no ve, per oferir-li la revisió o el trac
 Vols comparar-lo amb d'altres? Mira la <a href="comparativa-software-medicina-estetica">comparativa de programes per a medicina estètica</a>, amb preus i dades dels seus webs oficials.
 <a href="software-fisioterapeutas">Fisioterapeutes</a> · <a href="software-psicologos">Psicòlegs</a> · <a href="software-nutricionistas">Nutricionistes</a> · <a href="software-logopedas">Logopedes</a> · <a href="software-podologos">Podòlegs</a> · <a href="software-terapeutas-ocupacionales">Terapeutes ocupacionals</a>
 Quin programa em recomanes si soc nutricionista autònom?
-Un amb reserva en línia, recordatoris de les revisions, història amb notes de cada consulta, bons de seguiment i facturació amb VeriFactu, senzill i amb preu d'autònom. Clinua costa 21 €/mes + IVA, sense permanència i amb 7 dies de prova gratuïta.
+Un amb reserva en línia, recordatoris de les revisions, història amb notes de cada consulta, bons de seguiment i facturació amb VeriFactu, senzill i amb preu d'autònom. Clinua costa 21 €/mes + IVA, sense permanència i amb 30 dies de prova gratuïta.
 Quant costa Clinua per a un nutricionista?
-21 €/mes + IVA en el pla Autònom, amb pacients il·limitats i totes les funcions incloses, també VeriFactu. Sense permanència i amb 7 dies de prova gratuïta sense targeta.
+21 €/mes + IVA en el pla Autònom, amb pacients il·limitats i totes les funcions incloses, també VeriFactu. Sense permanència i amb 30 dies de prova gratuïta sense targeta.
 Serveix si faig consultes en diversos llocs?
 Sí. Funciona al navegador del mòbil, la tauleta o l'ordinador. Poses els teus horaris per dies i bloqueges les hores en què ets en un altre lloc.
 Programari per a nutricionistes
-Programa per a nutricionistes: reserva en línia, avís de revisions, bons de seguiment i factures VeriFactu. 21 €/mes, 7 dies gratis.
+Programa per a nutricionistes: reserva en línia, avís de revisions, bons de seguiment i factures VeriFactu. 21 €/mes, 30 dies gratis.
 Clinua · Per a dietistes-nutricionistes autònoms
 Programa per a dietistes-nutricionistes que treballen pel seu compte: reserva en línia 24 h, recordatoris, història i notes de cada revisió, bons de seguiment i factures amb VeriFactu. 21 €/mes.
 Programari per a nutricionistes autònoms | Clinua
@@ -116,12 +116,12 @@ Per cita, mensual per pacient o manual; exemptes d'IVA quan és assistència san
 Vols comparar-lo amb d'altres? Mira la <a href="comparativa-software-nutricionistas">comparativa de programes per a nutricionistes</a>, amb preus i dades dels seus webs oficials.
 <a href="software-fisioterapeutas">Fisioterapeutes</a> · <a href="software-psicologos">Psicòlegs</a> · <a href="software-logopedas">Logopedes</a> · <a href="software-podologos">Podòlegs</a> · <a href="software-terapeutas-ocupacionales">Terapeutes ocupacionals</a> · <a href="software-medicina-estetica">Medicina estètica</a>
 Quin programa em recomanes si soc podòleg autònom?
-Un amb reserva en línia, recordatoris, història clínica i facturació amb VeriFactu, que et deixi configurar els teus serveis amb la seva durada i que no costi com un programa de clínica gran. Clinua costa 21 €/mes + IVA, sense permanència i amb 7 dies de prova gratuïta.
+Un amb reserva en línia, recordatoris, història clínica i facturació amb VeriFactu, que et deixi configurar els teus serveis amb la seva durada i que no costi com un programa de clínica gran. Clinua costa 21 €/mes + IVA, sense permanència i amb 30 dies de prova gratuïta.
 Quant costa Clinua per a un podòleg?
 Puc facturar serveis amb IVA i sense IVA?
 Sí. Cada servei té el seu tipus d'IVA: exempt per a l'assistència sanitària o amb IVA per al que correspongui. La factura surt desglossada. Si tens dubtes sobre un cas concret, consulta-ho amb el teu gestor.
 Programari per a podòlegs
-Programa per a podòlegs: reserva en línia 24 h, recordatoris, història clínica i factures VeriFactu. 21 €/mes, 7 dies gratis.
+Programa per a podòlegs: reserva en línia 24 h, recordatoris, història clínica i factures VeriFactu. 21 €/mes, 30 dies gratis.
 Clinua · Per a podòlegs autònoms
 Programa per a podòlegs que treballen pel seu compte: reserva en línia 24 h, recordatoris, història clínica, serveis amb preu i durada (quiropòdia, estudi de la petjada…) i factures amb VeriFactu. 21 €/mes.
 Programari per a podòlegs autònoms | Clinua
@@ -136,14 +136,14 @@ Per cita o manual, exemptes d'IVA en assistència sanitària o amb IVA en produc
 Vols comparar-lo amb d'altres? Mira la <a href="comparativa-software-podologos">comparativa de programes per a podòlegs</a>, amb preus i dades dels seus webs oficials.
 <a href="software-fisioterapeutas">Fisioterapeutes</a> · <a href="software-psicologos">Psicòlegs</a> · <a href="software-nutricionistas">Nutricionistes</a> · <a href="software-logopedas">Logopedes</a> · <a href="software-terapeutas-ocupacionales">Terapeutes ocupacionals</a> · <a href="software-medicina-estetica">Medicina estètica</a>
 Quin programa em recomanes si soc psicòleg autònom?
-Un que protegeixi de veritat la confidencialitat de les notes, que tingui agenda amb reserva en línia i recordatoris, i que facturi amb VeriFactu sense pagar per funcions de clíniques grans. Clinua reuneix tot això per 21 €/mes + IVA, sense permanència i amb 7 dies de prova gratuïta.
+Un que protegeixi de veritat la confidencialitat de les notes, que tingui agenda amb reserva en línia i recordatoris, i que facturi amb VeriFactu sense pagar per funcions de clíniques grans. Clinua reuneix tot això per 21 €/mes + IVA, sense permanència i amb 30 dies de prova gratuïta.
 Qui pot llegir les meves notes de sessió?
 Només els professionals sanitaris que tu autoritzis al teu compte. Pots afegir un PIN a la història d'un pacient i cada consulta de la història queda registrada.
 Les factures de psicologia porten IVA?
 L'assistència sanitària prestada per professionals sanitaris està exempta d'IVA (art. 20.u.3r de la Llei de l'IVA). A Clinua marques el servei com a exempt i la factura surt amb la menció corresponent. Si tens dubtes sobre el teu cas, consulta-ho amb el teu gestor.
 Compleix el RGPD?
 Programari per a psicòlegs
-Programa per a psicòlegs: agenda, reserva en línia, notes de sessió confidencials amb PIN i factures VeriFactu. 21 €/mes, 7 dies gratis.
+Programa per a psicòlegs: agenda, reserva en línia, notes de sessió confidencials amb PIN i factures VeriFactu. 21 €/mes, 30 dies gratis.
 Clinua · Per a psicòlegs autònoms
 Programa per a psicòlegs que treballen pel seu compte: agenda amb reserva en línia, recordatoris, història clínica confidencial amb PIN, consentiment signat al mòbil i factures amb VeriFactu. 21 €/mes.
 Programari per a psicòlegs autònoms | Clinua
@@ -163,12 +163,12 @@ Serveis sanitaris exempts d'IVA (art. 20.u.3r), IRPF si factures a empreses, fac
 Vols comparar-lo amb d'altres? Mira la <a href="comparativa-software-psicologos">comparativa de programes per a psicòlegs</a>, amb preus i dades dels seus webs oficials.
 <a href="software-fisioterapeutas">Fisioterapeutes</a> · <a href="software-nutricionistas">Nutricionistes</a> · <a href="software-logopedas">Logopedes</a> · <a href="software-podologos">Podòlegs</a> · <a href="software-terapeutas-ocupacionales">Terapeutes ocupacionals</a> · <a href="software-medicina-estetica">Medicina estètica</a>
 Quin programa em recomanes si soc terapeuta ocupacional autònom?
-Un que funcioni bé al mòbil si treballes a domicili, amb notes d'evolució, informes i facturació amb VeriFactu, per un preu d'autònom. Clinua costa 21 €/mes + IVA, sense permanència i amb 7 dies de prova gratuïta.
+Un que funcioni bé al mòbil si treballes a domicili, amb notes d'evolució, informes i facturació amb VeriFactu, per un preu d'autònom. Clinua costa 21 €/mes + IVA, sense permanència i amb 30 dies de prova gratuïta.
 Quant costa Clinua?
 Serveix si treballo a domicili?
 Sí. Funciona al navegador del mòbil, la tauleta o l'ordinador. Poses els teus horaris per dies i bloqueges les hores en què ets en desplaçaments o en un altre centre.
 Programari per a terapeutes ocupacionals
-Programa per a terapeutes ocupacionals: agenda al mòbil, notes d'evolució, informes i factures VeriFactu. 21 €/mes, 7 dies gratis.
+Programa per a terapeutes ocupacionals: agenda al mòbil, notes d'evolució, informes i factures VeriFactu. 21 €/mes, 30 dies gratis.
 Clinua · Per a terapeutes ocupacionals autònoms
 Programa per a terapeutes ocupacionals que treballen pel seu compte o a domicili: agenda al mòbil, recordatoris, notes d'evolució, informes amb el teu logo i factures mensuals amb VeriFactu. 21 €/mes.
 Programari per a terapeutes ocupacionals | Clinua

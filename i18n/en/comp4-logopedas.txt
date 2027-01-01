@@ -54,4 +54,4 @@ What to check if you work with children and families
 <b>Does VeriFactu already work?</b> Confirm that sending is active and request the responsible declaration.
 We compare programs that target speech therapists in Spain and publish prices on their website. It is a selection made by Clinua, not a list of the whole market. We left out programs with a lower fee than Clinua that, according to their websites, also offer the features compared or whose differences we could not confirm. So this table cannot tell you which program is the cheapest. PsicoGest appears because its two plans with a lower fee than Clinua limit active patients; we show all three of its prices. On 30 November 2026 we checked the pages linked in the table. We haven't tried the other programs, used customer reviews or charged anyone to be included.
 Try it with a sample family
-<a class="btn" href="https://app.clinua.com/registro">Try 7 days free</a> <a class="btn o" href="software-logopedas">Clinua for speech therapists</a>
+<a class="btn" href="https://app.clinua.com/registro">Try 30 days free</a> <a class="btn o" href="software-logopedas">Clinua for speech therapists</a>

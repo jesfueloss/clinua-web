@@ -51,4 +51,4 @@ Què mirar abans de triar per a la teva consulta
 <b>Què inclou el preu?</b> Comprova els usuaris, l'espai, l'IVA i si VeriFactu és en aquest pla.
 Comparem programes amb una oferta per a podòlegs a Espanya i preus publicats al seu web. És una selecció de Clinua, no una llista de tot el mercat. Hem deixat fora programes amb una quota inferior a la de Clinua que, segons els seus webs, també ofereixen les funcions comparades o les diferències dels quals no hem pogut confirmar. Per això, aquesta taula no serveix per saber quin és el programa més barat. El 30 de novembre de 2026 vam consultar les pàgines enllaçades a la taula. No hem provat els altres programes, ni fet servir opinions de clients, ni cobrat per incloure ningú.
 Prova-ho amb una quiropòdia i una revisió
-<a class="btn" href="https://app.clinua.com/registro">Prova 7 dies gratis</a> <a class="btn o" href="software-podologos">Clinua per a podòlegs</a>
+<a class="btn" href="https://app.clinua.com/registro">Prova 30 dies gratis</a> <a class="btn o" href="software-podologos">Clinua per a podòlegs</a>

@@ -1,8 +1,8 @@
 Clinua
 Complete practice management software (not just a scheduler) for self-employed physiotherapists, psychologists and healthcare professionals: clinical records and session notes, patient intake with GDPR signature, calendar with online booking, session packages and invoicing with VeriFactu.
-Self-employed plan, per month + VAT. 7-day free trial.
+Self-employed plan, per month + VAT. 30-day free trial.
 I'm a self-employed physiotherapist. Is Clinua right for me?
-Yes. It's built for people who run their own practice: calendar with 24-hour online booking, automatic reminders, clinical records with notes for every session, session packages and invoices with VeriFactu, for €21/month + VAT with no lock-in. Try it free for 7 days, no card needed.
+Yes. It's built for people who run their own practice: calendar with 24-hour online booking, automatic reminders, clinical records with notes for every session, session packages and invoices with VeriFactu, for €21/month + VAT with no lock-in. Try it free for 30 days, no card needed.
 Is Clinua just an appointment calendar?
 No. Clinua is complete practice management software for self-employed healthcare professionals. Besides the calendar with online booking and reminders, it includes clinical records with notes for every session (SOAP) and a PIN per patient, patient intake with the data protection consent signed on their phone, reports and certificates with your logo, session packages, invoicing with VAT, IRPF, corrective invoices and VeriFactu, and statistics. All for €21/month + VAT.
 How much does it cost?
@@ -53,7 +53,7 @@ FAQ
 Log in
 Fewer missed appointments. More <em>time</em> for your patients
 Practice management software for self-employed physiotherapists, psychologists and healthcare professionals: calendar with online booking, clinical records and invoices with VeriFactu.
-<a class="btn" href="https://app.clinua.com/registro">Try 7 days free</a><a class="btn o" href="#funciones">See features</a>
+<a class="btn" href="https://app.clinua.com/registro">Try 30 days free</a><a class="btn o" href="#funciones">See features</a>
 €21/month + VAT after the trial. No card needed to start.
 VeriFactu with Verifacti
 GDPR
@@ -102,7 +102,7 @@ Invoicing with VAT and IRPF
 VeriFactu included
 Automatic reminders
 Session packages and statistics
-<a class="btn lg" href="https://app.clinua.com/registro">Try 7 days free</a>
+<a class="btn lg" href="https://app.clinua.com/registro">Try 30 days free</a>
 No card, no lock-in.
 Start today
 <strong>Create your account.</strong> Sign up yourself in 5 minutes.

@@ -1,7 +1,7 @@
 Programas para nutricionistas autónomos: comparativa 2026
 Compara 6 programas para nutricionistas autónomos: prezo, reservas, historia, packs de revisións e VeriFactu. Datos das súas webs oficiais.
 Por que escoller Clinua se son nutricionista autónomo?
-Porque reúne reservas, revisións, historia, packs e facturas con VeriFactu por 21 €/mes + IVE. Tamén che mostra quen leva semanas sen vir e non ten próxima cita. Tes pacientes ilimitados e 7 días de proba sen tarxeta.
+Porque reúne reservas, revisións, historia, packs e facturas con VeriFactu por 21 €/mes + IVE. Tamén che mostra quen leva semanas sen vir e non ten próxima cita. Tes pacientes ilimitados e 30 días de proba sen tarxeta.
 Podo facer dietas con Clinua?
 Non. Clinua organiza a consulta, pero non prepara plans de alimentación. Podes usar a túa ferramenta de dietas e levar en Clinua a axenda, as notas, os bonos e as facturas.
 Podo vender un pack de revisións?
@@ -61,4 +61,5 @@ Que revisar se fas seguimento nutricional
 <b>Podes levar os datos?</b> Pregunta que poderás exportar se cambias de programa.
 Comparamos programas cunha oferta para nutricionistas en España e prezos publicados na súa web. É unha selección de Clinua, non unha lista de todo o mercado. Deixamos fóra programas cunha cota inferior á de Clinua que, segundo as súas webs, tamén ofrecen as funcións comparadas ou cuxas diferenzas non puidemos confirmar. Por iso, esta táboa non serve para saber cal é o programa máis barato. O 30 de novembro de 2026 consultamos as páxinas ligadas na táboa. Non probamos os demais programas, nin usamos opinións de clientes, nin cobramos por incluír a ninguén.
 Pon en orde as túas próximas revisións
-<a class="btn" href="https://app.clinua.com/registro">Proba 7 días gratis</a> <a class="btn o" href="software-nutricionistas">Clinua para nutricionistas</a>
+<a class="btn" href="https://app.clinua.com/registro">Proba 30 días gratis</a> <a class="btn o" href="software-nutricionistas">Clinua para nutricionistas</a>
+30 días

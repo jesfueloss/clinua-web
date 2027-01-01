@@ -51,4 +51,4 @@ Ce qu'il faut regarder avant de choisir pour votre cabinet
 <b>Que comprend le prix ?</b> Vérifiez les utilisateurs, l'espace de stockage, la TVA et si VeriFactu fait partie de cette offre.
 Nous comparons des logiciels qui ont une offre pour les podologues en Espagne et publient leurs prix sur leur site. C'est une sélection de Clinua, pas une liste de tout le marché. Nous avons écarté des logiciels moins chers que Clinua qui, selon leurs sites, offrent aussi les fonctions comparées ou dont nous n'avons pas pu confirmer les différences. Ce tableau ne permet donc pas de savoir quel est le logiciel le moins cher. Le 30 novembre 2026, nous avons consulté les pages liées dans le tableau. Nous n'avons pas testé les autres logiciels, ni utilisé d'avis clients, ni été payés pour inclure qui que ce soit.
 Essayez-le avec un soin de pédicurie et un contrôle
-<a class="btn" href="https://app.clinua.com/registro">Essai gratuit de 7 jours</a> <a class="btn o" href="software-podologos">Clinua pour les podologues</a>
+<a class="btn" href="https://app.clinua.com/registro">Essai gratuit de 30 jours</a> <a class="btn o" href="software-podologos">Clinua pour les podologues</a>

@@ -1,7 +1,7 @@
 Norberaren konturako medikuntza estetikorako programak: 2026ko konparazioa
 Medikuntza estetikorako sei programa: prezioa, erreserbak, tratamendu-bonuak, historia klinikoa eta VeriFactu, webgune ofizialetako datuekin.
 Zergatik aukeratu Clinua medikuntza estetikorako?
-Zure sare sozialetatik erreserbatzeko aukera ematen duelako eta historia, bonuak eta fakturak BEZarekin eta VeriFacturekin biltzen dituelako 21 €/hilean + BEZ truke. Paziente mugagabeak dituzu eta 7 eguneko proba txartelik gabe.
+Zure sare sozialetatik erreserbatzeko aukera ematen duelako eta historia, bonuak eta fakturak BEZarekin eta VeriFacturekin biltzen dituelako 21 €/hilean + BEZ truke. Paziente mugagabeak dituzu eta 30 eguneko proba txartelik gabe.
 Clinuak injektagarrien loteak erregistratzen ditu?
 Ez. Clinuak ez du loteen trazabilitaterik ezta izakinen kontrolik ere. Beste sistema bat behar duzu erregistro horretarako; dena batera nahi baduzu, alderatu hori eskaintzen duten aukerak.
 Bonuak bere kabuz deskontatzen dira?
@@ -47,4 +47,4 @@ Pazienteekin erabili aurretik egiaztatu behar duzuna
 <b>Zer ordaintzen da aparte?</b> Berrikusi mezuak, sinadura elektronikoa, izakinen kontrola eta gainerako moduluak.
 Espainian medikuntza estetikorako edo estetika-zentroetarako eskaintza duten eta prezioak beren webgunean argitaratzen dituzten programak alderatzen ditugu. Batzuk bi negozio motei zuzentzen zaizkie: egiaztatu zure jardueraren betebeharrak betetzen dituztela. Clinuaren hautaketa bat da, ez merkatu osoaren zerrenda. Kanpoan utzi ditugu Clinuarena baino kuota txikiagoa duten programak, haien webguneen arabera alderatutako funtzioak ere eskaintzen dituztenak edo haien desberdintasunak berretsi ezin izan ditugunak. Horregatik, taula honek ez du balio programarik merkeena zein den jakiteko. 2026ko azaroaren 30ean taulan estekatutako orriak kontsultatu genituen. Ez ditugu gainerako programak probatu, ez dugu bezeroen iritzirik erabili eta ez dugu inor sartzeagatik kobratu.
 Probatu erreserba bat, bonu bat eta faktura bat
-<a class="btn" href="https://app.clinua.com/registro">Probatu 7 egun doan</a> <a class="btn o" href="software-medicina-estetica">Clinua medikuntza estetikorako</a>
+<a class="btn" href="https://app.clinua.com/registro">Probatu 30 egun doan</a> <a class="btn o" href="software-medicina-estetica">Clinua medikuntza estetikorako</a>

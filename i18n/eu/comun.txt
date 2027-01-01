@@ -1,8 +1,8 @@
 Clinua
 Kudeaketa klinikorako programa osoa (ez agenda bat bakarrik) fisioterapeuta, psikologo eta osasun-profesional autonomoentzat: historia klinikoa eta saio-oharrak, pazientearen alta DBEO sinadurarekin, agenda lineako erreserbarekin, saio-bonuak eta fakturazioa VeriFacturekin.
-Autonomo plana, hilean + BEZ. 7 eguneko doako proba.
+Autonomo plana, hilean + BEZ. 30 eguneko doako proba.
 Fisioterapeuta autonomoa naiz. Balio dit Clinuak?
-Bai. Bere kontura kontsulta egiten duenarentzat pentsatuta dago: agenda lineako erreserbarekin 24 orduz, oroigarri automatikoak, historia klinikoa saio bakoitzeko oharrekin, saio-bonuak eta fakturak VeriFacturekin, 21 €/hilean + BEZ, iraupen-konpromisorik gabe. 7 egunez doan probatzen duzu, txartelik gabe.
+Bai. Bere kontura kontsulta egiten duenarentzat pentsatuta dago: agenda lineako erreserbarekin 24 orduz, oroigarri automatikoak, historia klinikoa saio bakoitzeko oharrekin, saio-bonuak eta fakturak VeriFacturekin, 21 €/hilean + BEZ, iraupen-konpromisorik gabe. 30 egunez doan probatzen duzu, txartelik gabe.
 Clinua hitzorduen agenda bat besterik ez da?
 Ez. Clinua osasun-profesional autonomoentzako kudeaketa klinikorako programa osoa da. Lineako erreserba duen agendaz eta oroigarriez gain, honako hauek ditu: historia klinikoa saio bakoitzeko oharrekin (SOAP) eta PIN bat paziente bakoitzeko, pazientearen alta datuen babeserako baimena mugikorrean sinatuta, txostenak eta egiaztagiriak zure logoarekin, saio-bonuak, fakturazioa BEZ, PFEZ, faktura zuzentzaileak eta VeriFacturekin, eta estatistikak. Dena 21 €/hilean + BEZ.
 Zenbat balio du?
@@ -53,7 +53,7 @@ Galderak
 Sartu
 Hitzordu galdu gutxiago. <em>Denbora</em> gehiago zure pazienteentzat
 Kudeaketa klinikorako programa fisioterapeuta, psikologo eta osasun-profesional autonomoentzat: agenda lineako erreserbarekin, historia klinikoa eta fakturak VeriFacturekin.
-<a class="btn" href="https://app.clinua.com/registro">Probatu 7 egun doan</a><a class="btn o" href="#funciones">Ikusi funtzioak</a>
+<a class="btn" href="https://app.clinua.com/registro">Probatu 30 egun doan</a><a class="btn o" href="#funciones">Ikusi funtzioak</a>
 21 €/hilean + BEZ probaren ondoren. Txartelik gabe hasteko.
 VeriFactu, Verifactirekin
 DBEO
@@ -102,7 +102,7 @@ Fakturazioa BEZ eta PFEZekin
 VeriFactu barne
 Oroigarri automatikoak
 Saio-bonuak eta estatistikak
-<a class="btn lg" href="https://app.clinua.com/registro">Probatu 7 egun doan</a>
+<a class="btn lg" href="https://app.clinua.com/registro">Probatu 30 egun doan</a>
 Txartelik gabe eta iraupen-konpromisorik gabe.
 Gaur hasten zara
 <strong>Sortu zure kontua.</strong> Zuk zeuk ematen duzu alta 5 minututan.

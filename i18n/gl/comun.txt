@@ -1,8 +1,8 @@
 Clinua
 Programa de xestión clínica completo (non só unha axenda) para fisioterapeutas, psicólogos e profesionais sanitarios autónomos: historia clínica e notas de sesión, alta do paciente con sinatura RXPD, axenda con reserva en liña, bonos de sesións e facturación con VeriFactu.
-Plan Autónomo, ao mes + IVE. Proba gratuíta de 7 días.
+Plan Autónomo, ao mes + IVE. Proba gratuíta de 30 días.
 Son fisioterapeuta autónomo, sérveme Clinua?
-Si. Está pensado para quen pasa consulta pola súa conta: axenda con reserva en liña 24 horas, lembranzas automáticas, historia clínica con notas de cada sesión, bonos de sesións e facturas con VeriFactu, por 21 €/mes + IVE e sen permanencia. Próbalo 7 días gratis sen tarxeta.
+Si. Está pensado para quen pasa consulta pola súa conta: axenda con reserva en liña 24 horas, lembranzas automáticas, historia clínica con notas de cada sesión, bonos de sesións e facturas con VeriFactu, por 21 €/mes + IVE e sen permanencia. Próbalo 30 días gratis sen tarxeta.
 Clinua é só unha axenda de citas?
 Non. Clinua é un programa de xestión clínica completo para sanitarios autónomos. Ademais da axenda con reserva en liña e as lembranzas, inclúe a historia clínica con notas de cada sesión (SOAP) e PIN por paciente, o alta do paciente con sinatura do consentimento de protección de datos no móbil, informes e xustificantes co teu logo, bonos de sesións, facturación con IVE, IRPF, rectificativas e VeriFactu, e estatísticas. Todo por 21 €/mes + IVE.
 Canto custa?
@@ -53,7 +53,7 @@ Preguntas
 Entrar
 Menos citas perdidas. Máis <em>tempo</em> para os teus pacientes
 Programa de xestión clínica para fisioterapeutas, psicólogos e sanitarios autónomos: axenda con reserva en liña, historia clínica e facturas con VeriFactu.
-<a class="btn" href="https://app.clinua.com/registro">Proba 7 días gratis</a><a class="btn o" href="#funciones">Ver funcións</a>
+<a class="btn" href="https://app.clinua.com/registro">Proba 30 días gratis</a><a class="btn o" href="#funciones">Ver funcións</a>
 21 €/mes + IVE despois da proba. Sen tarxeta para empezar.
 VeriFactu con Verifacti
 RXPD
@@ -102,7 +102,7 @@ Facturación con IVE e IRPF
 VeriFactu incluído
 Lembranzas automáticas
 Bonos de sesións e estatísticas
-<a class="btn lg" href="https://app.clinua.com/registro">Proba 7 días gratis</a>
+<a class="btn lg" href="https://app.clinua.com/registro">Proba 30 días gratis</a>
 Sen tarxeta e sen permanencia.
 Empezas hoxe
 <strong>Crea a túa conta.</strong> Dáste de alta ti mesmo en 5 minutos.
